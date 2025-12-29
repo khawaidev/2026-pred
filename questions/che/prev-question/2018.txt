@@ -1,0 +1,106 @@
+# 22 Chm (T) 17/18  
+**CHEMISTRY (Theory)**  
+**2018**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. What is rate law?  
+2. Ferric hydroxide solution is coagulated by the addition of Na₃PO₄ solution. Which ion is responsible for this?  
+3. Sulphide ores are concentrated by froth floatation process only. Why?  
+4. Write the IUPAC name of the coordination compound, [Co(NH₃)₄(NO₂)₂]Cl NO₃.  
+5. Which one of C₆H₅Cl and C₆H₅CH₂Cl will react easily with aqueous KOH?  
+6. Salicylaldehyde is a product obtained by the action of CHCl₃ on C₆H₅OH in presence of aq. KOH. What is the name of the reaction?  
+7. Why is C₂H₅OH miscible with water?  
+8. If one strand of a DNA has the sequence of bases TACTTACGTGA, write the sequence of bases on the complementary strand.  
+9. What happens when D-glucose is heated with red phosphorus and HI?  
+10. When an egg is boiled, what happens to the soluble globular protein present in it?
+
+### Question Nos. 11 – 14 are Objective types carrying 1 mark each.
+
+11. For the reaction, 2A + B → 3C + D, which of the following does NOT express the reaction rate?  
+    (A) -d[A]/2 dt  
+    (B) -d[B]/dt  
+    (C) -d[C]/3 dt  
+    (D) -d[D]/3 dt
+
+12. The catalyst used in the hydrogenation of oil is  
+    (A) Fe  
+    (B) Ni  
+    (C) Mo  
+    (D) Sn
+
+13. Oxygen exhibits +2 oxidation state in the compound  
+    (A) H₂O  
+    (B) Na₂O  
+    (C) OF₂  
+    (D) MgO
+
+14. In Clemmensen reduction carbonyl compound is treated with  
+    (A) Zinc amalgam + HCl  
+    (B) Sodium amalgam + HCl  
+    (C) Zinc amalgam + HNO₃  
+    (D) Sodium amalgam + HNO₃
+
+### Question Nos. 15 – 24 are Short Answer (SA-II) types of 2 marks each.
+
+15. What are rectifiers and transistors? How are they made?  
+16. Aluminium metal crystallises in a cubic structure in which the edge of the unit cell is 405 pm. Determine the type of unit cell if the density of Al is 2.7 g cm⁻³.  
+17. Calculate the molality and mole fraction of a solution containing 2.5 g ethanoic acid (CH₃COOH) in 75 g of benzene.  
+18. Giving examples, define (i) homogeneous and (ii) heterogeneous catalysis.  
+19. Describe the principles of (i) Liquation and (ii) Cupellation used for purification of metals.  
+20. Explain the following:  
+    (i) Tailing of mercury  
+    (ii) Strong reducing character of H₃PO₂  
+21. Define transition elements. Zinc, Cadmium and Mercury belong to d-block of the periodic table. But they are not considered as transition elements. Why?  
+22. Using the V.B.T. predict the shape and magnetic character of [Ni(CO)₄].  
+23. Why are vitamins essential to us? Name the disease caused due to lack of Vitamin-D.  
+24. Give one important use for each of the following in pharmacy:  
+    (i) Equanil  
+    (ii) Morphine
+
+### Question Nos. 25 – 31 are Short Answer (SA-I) types of 3 marks each.
+
+25. What is an ideal solution? What are the necessary conditions for a solution to be ideal?  
+26. For a reaction, the rate law is Rate, K = [X]² [Y]. Can this reaction be an elementary reaction?  
+27. Write the step-wise process for the preparation of K₂Cr₂O₇ from chromite ore.  
+28. Convert 2-chlorobutane to :  
+    (i) sec-butyl ethyl ether  
+    (ii) 2-Butanol  
+    (iii) 2-Butene  
+29. Draw the resonating structures of phenol and predict whether OH group is meta directing or ortho and para directing towards electrophilic ring substitution reactions.  
+30. Write the structures of A, B and C in the following:  
+   CH₃Cl →[KCN] A →[LiAlH₄] B →[CH₃CHO][H⁺] C  
+31. Explain, with examples, classification of polymers based upon structures.
+
+### Question Nos. 32 – 34 are Essay (E) types of 5 marks each.
+
+32. (i) The resistivity of a 0·8 M solution of an electrolyte is 5 × 10⁻³ ohm cm. Calculate its molar conductivity.  
+    (ii) Calculate the mass of hydrogen evolved by passing a current of 0·5 ampere for 40 minutes through acidified water.  
+    (iii) Write the Nernst equation and calculate e.m.f. of the cell,  
+    Mg(s)|Mg²⁺(0.001M)||Cu²⁺(0.0001M)|Cu(s)  
+    at 298 K. (Given E°cell = 2.71 volt).  
+    1+2+2=5
+
+33. (a) On adding conc. H₂SO₄ to sugar a black mass is obtained. Identify the black mass.  
+    (b) What is ring test? Write the chemical reaction involved in the ring test.  
+    (c) Nitrogen is a gas whereas phosphorus is solid. Explain.  
+    1+2+2=5
+
+34. (a) Describe the following reactions:  
+    (i) H.V.Z. reaction  
+    (ii) Cannizzaro reaction  
+    (iii) Rosenmund’s reaction  
+    3×1=3  
+    (b) An organic compound C₃H₆O gives red precipitate when warmed with Fehling’s solution. Give the IUPAC name of the compound and write the chemical equation for the reaction.  
+    3+2=5
+
+---
+
+**Total number of printed pages – 7**

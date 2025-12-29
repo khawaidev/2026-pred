@@ -1,0 +1,137 @@
+# 32 Chm (T) 17/25  
+**CHEMISTRY (Theory)**  
+**2025**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. Suggest a liquid that could be added to water so that the mixture boils below 100°C at the same pressure.  
+2. A solution of MgSO₄ is electrolysed to carry out a deposition of 24.3 g of magnesium at cathode. How many electrons pass through the solution during the process?  
+3. Cyclopropane undergoes isomerization at 1000°C to propylene following first order kinetics with a rate constant 9.9 s⁻¹. How long would it take for the concentration of cyclopropane to decrease to 50% of its initial value?  
+4. What is pyrometallurgy?  
+5. Why do actinoids show larger number of oxidation states as compared to the lanthanoids?  
+6. Salicylaldehyde is a product obtained by the action of CHCl₃ on C₆H₅OH in presence of aq. KOH. What is the name of the reaction?  
+7. Why is C₂H₅OH miscible with water?  
+8. If one strand of a DNA has the sequence of bases TACTTACGTGA, write the sequence of bases on the complementary strand.  
+9. For the electrochemical cell Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) the cell produces an electrical potential of 1.1 volt when [Zn²⁺] and [Cu²⁺] are unity. State the direction of flow of current on applying external potential of 1.1 volt.  
+10. In making candy, sucrose is boiled in water with a little lemon juice. Why does the product sweeter than the product obtained from sucrose solution?
+
+### Question Nos. 11 – 17 are Objective types carrying 1 mark each.
+
+11. The optically inactive amino acid is –  
+    (A) Alanine (B) Glycine (C) Valine (D) Aspartic acid
+
+12. Which of the following transition metals of 3d series has lowest melting point?  
+    (A) Ti (B) Cr (C) Fe (D) Mn
+
+13. Maximum amount of solid that can be dissolved in a specified amount of given liquid solvent does not depend upon –  
+    (A) Temperature (B) Pressure (C) Nature of Solute (D) Nature of Solvent
+
+14. Cannizzaro’s reaction is not given by –  
+    (A) (image: benzaldehyde with α-H)  
+    (B) (image: benzaldehyde without α-H)  
+    (C) HCHO  
+    (D) CH₃CHO
+
+15. The molar conductivity of a 0.1 mol L⁻¹ solution of KCl with electrolytic conductivity 0.0129 S cm⁻¹ at 298 K is –  
+    (A) 12.9 S cm² mol⁻¹ (B) 1.29 S cm² mol⁻¹ (C) 0.0129 S cm² mol⁻¹ (D) 129 S cm² mol⁻¹
+
+16. The amount of oxalic acid present in a solution can be determined by titrating with KMnO₄ solution in the presence of dil H₂SO₄. However dil HCl cannot be used in this because HCl,  
+    (A) reduces permanganate to Mn²⁺  
+    (B) oxidises oxalic acid to CO₂ and H₂O  
+    (C) gets oxidised by oxalic acid to chlorine  
+    (D) furnishes H⁺ ions in addition to those from oxalic acid.
+
+17. Which of the following compounds undergo nucleophilic substitution reaction most easily?  
+    (A) (image: nitrochlorobenzene, NO₂ para to Cl)  
+    (B) (image: nitrochlorobenzene, NO₂ ortho to Cl)  
+    (C) (image: chlorotoluene, CH₃ para to Cl)  
+    (D) (image: chlorobenzene)
+
+### Question Nos. 18 – 27 are Short Answer (SA-II) types and each carries 2 marks.
+
+18. What is Williamson synthesis? Write its one limitation.  
+19. Explain the following:  
+    (a) Kohlrausch’s law  
+    (b) Superconductors  
+20. Arrange the following complexes in correct order for the wavelength of absorption in the visible region giving suitable reason.  
+    [Ni(NO₂)₆]⁴⁻, [Ni(NH₃)₆]²⁺, [Ni(H₂O)₆]²⁺  
+21. Write difference between order of reaction and its molecularity.  
+22. Determine the moles of CaCl₂ (i=2.47) dissolved in 2.5 litre of water such that its osmotic pressure is 0.75 atm at 27°C.  
+23. Give the structure of major product  
+    (a) (image: styrene + HBr → Peroxide)  
+    (b) (image: p-nitrotoluene + Br₂ → UV light)  
+24. Give reasons for the following observations:  
+    (a) Benzoic acid does not undergo Friedel Crafts reaction.  
+    (b) Ethanal is more reactive towards nucleophilic addition reaction than propanone.  
+25. Justify the statement that elements of the first transition series possess properties different from those of heavier transition elements with special reference to –  
+    (a) complex formation  
+    (b) enthalpies of atomisation  
+26. (a) Assign reasons for each of the following:  
+       (i) Actinoid contraction is greater from element to element than Lanthanoid contraction.  
+       (ii) The transition metals generally form coloured compounds.  
+       (iii) Cu⁺ ion is not stable in aqueous solution.  
+    (b) (i) Give reactions to suggest the fact that D-glucose contains six carbon atoms in a straight chain and an aldehydic functional group.  
+       (ii) Which biomolecules act as biocatalyst?
+
+### Question Nos. 28 – 33 are Short Answer (SA-I) types and each carries 3 marks.
+
+28. (a) (i) Name the organic compound formed when temperature of benzenediazonium chloride solution is raised upto 283 K.  
+       (ii) Write the structure of amine produced by the Hofmann degradation of benzamide.  
+       (iii) Give the IUPAC name of p-Toluidine.  
+    **Or**  
+    (b) (i) Write short note on Sandmeyer reaction.  
+       (ii) Name a chemical test to distinguish ethylamine and aniline.
+
+29. (a) Show that the relative lowering of vapour pressure is equal to mole fraction of the solute.  
+    **Or**  
+    (b) Under what conditions do liquid–liquid binary solution show the properties of an ideal solution.
+
+30. (a) An ore of chromium is used for preparation of sodium dichromate. Identify the ore and write the balanced chemical equation involved in the preparation of sodium dichromate.  
+    **Or**  
+    (b) Describe the preparation of ethanal from  
+       (i) ethanol  
+       (ii) ethanoylchloride  
+       (iii) ethanoic acid
+
+31. Identify the structures of A, B and C.  
+    (a) (image: acetophenone →[KMnO₄, KOH] A →[dil. H₂SO₄] B →[SOCl₂][Heat] C)  
+    **Or**  
+    (b) (image: benzoic acid →[excess] H₂, Pd/BaSO₄ → A →[dil. NaOH] B →[H⁺][HCl] C)
+
+32. (a) A lead storage battery has been used for 20 days at the rate of two hours per day by drawing a constant current of 2 amperes. What would be the quantity of H₂SO₄ consumed by the battery? (Two electrons involved in the reaction)  
+    **Or**  
+    (b) By using standard EMF of cell, predict whether the reaction between silver metal and 1 molar sulphuric acid solution is feasible or not.  
+    (E° Ag⁺/Ag = +0.80 V)
+
+### Question Nos. 34 – 36 are Essay (E) types and each carries 5 marks.
+
+34. (a) (i) Explain the bonding in co-ordination compounds in terms of Werner’s postulate.  
+    (ii) CuSO₄·5NH₃ exists in two isomeric forms (A) and (B). Isomer (A) reacts with AgNO₃ to give white precipitate but does not react with BaCl₂. Isomer (B) gives white precipitate with BaCl₂ but does not with AgNO₃. Give the structural formula of isomers (A) and (B).  
+    **Or**  
+    (b) (i) Discuss briefly the use of co-ordination compounds in metal-lurgy of gold, estimation of hardness of water and photosynthesis.  
+    (ii) Name the type of structural isomerism when ambidentate ligands are attached to central metal ion.  
+    (iii) Why is [Co(NH₃)₆]³⁺ called low spin complex?
+
+35. (a) (i) Derive the integrated rate equation for a reaction whose rate constant has same unit as the rate of reaction.  
+    (ii) State a condition under which a bimolecular reaction may be kinetically of first order.  
+    **Or**  
+    (b) (i) The rate constant of the reaction at temperature 200 K is 10 times less than the rate constant at 400 K. What is the activation energy of the reaction?  
+    (ii) The rate expression for the reaction  
+       2H₂O₂ →[I⁻ alkaline medium] 2H₂O + O₂  
+       Rate = k [H₂O₂] [I⁻]  
+       Write the mechanism of the reaction.
+
+36. (a) An organic compound (A) C₇H₆O on treatment with Lucas reagent gives compound (B). Oxidation of (A) by CrO₃ gives compound (E) which is resistant to oxidation by mild oxidising agents. When (B) is heated with alcoholic KOH it gives compound (C) which can decolourise bromine water. Compound (C) undergoes hydroboration–oxidation to produce an alcohol (D) C₇H₈O. Predict the structure of compounds (A), (B), (C), (D) and (E).  
+    **Or**  
+    (b) An organic compound (A) C₇H₆O gives orange coloured azo dye with benzenediazonium chloride. When compound (A) reacts with sodium metal gives a salt (B) with liberation of hydrogen gas. Compound (B) on heating with carbon dioxide at 400 K under pressure of 4–7 atm gives compound (C). Acidification of (C) gives compound (D). Acetylation of (D) produces compound (E) C₉H₈O₂ which is widely used as antipyretic as well as analgesic. Predict the compound (A), (B), (C), (D) and (E).
+
+---
+
+**Total number of printed pages – 7**

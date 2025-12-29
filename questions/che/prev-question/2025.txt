@@ -1,0 +1,318 @@
+# PREDICTED CHEMISTRY (Theory) PAPER
+# 2025
+# Based on 2024-2026 Question Design Structure
+# Analysis Period: 2017-2024 Previous Questions + Book Content
+
+**Full Marks : 70**
+**Pass Marks : 21**
+**Time : Three hours**
+
+---
+
+## SECTION A: VERY SHORT ANSWER (VSA) QUESTIONS (7 × 1 = 7 marks)
+
+### Question Nos. 1 – 7 are Very Short Answer types of 1 mark each.
+
+1. Why does the molar conductivity of a weak electrolyte increase sharply with dilution?
+   [Reasoning-based: Electrochemistry - High frequency topic that tests understanding over definition]
+
+2. A substance 'X' when added to blood prevents clotting. What is the action of 'X' and why does it work?
+   [Application-based: Coordination compounds - EDTA chelation preventing Ca²⁺ from forming clots]
+
+3. For a reaction A → B, the rate constant is 2.5 × 10⁻³ s⁻¹. What is the order of the reaction? Justify.
+   [Reasoning from units - Chemical Kinetics - Frequently asked concept]
+
+4. Chlorobenzene is less reactive than benzyl chloride towards nucleophilic substitution. Give reason.
+   [Application-based: Haloalkanes - Tests understanding of resonance and C-X bond nature]
+
+5. Why do we add a small amount of sodium cyanide to the zinc plates in a Daniel cell?
+   [Application-based: Electrochemistry - Prevents local action/polarization]
+
+6. An organic compound gives a positive iodoform test but does not reduce Fehling's solution. Identify the functional group present.
+   [Reasoning-based: Aldehydes & Ketones - Must be methyl ketone, not aldehyde]
+
+7. What happens when a native protein is subjected to heating? Give the term used for this process.
+   [Application: Biomolecules - Denaturation concept]
+
+---
+
+## SECTION B: OBJECTIVE/MCQ QUESTIONS (10 × 1 = 10 marks)
+
+### Question Nos. 8 – 17 are Objective types carrying 1 mark each. Choose and rewrite the best answer.
+
+8. Which of the following gases does NOT obey Henry's law when dissolved in water?
+   (A) O₂
+   (B) N₂
+   (C) HCl
+   (D) He
+   [Exception-based: Solutions - HCl reacts with water]
+
+9. The number of unpaired electrons in [Co(H₂O)₆]²⁺ (high spin) is:
+   (A) 1
+   (B) 2
+   (C) 3
+   (D) 4
+   [CFT application: Coordination Compounds - d⁷ in weak field]
+
+10. For a first-order reaction, the time required for 99.9% completion compared to 50% completion (t₀.₅) is:
+    (A) 5 times
+    (B) 10 times
+    (C) 2 times
+    (D) 100 times
+    [Application: Chemical Kinetics - Using k = 0.693/t₁/₂]
+
+11. Among the following, which compound will give positive Fehling's test?
+    (A) Sucrose
+    (B) Cellulose
+    (C) Maltose
+    (D) Starch
+    [Biomolecules - Reducing vs non-reducing sugars]
+
+12. In the extraction of copper, the matte obtained in the Bessemer converter contains:
+    (A) Cu₂S + FeS
+    (B) Cu₂S only
+    (C) Cu₂O + FeO
+    (D) CuO + Fe₂O₃
+    [Metallurgy - Process-specific question]
+
+13. Which of the following has the highest boiling point?
+    (A) 1-Chloropropane
+    (B) 2-Chloropropane
+    (C) 1-Bromopropane
+    (D) 2-Bromopropane
+    [Application: Haloalkanes - Based on molecular mass and branching]
+
+14. In a galvanic cell, the salt bridge is used to:
+    (A) Allow flow of electrons
+    (B) Reduce the resistance of the electrolyte
+    (C) Maintain electrical neutrality of the cell solutions
+    (D) Increase the rate of the reaction
+    [Electrochemistry - Concept-based]
+
+15. The catalyst used in Rosenmund reduction is:
+    (A) Pt/BaSO₄
+    (B) Pd/BaSO₄
+    (C) Ni
+    (D) V₂O₅
+    [Aldehydes & Ketones - Named reaction catalyst]
+
+16. Which of the following lanthanoid ions is diamagnetic?
+    (A) La³⁺
+    (B) Ce³⁺
+    (C) Eu³⁺
+    (D) Lu³⁺
+    [Exception: d and f Block - La³⁺(4f⁰) and Lu³⁺(4f¹⁴) are diamagnetic]
+
+17. The product obtained when phenol is treated with CHCl₃ and aqueous NaOH is:
+    (A) Benzyl chloride
+    (B) Chlorobenzene
+    (C) Salicylaldehyde
+    (D) Anisole
+    [Phenol reactions - Reimer-Tiemann reaction]
+
+---
+
+## SECTION C: SHORT ANSWER (SA-II) QUESTIONS (10 × 2 = 20 marks)
+
+### Question Nos. 18 – 27 are Short Answer types and each carries 2 marks.
+
+18. (a) Define elevation in boiling point.
+    (b) A 0.5% solution of potassium chloride was found to freeze at −0.24°C. Calculate the van't Hoff factor for this solution. (Kf for water = 1.86 K kg mol⁻¹)
+    [Solutions: Numerical + Definition]
+
+19. The standard electrode potential of Cu²⁺/Cu is +0.34 V and that of Cu⁺/Cu is +0.52 V. Calculate E° for Cu²⁺/Cu⁺.
+    [Electrochemistry: Numerical involving electrode potential relationship]
+
+20. Explain why:
+    (i) Transition metals act as good catalysts.
+    (ii) The +2 oxidation state is more stable for Mn than Fe.
+    [d-Block Elements: Reasoning-based]
+
+21. Write the IUPAC name and draw the structure of the coordination isomer of [Co(NH₃)₆][Cr(CN)₆].
+    [Coordination Compounds: IUPAC naming + isomerism]
+
+22. Predict the products when:
+    (i) 2-Chlorobutane is heated with alcoholic KOH.
+    (ii) Chlorobenzene is treated with sodium metal in dry ether.
+    [Haloalkanes: Cross-chapter - E2 elimination + Wurtz-Fittig]
+
+23. How would you distinguish between:
+    (i) Phenol and cyclohexanol
+    (ii) Propan-1-ol and propan-2-ol
+    Give one chemical test for each.
+    [Alcohols and Phenols: Distinction tests]
+
+24. Explain the following:
+    (i) Methanal is more reactive than acetone towards nucleophilic addition.
+    (ii) pKa of chloroacetic acid is lower than that of acetic acid.
+    [Aldehydes, Ketones and Carboxylic Acids: Reasoning]
+
+25. What is the Gabriel phthalimide synthesis? Why cannot it be used for preparing aromatic amines?
+    [Amines: Named reaction + limitation]
+
+26. (i) Define peptide linkage.
+    (ii) Write the structure of dipeptide formed from glycine and alanine.
+    [Biomolecules: Definition + structure]
+
+27. The rate constant of a first-order reaction is 6.93 × 10⁻² min⁻¹. Calculate:
+    (i) Half-life of the reaction
+    (ii) Time required for 75% completion of the reaction
+    [Chemical Kinetics: Standard numerical]
+
+---
+
+## SECTION D: SHORT ANSWER (SA-I) QUESTIONS (6 × 3 = 18 marks)
+
+### Question Nos. 28 – 33 are Short Answer types and each carries 3 marks.
+
+28. **Either:**
+    (a) Derive the integrated rate equation for a first-order reaction.
+    (b) What is the effect of temperature on the rate constant of a reaction? Write the Arrhenius equation.
+    [Chemical Kinetics: Theory - 1.5+1.5=3]
+
+    **Or:**
+    (c) A reaction is found to have activation energy of 50 kJ mol⁻¹. How many times will the rate of reaction increase if the temperature increases from 300 K to 320 K? (R = 8.314 J K⁻¹ mol⁻¹)
+    [Chemical Kinetics: Numerical - Arrhenius equation application]
+
+29. **Either:**
+    (a) For the complex [Fe(CN)₆]³⁻, determine:
+        (i) The oxidation state of iron
+        (ii) The hybridisation involved
+        (iii) Predict whether it is paramagnetic or diamagnetic (using VBT)
+    [Coordination Compounds: VBT application - 1+1+1=3]
+
+    **Or:**
+    (b) On the basis of Crystal Field Theory, explain:
+        (i) The colours of transition metal complexes
+        (ii) The difference in magnetic properties of [CoF₆]³⁻ and [Co(NH₃)₆]³⁺
+    [Coordination Compounds: CFT application]
+
+30. Give reasons for the following observations:
+    (a) Bond enthalpy of F₂ is less than that of Cl₂.
+    (b) All the bonds in PCl₅ are not equivalent.
+    (c) Sulphur shows a maximum +6 oxidation state but oxygen shows a maximum +2 oxidation state.
+    [p-Block Elements: Reasoning - 1×3=3]
+
+31. Convert the following:
+    (a) Benzene to acetophenone
+    (b) Acetaldehyde to but-2-enal (crotonaldehyde)
+    (c) Benzoic acid to aniline
+    [Cross-chapter Organic Conversions: 1×3=3 - combines Friedel-Crafts, Aldol, Hofmann]
+
+32. **Either:**
+    (a) Define the following with one example each:
+        (i) Antiseptics
+        (ii) Antacids
+        (iii) Antihistamines
+    [Chemistry in Everyday Life: 1×3=3]
+
+    **Or:**
+    (b) Distinguish between:
+        (i) Biodegradable and non-biodegradable polymers
+        (ii) Thermoplastic and thermosetting polymers
+        (iii) Addition and condensation polymers
+    [Polymers: Definitions - 1×3=3]
+
+33. (a) Write the mechanism of hydration of ethene in the presence of dilute sulphuric acid.
+    (b) Why is butan-1-ol more soluble in water than diethyl ether, though both have the same molecular formula?
+    [Alcohols and Ethers: Mechanism + Application - 2+1=3]
+
+---
+
+## SECTION E: ESSAY TYPE QUESTIONS (3 × 5 = 15 marks)
+
+### Question Nos. 34 – 36 are Essay types and each carries 5 marks.
+
+34. **Either:**
+    (a) (i) State and explain Raoult's law for a solution containing volatile components.
+        (ii) An aqueous solution of glucose (MW = 180) shows a boiling point elevation of 0.52°C. Calculate the molality of the solution. (Kb for water = 0.52 K kg mol⁻¹)
+        (iii) Explain why a person suffering from high blood pressure should consume less NaCl.
+        [3+1.5+0.5=5] [Solutions: Multi-part including real-life application]
+
+    **Or:**
+    (b) (i) What is a colloidal solution? Give two examples each of lyophilic and lyophobic sols.
+        (ii) Explain the electrophoresis phenomenon.
+        (iii) What is the Hardy-Schulze rule?
+        (iv) A colloidal solution of Fe(OH)₃ is positively charged. Which of the following electrolytes will be most effective in coagulating it: NaCl, Na₂SO₄, or Na₃PO₄?
+        [1+1+1+2=5] [Surface Chemistry: Multi-concept]
+
+35. **Either:**
+    (a) Describe the preparation of potassium dichromate from chromite ore. Write balanced equations.
+    (b) What happens when an acidified solution of potassium dichromate is treated with:
+        (i) H₂S
+        (ii) FeSO₄
+    (c) Why is the E° value of the Mn³⁺/Mn²⁺ couple more positive than that of Fe³⁺/Fe²⁺?
+    [d-Block Elements: Preparation + Reactions + Reasoning - 3+1+1=5]
+
+    **Or:**
+    (d) Describe the manufacture of ammonia by Haber's process. Why is iron used as the catalyst? What is the role of molybdenum?
+    (e) Complete the following reactions:
+        (i) P₄ + SO₂Cl₂ →
+        (ii) XeF₄ + O₂F₂ →
+    [p-Block Elements: Industrial process + inorganic reactions - 3+2=5]
+
+36. **Either:**
+    (a) An organic compound [A] with molecular formula C₈H₈O forms an orange-red precipitate with 2,4-DNP reagent and gives a yellow precipitate with I₂/NaOH. It does not reduce Tollens' reagent or Fehling's reagent. On drastic oxidation with chromic acid, it gives a carboxylic acid [B] having molecular formula C₇H₆O₂. Deduce the structures of compounds [A], and [B] and write the reactions involved.
+    [Aldehydes and Ketones: Organic identification - 5 marks]
+
+    **Or:**
+    (b) Account for the following:
+        (i) Aniline does not undergo Friedel-Crafts reaction.
+        (ii) Aromatic primary amines cannot be prepared by Gabriel phthalimide synthesis.
+        (iii) Diazonium salts of aromatic amines are more stable than those of aliphatic amines.
+        (iv) Primary amines have higher boiling points than tertiary amines of similar molecular mass.
+        (v) Amines are basic in nature.
+    [Amines: Reasoning-based - 1×5=5]
+
+---
+
+## ADDITIONAL PREDICTED IMPORTANT TOPICS FOR REVISION:
+
+### HIGH-FREQUENCY TOPICS (Based on 2017-2024 Analysis):
+
+**Physical Chemistry:**
+1. Nernst equation and EMF calculations
+2. Kohlrausch law and its applications
+3. Integrated rate equations (zero and first order)
+4. Van't Hoff factor and colligative properties
+5. Henry's law applications and exceptions
+
+**Inorganic Chemistry:**
+1. Preparation of K₂Cr₂O₇ and KMnO₄ from ores
+2. Lanthanoid contraction and its consequences
+3. IUPAC nomenclature of coordination compounds
+4. Crystal Field Theory (CFT) and splitting diagrams
+5. Interhalogen compounds and noble gas compounds
+
+**Organic Chemistry:**
+1. SN1 and SN2 mechanisms with stereochemical outcomes
+2. Named reactions: Sandmeyer, Rosenmund, Cannizzaro, Aldol, HVZ
+3. Conversions involving multiple functional group changes
+4. Distinction tests between similar compounds
+5. Carbohydrate structures (Haworth projections of glucose and fructose)
+6. DNA vs RNA comparison
+
+### CASE-STUDY TYPE QUESTIONS (NEW PATTERN):
+
+Possible topics for case-study based 3-mark questions:
+1. Lead storage battery and its reactions
+2. Rusting of iron (electrochemical theory)
+3. Enzyme action mechanism
+4. Vitamin deficiency and daily life applications
+5. Coordination compounds in biological systems (hemoglobin, chlorophyll)
+
+---
+
+## NOTE ON QUESTION DESIGN:
+
+- Questions emphasize REASONING over definitions (as per guide)
+- Cross-chapter organic conversions are included
+- Real-life applications are integrated (biological, industrial contexts)
+- MCQs target exceptions and specific conditions
+- Essay questions are modular (composed of smaller sub-parts)
+- Each unit has representation as per 4+ marks minimum rule
+
+---
+
+**END OF PREDICTED QUESTION PAPER 2025**
+**Prepared based on systematic analysis of 2017-2024 papers and 2024-2026 syllabus design**

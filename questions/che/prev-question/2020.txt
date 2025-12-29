@@ -1,0 +1,119 @@
+
+
+# XXII Chm (T) 17/20  
+**CHEMISTRY (Theory)**  
+**2020**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. KBr crystal does not show Frenkel defect. Give reason.  
+2. Atoms of element B (as anions) make CCP and those of element A (as cations) occupy all the octahedral voids. Predict the formula of the compound.  
+3. What is meant by ‘limiting molar conductivity’?  
+4. Why does physisorption decrease with rise of temperature?  
+5. Copper (I) has d¹⁰ configuration while copper (II) has d⁹ configuration, still copper (II) is more stable in aqueous solution than copper (I). Assign reason.  
+6. A solution of bromine is methanol or ethanol cannot be used for the detection of unsaturation in organic compounds. Why?  
+7. Write the structure of the isomer that will have the lowest boiling point of all the isomers of C₄H₉Cl.  
+8. Name the sugar formed when a nucleotide from DNA containing thymine is hydrolysed.  
+9. Why is bakelite a thermosetting polymer?  
+10. Why is the use of aspartame limited to cold foods and drinks?
+
+### Question Nos. 11 – 14 are Objective types carrying 1 mark each.
+
+11. Two faradays of electricity are passed through a solution of CuSO₄. The mass of copper deposited at the cathode (at mass of Cu=63.5 amu) is  
+    (A) 2 g  
+    (B) 127 g  
+    (C) 31.75 g  
+    (D) 63.5 g
+
+12. Which of the following is kept under water?  
+    (A) White phosphorus  
+    (B) Sodium metal  
+    (C) Sulphur  
+    (D) Red phosphorus
+
+13. The colour of which of the following compounds is NOT due to d–d transition?  
+    (A) CoCl₂  
+    (B) KMnO₄  
+    (C) Cr₂(SO₄)₃  
+    (D) NiSO₄
+
+14. Which of the following is the IUPAC name of [Pt(NH₃)₂Cl(NO₂)]?  
+    (A) Platinum diamine chloronitrite  
+    (B) Chloronitrito–N–ammine platinum–II  
+    (C) Diamminechlorido nitrito–N–platinum–II  
+    (D) Diammine chloronitrito–N–platinate
+
+### Question Nos. 15 – 24 are Short Answer (SA-II) types of 2 marks each.
+
+15. What type of defect can arise when Sn²⁺ (as SrCl₂) is added as impurity in ionic solid NaCl. Justify your answer.  
+16. Why molecularity is applicable only for elementary reactions and order is applicable for elementary as well as complex reactions?  
+17. An aqueous solution of gas ‘A’ gave the following reactions:  
+    (i) It decolourised an acidified KMnO₄ solution.  
+    (ii) On boiling with H₂O₂ followed by cooling and then adding an aqueous solution of BaCl₂, a white precipitate insoluble in dil. HCl was obtained.  
+    Identify the gas ‘A’ and give the equation for step (ii).  
+18. What is spectrochemical series? Explain the difference between a weak field ligand and a strong field ligand.  
+19. Give the equations for the preparation of 1-Iodobutane from  
+    (i) 1–butanol and  
+    (ii) 1–chlorobutane  
+20. From the type of hybridisation with respect to haloalkanes and haloarenes, predict the reactivity of haloarenes towards nucleophilic substitution in comparison to haloalkanes.  
+21. Explain the following:  
+    (i) Diazonium salts of aromatic amines are more stable than those of aliphatic amines.  
+    (ii) Amines are less acidic than alcohols of comparable molecular masses.  
+22. A saturated monoamine liberates nitrogen gas on reaction with nitrous acid in cold condition. On heating with methyl iodide it forms quaternary ammonium iodide (mol. mass = 215). Deduce the formula of the amine. (Given at. mass of iodine = 127).  
+23. Name the polymer which is used for making non-stick utensils and describe the preparation of it.  
+24. How are antiseptics different from disinfectants? Is chlorine in low concentration (0.2 to 0.4 ppm) antiseptic or disinfectant?
+
+### Question Nos. 25 – 31 are Short Answer (SA-I) types of 3 marks each.
+
+25. Calculate the E.M.F of the cell,  
+   Mg(s)|Mg²⁺(0.1M)||Ag⁺(1×10⁻³M)|Ag(s)  
+   E°Ag⁺/Ag = +0.8 V, E°Mg²⁺/Mg = –2.37 V  
+   What happens to the E.M.F. if the concentration of Ag⁺ is decreased to 1×10⁻⁴ M? [Given log 5 = 0.6990]  
+26. What is the relation between rate constant and activation energy of a reaction? Illustrate the effect of a negative catalyst on activation energy by plotting a curve between the reaction co-ordinate and energy.  
+27. Give reasons for the following statements:  
+    (a) Smoke from fire often has blue tinge  
+    (b) Gelatin is generally added to ice cream  
+    (c) Lyophilic sols are called reversible colloids  
+28. Differentiate between ‘Roasting’ and ‘Calcination’ with one example each.  
+29. Write the stepwise process for the preparation of potassium dichromate from chromite ore.  
+30. What is Aldol condensation? Describe it with suitable example each for the formation of aldol and ketol.
+
+31. (i) Assign D– and L– configuration of α–amino acids for the following structures I and II.  
+   (image of two α-amino acids shown)  
+   (ii) On electrolysis in acidic medium amino acids migrate towards the cathode while in alkaline medium they migrate towards anode. Explain.
+
+### Question Nos. 32 – 34 are Essay (E) types of 5 marks each.
+
+**Either**
+
+32. (a) Define colligative properties.  
+   (b) Establish the relationship between the relative lowering of vapour pressure of a solution and mole fraction of the solute in it when the solvent alone is volatile.  
+   (c) The van’t Hoff factor (i) of a solution is more than one. What does it indicate?
+
+**Or**
+
+33. (i) Why are halogens placed in Group 17?  
+   (ii) Halogens except fluorine exhibit higher oxidation state. Explain why.  
+   (iii) Why are boiling points of noble gases very low? How the boiling points vary on going down the group (gr-18)?
+
+**Either**
+
+34. (a) An organic compound ‘A’ having molecular formula C₉H₁₀O gives a characteristic colour with FeCl₃ solution. When ‘A’ is treated with CO₂ and NaOH at 400 K under pressure, compound ‘B’ is obtained. The compound ‘B’ upon acidification gives compound ‘C’ which reacts with acetyl chloride to form ‘D’ which is a popular pain killer. Deduce the structures of A, B, C and D.  
+   (b) Predict the products of the following reaction  
+   CH₃CH₂CH₂–O–CH₃ + HBr → (373 K)  
+
+**Or**
+
+   Any other standard 5-mark organic conversion question from the remaining part of the paper.
+
+---
+
+**Total number of printed pages – 7**  
+**No. of copies 25000**

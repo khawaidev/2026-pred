@@ -1,0 +1,24 @@
+{
+    "chapter_title": "Chapter 11: Organisms and Populations",
+    "unit_overview": "Diversity is not only a characteristic of living organisms but also of content in biology textbooks. Ecology is one such thread which gives us a holistic perspective to biology. The essence of biological understanding is to know how organisms, while remaining an individual, interact with other organisms and physical habitats as a group and hence behave like organised wholes, i.e., population, community, ecosystem or even as the whole biosphere. This unit describes as well as takes a critical view of anthropogenic environmental degradation and the socio-political issues it has raised.",
+    "sections": [
+        {
+            "section_number": "11.1",
+            "section_title": "Organism and Its Environment",
+            "content": "Ecology studies interactions among organisms and between organisms and their physical (abiotic) environment at four levels: organisms, populations, communities and biomes.\n\nMajor abiotic factors:\n• Temperature: decisive factor; most organisms active between 0–45°C; extremophiles beyond this range.\n• Water: essential for life; salinity, pH affect distribution (euryhaline vs stenohaline organisms).\n• Light: required for photosynthesis; influences flowering, foraging, migration and diurnal/nocturnal rhythms.\n• Soil: texture, pH, mineral composition determine vegetation type.\n\nResponses to abiotic factors:\n1. Regulate (homeostasis) – e.g., birds, mammals\n2. Conform – most invertebrates, plants (~99% species)\n3. Migrate – temporary movement to favourable areas\n4. Suspend – hibernation, aestivation, diapause, spore formation\n\nEcogeographical rules: Bergman’s, Allen’s, and Jordan’s rules observed in distribution patterns."
+        },
+        {
+            "section_number": "11.2",
+            "section_title": "Populations",
+            "content": "A population is a group of individuals of the same species occupying a well-defined area, sharing or competing for similar resources and capable of interbreeding.\n\nPopulation attributes (collective properties):\n• Natality and mortality (per capita birth and death rates)\n• Sex ratio\n• Age distribution (represented by age pyramids: expanding, stable, declining)\n• Population density (N)\n\nPopulation growth:\n1. Exponential growth (J-shaped curve): dN/dt = (b – d) × N → Nₜ = N₀eʳᵗ (when resources unlimited)\n2. Logistic growth (S-shaped/sigmoid): dN/dt = rN (K – N)/K; K = carrying capacity\n\nLife-history strategies:\n• r-selected species: high reproduction, low survival\n• K-selected species: low reproduction, high parental care\n\nPopulation interactions:\n• Mutualism (+/+)\n• Commensalism (+/0)\n• Amensalism (–/0)\n• Predation (+/–)\n• Parasitism (+/–)\n• Competition (–/–)\nGause’s Competitive Exclusion Principle: two species competing for identical resources cannot coexist indefinitely."
+        },
+        {
+            "section_title": "Summary",
+            "content": "Ecology at organism and population levels deals with how organisms cope with varying environmental conditions and how populations grow and interact. Major abiotic factors are temperature, water, light and soil. Organisms may regulate, conform, migrate or suspend activity to survive stress. Populations have natality, mortality, age structure and growth patterns (exponential or logistic). Population size is regulated by resources (carrying capacity) and interactions with other species through mutualism, predation, parasitism, competition, commensalism and amensalism."
+        },
+        {
+            "section_title": "Exercises",
+            "content": "1. How is diapause different from hibernation?\n2. If a marine fish is placed in a freshwater aquarium, will the fish be able to survive? Why?\n3. Define phenotypic adaptation. Give one example.\n4. Most living organisms cannot survive at temperatures above 45°C. How are some microbes able to live in habitats with temperatures exceeding 100°C?\n5. List the attributes that populations possess but not individuals.\n6. If a population growing exponentially is continued to be provided with unlimited resources, what would happen to its growth curve?\n7. Comment upon the growth curves — exponential and logistic.\n8. Define carrying capacity.\n9. What is an age pyramid? Draw age pyramids for human population that is (i) expanding, (ii) stable, (iii) declining.\n10. Define zero population growth rate.\n11. Why are green plants not found beyond a certain depth in the ocean?\n12. Distinguish between ectotherms and endotherms.\n13. Define mutualism and commensalism with examples.\n14. Define Gause’s competitive exclusion principle with a suitable example.\n15. Explain resource partitioning with an example."
+        }
+    ]
+}

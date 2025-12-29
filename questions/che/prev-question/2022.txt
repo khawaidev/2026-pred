@@ -1,0 +1,132 @@
+
+
+# XXII Chm (T) 17/22  
+**CHEMISTRY (Theory)**  
+**2022**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+---
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. A compound formed by elements A and B has the A atoms forming a ccp lattice and the B atoms occupy half of the tetrahedral voids. What is the co-ordination number of B atoms in the crystal?  
+2. Identify the product formed at the cathode during electrolysis of aqueous solution of MgSO₄.  
+3. A key reaction in the upper atmosphere is O₃(g) + O(g) → 2O₂(g). The Eₐ for the forward reaction is 19 kJ, and the ΔHᵣₓₙ is –392 kJ. What will be the Eₐ for the reverse reaction?  
+4. In metallurgy what is meant by concentration?  
+5. Why does scandium show preferably (+3) oxidation state?  
+6. Identify the product formed when phenyl magnesium bromide undergoes hydrolysis.  
+7. Why is the boiling point of ethanol higher than its isomer methoxymethane?  
+8. Methanal forms cyanohydrin with HCN in the presence of a base much faster than acetone. Why?  
+9. Benzamide, C₆H₅CONH₂ on reduction with LiAlH₄ followed by hydrolysis gives an amine. It also undergoes Hofmann’s bromamide reaction (with Br₂/KOH) and forms amine. What will be the difference between the two amines?  
+10. Identify the monomer of the polymer represented as –[CH₂–CHCl]ₙ–.
+
+### Question Nos. 11 – 14 are Objective types carrying 1 mark each. Choose and rewrite the best answer.
+
+11. Which one of the following statements is incorrect for a voltaic cell?  
+    (A) It converts chemical energy to electrical energy.  
+    (B) It uses electrical energy to carry out chemical changes.  
+    (C) It is based on a redox reaction.  
+    (D) It has –ΔG.
+
+12. Trivalent ion of which of the following lanthanide metals is colourless?  
+    (A) La  
+    (B) Ce  
+    (C) Pr  
+    (D) Nd
+
+13. In metal carbonyls the ligand is ___________.  
+    (A) carbon dioxide  
+    (B) carbon monoxide  
+    (C) carbonate  
+    (D) aldehydes and ketones
+
+14. The IUPAC name of the compound  
+   (image: benzene ring with –COOH at 1 and 4 positions) is  
+    (A) Phthalic acid  
+    (B) Benzene-1,2-dioic acid  
+    (C) Cyclohexane-1,2-dicarboxylic acid  
+    (D) Cyclohexane-1,2-dioic acid
+
+### Question Nos. 15 – 24 are Short Answer (SA-II) types and each carries 2 marks.
+
+15. Classify solids into different types on the basis of the arrangement of constituent particles.  
+16. The rate of decomposition of N₂O₅ to NO₂ and O₂ is expressed as  
+   k = (2.303/t) log(X₀/Xₜ)  
+   where X₀ and Xₜ are the initial concentration and concentration at time t of N₂O₅. Show that the half-life period of the reaction is independent of X₀.  
+17. Platinum crystallizes in a face-centered cubic lattice with all atoms at the lattice points. Calculate the mass of a unit-cell of the metallic crystal (Atomic mass of platinum = 195 amu).  
+18. When hydrogen gas is used as fuel the combustion reaction is represented as  
+   2H₂(g) + O₂(g) → 2H₂O(g). When [O₂] is decreasing at 0.23 mol L⁻¹ s⁻¹, at what rate is [H₂O] increasing?  
+19. Illustrate how leaching technique is used for extraction of gold.  
+20. Sulphur dioxide has reducing as well as oxidizing property. Write two reactions to illustrate the character.  
+21. Describe how Sandmeyer reaction can be used as a method for converting aniline to chlorobenzene.  
+22. Compare the two disaccharides, Sucrose and Maltose regarding their reducing/non-reducing character.  
+23. Based on the polymerization reaction mode, identify what type of polymers will be formed by the following monomers:  
+    (i) 1,3-butadiene  
+    (ii) ε-aminopentanoic acid  
+24. How many bases are present in nucleic acids? Which one of them is not present in DNA?
+
+### Question Nos. 25 – 31 are Short Answer (SA-I) types and each carries 3 marks.
+
+25. 1M HNO₃ does not dissolve gold metal to form 1M Au³⁺ solution. Explain this using the following two half reactions:  
+    (i) NO₃⁻ + 4H⁺ + 3e⁻ → NO + 2H₂O, E° = 0.96 V  
+    (ii) Au³⁺ + 3e⁻ → Au, E° = 1.5 V  
+26. What are dispersed phase and dispersion medium in a colloid? Which substance is present as dispersion medium in aquasols.  
+27. Give reason for  
+    (a) The first ionization enthalpy of chromium is very low but the second ionization enthalpy is very high.  
+    (b) Titrimetric analysis with potassium permanganate is carried out in the presence of acid. However hydrochloric acid is not used in such titrations.  
+28. For the complex compound [Co(en)₂Cl₂]Cl, give:  
+    (a) the coordination number of the metal ion  
+    (b) the oxidation number of the central metal ion  
+    (c) the IUPAC name  
+29. Starting from phenol how can you prepare methoxybenzene? Give the name of the method.  
+30. Write two methods to carry out the conversion of CH₃CHO to CH₃COCH₃.  
+31. What are antihistamines? Give an example.
+
+### Question Nos. 32 – 34 are Essay (E) types and each carries 5 marks.
+
+**Either**
+
+32. (a) A sample of rubbing alcohol contains 122 g of isopropyl alcohol (C₃H₇OH) and 55 g of water. What are the mole fractions of alcohol and water?  
+   (b) The freezing point depression constant (Kf) values of water and cyclohexane are 1.86 K kg mol⁻¹ and 20.1 K kg mol⁻¹ respectively. Which one of the two solvents will be used in measuring freezing point depression for determining the molar mass of an unknown soluble solute? Give reason.  
+   (c) How does common salt added on meat as preservative prevent growth of bacteria?  
+   (d) Ethylene glycol is used as an antifreeze in car radiator water. Calculate the minimum molal concentration of ethylene glycol solution that will protect the car radiator from freezing at –10°C.  
+   (e) The partial pressure of carbon dioxide gas inside a bottle of a carbonated soft drink is 4 atm at 25°C. How many moles of CO₂ are dissolved in a 355 mL can?  
+   (The Henry’s law constant for CO₂ dissolved in water is 3.30×10⁻² mol L⁻¹ atm⁻¹ at 25°C).  
+   (f) The boiling point of 0.1m aqueous NaCl solution is higher than that of 0.1m aqueous glucose solution. Give reason.
+
+**Or**
+
+33. (a) How is nitric acid manufactured by Ostwald’s process?  
+   3+2=5  
+   (b) How is XeF₂ prepared? What happens when it is hydrolyzed completely?  
+   (c) Why do the halogens show an oxidation state of –1?  
+
+**Or**
+
+   (d) How is phosphine prepared in the laboratory?
+
+**Either**
+
+34. **Either**  
+    (a) Compound A (mol. formula C₇H₈) is an unsymmetrical alkene. On treatment with HBr, A forms a tertiary bromide B. Identify A, B and write the mechanism of the hydrolysis reaction of B with aqueous KOH.  
+    3+2=5  
+    (b) Methylbromide, CH₃Br can be prepared by treating methanol with HBr but not with NaBr. Explain why.  
+
+**Or**
+
+   (c) An aromatic hydrocarbon (C₇H₈) undergoes electrophilic monosubstitution with Br₂/Fe to give compound A. On treatment with concentrated nitric acid in the presence of concentrated sulphuric acid compound A is converted to compound B as major product. Identify A, B and write the mechanism of the conversion reaction of A to B.  
+   (d) Benzyl chloride is more reactive than its isomeric form 1-chloro-4-methylbenzene towards hydrolysis reaction. Give reason.
+
+   (e) Ferric ion is more stable than ferrous ion. However when finely powdered iron reacts with hydrochloric acid, ferrous chloride is produced. Give reason.  
+   (f) Why does oxygen rarely show positive oxidation state while the other group 16 elements show more positive oxidation state?
+
+---
+
+**Total number of printed pages – 7**  
+**No. of copies 25000**

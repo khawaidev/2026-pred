@@ -1,0 +1,60 @@
+
+
+Subject    : PHYSICS  
+Paper      : Theory  
+Class      : XII  
+Full Marks : 70  
+Time       : 3 Hours  
+I. WEIGHTAGE TO OBJECTIVES (2024–25)
+
++------------------------+-------+------------+
+| Objectives             | Marks | Percentage |
++------------------------+-------+------------+
+| Knowledge (K)          | 14    | 20%        |
+| Understanding (U)      | 32    | 46%        |
+| Application (A)        | 21    | 30%        |
+| Skill (S)              | 3     | 04%        |
++------------------------+-------+------------+
+| TOTAL                  | 70    | 100%       |
++------------------------+-------+------------+
+II. WEIGHTAGE TO FORMS OF QUESTIONS (2024–25)
+
++-----------------------------+----------------+------------------+-------+------------+
+| Form of Questions           | No. of Qns     | Time (Minutes)   | Marks | Percentage |
++-----------------------------+----------------+------------------+-------+------------+
+| Essay / Long Answer (ELA)   | 3              | 60               | 15    | 21%        |
+| Short Answer (SA-I)         | 6              | 36               | 18    | 26%        |
+| Short Answer (SA-II)        | 10             | 40               | 20    | 29%        |
+| Very Short Answer (VSA)     | 10             | 30               | 10    | 14%        |
+| MCQ                         | 7              | 14               | 7     | 10%        |
++-----------------------------+----------------+------------------+-------+------------+
+| TOTAL                       | 36             | 180              | 70    | 100%       |
++-----------------------------+----------------+------------------+-------+------------+
+III. WEIGHTAGE TO CONTENT (2024–25)
+
++------+-----------------------------------------------+-------+------------+
+| Unit | Contents                                      | Marks | Percentage |
++------+-----------------------------------------------+-------+------------+
+| I    | Electrostatics                                 | 09    | 12%        |
+| II   | Current Electricity                            | 07    | 10%        |
+| III  | Magnetic Effect of Current & Magnetism        | 09    | 12%        |
+| IV   | Electromagnetic Induction & Alternating Curr. | 08    | 11%        |
+| V    | Electromagnetic Waves                          | 03    | 05%        |
+| VI   | Optics                                         | 15    | 23%        |
+| VII  | Dual Nature of Matter                          | 05    | 07%        |
+| VIII | Atoms and Nuclei                               | 07    | 10%        |
+| IX   | Electronic Devices                             | 07    | 10%        |
++------+-----------------------------------------------+-------+------------+
+| TOTAL                                                | 70    | 100%       |
++-----------------------------------------------------+-------+------------+
+IV. SCHEME OF SECTIONS
+
+Nil
+V. SCHEME OF OPTIONS (2024–25)
+
+Internal option may be given in Essay Type Question & SA-I.
+VI. DIFFICULTY LEVEL (2024–25)
+
+Difficult : 30%  
+Average   : 50%  
+Easy      : 20%  

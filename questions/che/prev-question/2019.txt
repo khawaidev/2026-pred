@@ -1,0 +1,98 @@
+# XXII Chm (T) 17/19  
+**CHEMISTRY (Theory)**  
+**2019**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. Why is Henry’s law not applicable to dissolution of hydrogen chloride gas in water?  
+2. In the electrode of first kind Cl₂/Cl⁻, the electrode material Cl₂ is a nonconductor. How can the electron transfer be carried out with the ion Cl⁻?  
+3. In Haber’s process of ammonia synthesis, presence of traces of H₂S retards the rate of the reaction. Why?  
+4. When copper is extracted from pyrite ore, the molten copper metal in the Bessemer converter is contaminated with basic FeO impurity. Suggest a flux that can be used to remove the impurity as slag.  
+5. What is the most common oxidation state of the Actinoids?  
+6. Write the Fischer structure of (R)-2-Bromobutane.  
+7. Identify the monomers of the polymer  
+   –CH₂–CH–CH₂–CH–CH₃  
+   |         |  
+   CH₃      CH₃  
+8. An amine is synthesized by Gabriel phthalimide synthesis. Compare its basicity with aniline.  
+9. Why are ketones less reactive than aldehydes?  
+10. How will you synthesize the isomeric ether of benzyl alcohol by Williamson synthesis?
+
+### Question Nos. 11 – 14 are Objective types carrying 1 mark each.
+
+11. Oxidation in alkaline medium using KMnO₄, the oxidation number of manganese changes from  
+    (A) +7 to +2  
+    (B) +2 to +7  
+    (C) +7 to +4  
+    (D) +7 to +5
+
+12. Chlorobenzene can be converted to Toluene by  
+    (A) reaction with CH₃MgBr  
+    (B) reaction with CH₃Cl and Na in dry ether  
+    (C) hydrolysis followed by reaction with CH₃ONa  
+    (D) reaction with CH₃ONa
+
+13. Which of the hydrides of group 16 elements is least reducing?  
+    (A) H₂S  
+    (B) H₂O  
+    (C) H₂Se  
+    (D) H₂Te
+
+14. The reduction potential of the couples A⁺/A and B⁺/B are –1.66 V and 0.80 V respectively. Which of the following reactions will occur when the two systems are combined?  
+    (A) A⁺ + B⁺ → A + B  
+    (B) A⁺ + B → A + B⁺  
+    (C) A + B⁺ → A⁺ + B  
+    (D) A + B → A⁺ + B⁺
+
+### Question Nos. 15 – 24 are Short Answer (SA-II) types of 2 marks each.
+
+15. What is meant by imperfections in solids? What is the effect of interstitial defect on the density of a solid?  
+16. Define van’t Hoff factor. What would be the value of van’t Hoff factor for a dilute aqueous solution of Na₂SO₄?  
+17. Elements A and B form a crystalline compound. In the crystal, atoms of element A form cubic close packed structure and atoms of element B occupy 1/3rd of tetrahedral voids. Calculate the formula of the compound.  
+18. Calculate the elevation in boiling point when 300 g of urea, CO(NH₂)₂ is dissolved in 2500 g of water. (Given : K₆ for water = 0.52 K kg mol⁻¹)  
+19. Spelter (impure zinc) contains Pb, Fe and Cd as impurities. How can you refine the impure zinc?  
+20. On the basis of VSEPR theory deduce the geometry of XeF₂.  
+21. Benzyl chloride, C₆H₅CH₂Cl is a primary halide but it undergoes Sₙ1 reaction as fast as tertiary halides. Give reason.  
+22. Ketones are normally not reducing. Fructose however is reducing towards Fehling’s solution and Tollen’s reagent in spite of the fact that it has ketonic group. Give reason.  
+23. What is vulcanization? How does it improve the quality of rubber?  
+24. A protein has the amino acid sequence Ala–Gly–Val–Gly–Leu–Ser as a part of polypeptide chain. In the α–Helix structure, the –NH₂ group of which amino acid will form H-bond with the CO group of Alanine? What will happen to this hydrogen bond when the protein is denatured?
+
+### Question Nos. 25 – 31 are Short Answer (SA-I) types of 3 marks each.
+
+25. State Kohlrausch law of independent migration of ions. How is the law used to determine the degree of dissociation of a weak electrolyte?  
+26. Write three features which distinguish physisorption from chemisorption.  
+27. Why is Cu₂Cl₂ colourless? Calculate the magnetic moment (spin only) value of the trivalent ion of element with atomic number 22.  
+28. Tetrahedral heteroleptic complex cannot exhibit geometrical isomerism but may show optical isomerism. Explain with example.  
+29. (i) Coupling reaction of benzene diazonium chloride with phenol is carried out in basic condition, but the same basic condition cannot be used in the coupling reaction with aniline. Explain.  
+    (ii) Write the IUPAC name of the nitro compound, C₆H₅NO₂ which does not react with nitrous acid.  
+30. Compare the narcotic and non-narcotic analgesic drugs in terms of effectiveness and side effects.  
+31. Describe Reimer–Tiemann reaction with an example. What will be the acidity of the product as compared to the substrate?
+
+### Question Nos. 32 – 34 are Essay (E) types of 5 marks each.
+
+32. The rate of a reaction is expressed as –dC/dt = k.  
+    (i) Obtain an expression for the concentration (C) at time (t) if the initial concentration value is C₀.  
+    (ii) Calculate half-life period (t₁/₂) given that the reaction starts with a concentration of 0.1 mol L⁻¹ and rate constant 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹.  
+    (iii) Give a qualitative plot of concentration against time.
+
+33. (i) How is H₂SO₄ manufactured by contact process?  
+    (ii) What are interhalogen compounds? Why are they, in general, more reactive than the halogens?  
+    (iii) Why is N₂ very inert?
+
+34. (i) An organic compound ‘A’ (molecular formula C₉H₁₀O) forms hydrazone and reduces Tollen’s reagent. When treated with CH₃MgBr followed by hydrolysis ‘A’ gives a chiral compound ‘B’. Compound ‘B’ on oxidation with potassium dichromate/acid gives compound ‘C’. Compound ‘C’ undergoes haloform reaction and gives cyclopentane carboxylic acid as oxidation product. Identify A, B, C and write the sequence of the reactions.  
+    (ii) Write the mechanism of esterification reaction of benzoic acid with ethanol in the presence of concentrated sulphuric acid.
+
+**Or** any other 5-mark organic conversion question.
+
+---
+
+**Total number of printed pages – 7**  
+**  
+**No. of copies 27000**

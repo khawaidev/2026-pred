@@ -1,0 +1,34 @@
+{
+    "chapter_title": "Chapter 10: Biotechnology and Its Applications",
+    "unit_overview": "Biotechnology deals with the industrial-scale production of biopharmaceuticals and biological products using genetically modified organisms. Its applications span agriculture, medicine, diagnostics, waste treatment, bioremediation and energy production. This chapter explains biotechnological applications in agriculture and medicine, transgenic animals and the ethical issues related to genetic engineering.",
+    "sections": [
+        {
+            "section_number": "10.1",
+            "section_title": "Biotechnological Applications in Agriculture",
+            "content": "Food production can be increased through agrochemical-based agriculture, organic farming and genetically engineered crops. Traditional breeding was insufficient to meet food demand, leading to the development of tissue culture. Tissue culture is the regeneration of whole plants from explants under sterile conditions using nutrient media. This property is called totipotency. Large-scale production through tissue culture is known as micropropagation and produces genetically identical plants called somaclones. Virus-free plants can be produced by culturing meristems. Somatic hybridisation involves fusion of protoplasts from different plants to create hybrids like pomato. Genetically Modified Organisms (GMOs) are organisms whose genes are altered. GM crops show stress tolerance, pest resistance, reduced post-harvest losses, better mineral efficiency and enhanced nutritional value such as golden rice. Bt crops are produced using genes from Bacillus thuringiensis that code for Cry toxin proteins. The toxin becomes active in the alkaline gut of insects and kills them. RNA interference (RNAi) is used to develop nematode-resistant plants by silencing specific mRNA in parasites using double-stranded RNA."
+        },
+        {
+            "section_number": "10.2",
+            "section_title": "Biotechnological Applications in Medicine",
+            "content": "Recombinant DNA technology enables the mass production of safe therapeutic drugs that do not cause immune reactions. Human insulin was earlier extracted from cattle and pigs but is now produced using genetically engineered bacteria. Insulin is synthesised as pro-insulin with an additional C-peptide which is later removed. In 1983, Eli Lilly produced human insulin by introducing A and B chain genes into E. coli. Gene therapy is the correction of genetic defects by inserting functional genes into patient cells. The first gene therapy was performed in 1990 on a child with ADA deficiency using retroviral vectors. Molecular diagnosis uses PCR, ELISA and probe-based techniques for early disease detection. PCR amplifies DNA and is used for detecting HIV and cancer mutations. ELISA is based on antigen-antibody interaction and is used for detecting infections."
+        },
+        {
+            "section_number": "10.3",
+            "section_title": "Transgenic Animals",
+            "content": "Transgenic animals contain foreign genes inserted into their DNA. Transgenic mice, rats, pigs, cows and fish are used for research. They help in studying gene regulation, normal physiology, development and genetic diseases. Transgenic animals serve as models for human diseases such as cancer, cystic fibrosis, rheumatoid arthritis and Alzheimer’s. They are also used for production of biological products like alpha-1-antitrypsin and human alpha-lactalbumin in milk as in transgenic cow Rosie. They are used for vaccine safety testing and toxicity testing of chemicals."
+        },
+        {
+            "section_number": "10.4",
+            "section_title": "Ethical Issues",
+            "content": "Genetic modification raises ethical, ecological and legal concerns. GM organisms may have unpredictable effects on ecosystems. In India, GEAC regulates the safety of GM research and products. Patenting of bio-resources and traditional knowledge has led to issues such as biopiracy. Basmati rice and neem were wrongfully patented by foreign companies. Biopiracy refers to unauthorised exploitation of biological resources without compensation. Laws such as the amended Indian Patents Bill aim to prevent such exploitation and ensure benefit sharing."
+        },
+        {
+            "section_title": "Summary",
+            "content": "Biotechnology uses microbes, plants and animals to produce useful biological products. Tissue culture and recombinant DNA technology allow creation of genetically modified crops and medicines. GM crops enhance productivity, nutrition and pest resistance. Recombinant therapeutics like insulin are safer and identical to human proteins. Gene therapy corrects defective genes. Transgenic animals serve as disease models and biological producers. Ethical issues and biopiracy demand strict regulation."
+        },
+        {
+            "section_title": "Exercises",
+            "content": "Questions on tissue culture, micropropagation, Bt toxin, transgenic bacteria, GM crops, Cry proteins, gene therapy using ADA deficiency, gene cloning steps, golden rice, oral protein pharmaceuticals and molecular diagnostics."
+        }
+    ]
+}

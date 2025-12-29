@@ -1,0 +1,96 @@
+# XXII Phy (T) 16/22  
+**PHYSICS (Theory)**  
+**2022**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 to 10 are “Very Short Answer” type questions carrying 1 mark each.
+
+1. What is an equipotential surface?  
+2. What happens to the capacitance of a capacitor when a dielectric slab is placed between its plates?  
+3. Why does the resistance of a conductor increase with an increase in temperature?  
+4. If a wire is stretched to double its length, what will be its new resistivity?  
+5. A carbon resistor has three strips of red colour and a gold strip. What is the value of the resistor?  
+6. Why does a moving coil galvanometer use concave magnetic poles?  
+7. How are electromagnetic waves produced?  
+8. State Brewster’s law.  
+9. Name the series of hydrogen spectrum lying in ultraviolet and visible region.  
+10. Why does zener diode work in reverse bias?
+
+### Question Nos. 11 to 20 are “Short Answer Type-II” questions carrying 2 marks each.
+
+11. Force of attraction between two point electric charges placed at a distance d in a medium is F. What distance apart should these be kept in the same medium, so that force between them becomes F/3?  
+12. V–I graph for a metallic wire at two different temperatures is shown in the figure.  
+    **Diagram:** V–I graph with two straight lines T₁ and T₂ (T₁ having steeper slope than T₂)  
+    Which of these two temperatures is higher and why?  
+13. State Kirchhoff’s laws in electrical network.  
+14. Why does metallic piece become very hot when it is surrounded by a coil carrying high frequency alternating current?  
+15. Why does microwave oven heats up a food item containing water molecules most efficiently?  
+16. Write two advantages of total reflecting prisms over a plane mirror.  
+17. Draw a neat labelled circuit diagram of experimental arrangement for study of photoelectric effect.  
+18. Assume that the frequency of the radiation incident on a metal plate is greater than its threshold frequency. If the frequency of the incident radiation is doubled, how will the following change?  
+    (i) Kinetic energy of electrons  
+    (ii) Photoelectric current  
+19. Give two points of difference between alpha and beta particles.  
+20. What is photodiode and solar cell?
+
+### Question Nos. 21 to 27 are “Short Answer Type-I” questions carrying 3 marks each.
+
+21. A circular coil of N turns and radius R carries a current I. It is unwound and rewound to make another square coil of side ‘a’ keeping number of turns and current same. Calculate the ratio of magnetic moment of the square coil to the circular coil.  
+22. A pair of adjacent coils has a mutual inductance of 1.5 H. If the current in one coil changes from 0 to 20 A in 0.5 s, what is the change of flux linkage with the other coil?  
+23. Give three ways of reducing energy loss in a transformer.  
+24. What is the focal length of a convex lens of focal length 30 cm in contact with a concave lens of focal length 20 cm? Is the system a converging or a diverging lens? Ignore thickness of the lenses.  
+25. In Young’s double slit experiment when a source of light of wavelength 5000 Å is used the fringe width obtained is 0.6 cm. If the distance between slit and screen is reduced to half, calculate the new fringe width.  
+26. Suppose, we think of fission of a ₅₆Fe²⁶ nucleus into two equal fragments of ₂₈Al¹³. Is the fission energetically possible? Argue by working out Q of the process.  
+    Given m(₅₆Fe²⁶) = 55.93494 u and m(₂₈Al¹³) = 27.98191 u.  
+27. Distinguish between conductors, insulators and semiconductors on the basis of energy band.
+
+### Question Nos. 28 to 30 are “Long Answer Type” questions carrying 5 marks each.
+
+28. State Gauss’s Theorem in electrostatics. Using this theorem, derive an expression for the electric field intensity due to an infinite plane sheet of charge density σ.  
+   **OR**  
+   Define electric dipole moment. Derive an expression for the electrical potential energy in rotating an electric dipole through an angle θ in a uniform electric field.
+
+29. Derive an expression for the torque on a rectangular current carrying loop suspended in a uniform magnetic field.  
+   **OR**  
+   Derive an expression for potential energy of a magnetic dipole when placed in uniform magnetic field. When does the magnetic dipole possess maximum potential energy inside a magnetic field?
+
+30. Draw a ray diagram to show the image formation by a concave mirror when the object is kept beyond its focus. Using this diagram, derive the mirror equation.  
+   **OR**  
+   Draw a ray diagram showing the formation of the image by a point object on the principal axis of a spherical convex surface separating two media of refractive indices n₁ and n₂ when a point source is kept in rarer medium of refractive index n₁. Derive the relation between object and image distance in terms of refractive indices of the media and radius of curvature of the surface.
+
+### Question Nos. 31 to 34 are “Multiple Choice Type” questions carrying 1 mark each.
+
+31. A substance has critical angle of 45° for yellow light, its refractive index is —  
+    (A) √2  
+    (B) √2  
+    (C) 1  
+    (D) 1.5
+
+32. A proton, an electron and an α-particle have same energy. Then their de Broglie wavelengths compare as —  
+    (A) λα > λp > λe  
+    (B) λα < λp > λe  
+    (C) λα > λp < λe  
+    (D) λα < λp < λe
+
+33. The ground state energy of H-atom is 13.6 eV. The energy needed to ionize H-atom from its second excited state —  
+    (A) 3.4 eV  
+    (B) 1.51 eV  
+    (C) 12.1 eV  
+    (D) 13.6 eV
+
+34. With the increase in temperature, the width of the forbidden gap will —  
+    (A) decrease  
+    (B) increase  
+    (C) remain same  
+    (D) becomes zero
+
+---
+
+**Total number of printed pages – 7**  
+**No. of copies 25000**

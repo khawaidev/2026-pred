@@ -1,0 +1,66 @@
+
+
+Subject    : PHYSICS  
+Paper      : Theory  
+Class      : XII  
+Full Marks : 70  
+Time       : 3 Hours  
+I. WEIGHTAGE TO OBJECTIVES (2025–26)
+
++------------------------+-------+------------+
+| Objectives             | Marks | Percentage |
++------------------------+-------+------------+
+| Knowledge (K)          | 10    | 15%        |
+| Understanding (U)      | 35    | 50%        |
+| Application (A)        | 21    | 30%        |
+| Skill (S)              | 4     | 5%         |
++------------------------+-------+------------+
+| TOTAL                  | 70    | 100%       |
++------------------------+-------+------------+
+II. WEIGHTAGE TO FORMS OF QUESTIONS (2025–26)
+
++-----------------------------+----------------+------------------+-------+------------+
+| Form of Questions           | No. of Qns     | Time (Minutes)   | Marks | Percentage |
++-----------------------------+----------------+------------------+-------+------------+
+| Essay / Long Answer (ELA)   | 3              | 60               | 15    | 21%        |
+| Short Answer (SA-I)         | 6              | 37               | 18    | 26%        |
+| Short Answer (SA-II)        | 10             | 40               | 20    | 29%        |
+| Very Short Answer (VSA)     | 7              | 21               | 7     | 10%        |
+| MCQ                         | 10             | 22               | 10    | 14%        |
++-----------------------------+----------------+------------------+-------+------------+
+| TOTAL                       | 36             | 180              | 70    | 100%       |
++-----------------------------+----------------+------------------+-------+------------+
+III. WEIGHTAGE TO CONTENT (2025–26)
+
++------+-----------------------------------------------+-------+------------+
+| Unit | Contents                                      | Marks | Percentage |
++------+-----------------------------------------------+-------+------------+
+| I    | Electrostatics                                 | 09    | 12%        |
+| II   | Current Electricity                            | 07    | 10%        |
+| III  | Magnetic Effect of Current & Magnetism        | 09    | 12%        |
+| IV   | Electromagnetic Induction & Alternating Curr. | 08    | 11%        |
+| V    | Electromagnetic Waves                          | 03    | 05%        |
+| VI   | Optics                                         | 15    | 23%        |
+| VII  | Dual Nature of Matter                          | 05    | 07%        |
+| VIII | Atoms and Nuclei                               | 07    | 10%        |
+| IX   | Electronic Devices                             | 07    | 10%        |
++------+-----------------------------------------------+-------+------------+
+| TOTAL                                                | 70    | 100%       |
++-----------------------------------------------------+-------+------------+
+IV. SCHEME OF SECTIONS
+
+Nil
+V. SCHEME OF OPTIONS
+
+1. Internal option will be given in Essay Type Question.  
+2. Internal option will be given in three questions of SA-I  
+   including one case study based question.
+VI. DIFFICULTY LEVEL (2025–26)
+
+Difficult : 35% of the total marks  
+Average   : 50% of the total marks  
+Easy      : 15% of the total marks  
+NOTE (2025–26)
+
+(i) Two questions out of 10 MCQs will be Assertion–Reason type.  
+(ii) Only one question of SA-I will be Case Study based.

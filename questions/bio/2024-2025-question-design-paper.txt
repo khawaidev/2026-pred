@@ -1,0 +1,60 @@
+
+
+DESIGN OF
+QUESTION PAPER
+Subject : BIOLOGY
+Paper : Theory
+Class : XII
+Full Mark : 70
+  Time : 3 Hours
+
+┌─────────────────────────────────────────────────────────────┐
+│               WEIGHTAGE TO OBJECTIVES                       │
+├───────────────┬─────────────────────────────────────┬───────┤
+│ Objectives    │                                     │ Marks │ Percentage │
+├───────────────┼─────────────────────────────────────┼───────┼────────────┤
+│ I  Knowledge(K)│                                     │  14   │    20      │
+│    Understanding(U)│                                 │  32   │    46      │
+│    Application(A)  │                                 │  21   │    30      │
+│    Skill(S)        │                                 │   3   │     4      │
+│               Total:                                 │  70   │   100      │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│            WEIGHTAGE TO FORMS OF QUESTIONS                  │
+├─────────────────────────────────────────────────────────
+│ Form of Questions      │No.ofquestions│Time(minutes)│ Marks │ Percentage│
+├───────────────         |──────────────┼─────────────┼───────┼───────── ┤
+│ II Essay/Long Ans.(ELA)│     3        │     60      │  15   │   21     │
+│    Short Answer (SA-I) │     6        │     36      │  18   │   26     │
+│    Short Answer (SA-II)│    10        │     40      │  20   │   29     │
+│  Very Short Answer(VSA)│   10         │     30      │  10   │   14     │
+│    MCQ                 │     7        │     14      │   7   │   10     │
+│               Total:   │    36        │    180      │  70   │  100     │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│                WEIGHTAGE TO CONTENT                          │
+├───────┬───────────────────────────────────────┬───────┬─────────┤
+│ Unit  │ Contents                              │ Marks │ Percentage│
+├───────┼───────────────────────────────────────┼───────┼─────────┤
+│   I   │ Reproduction in Organisms             │  14   │   20     │
+│  II   │ Genetics and Evolution                │  18   │   26     │
+│ III   │ Biology and Human Welfare             │  14   │   20     │
+│  IV   │ Biotechnology                         │  10   │   14     │
+│   V   │ Ecology                               │  14   │   20     │
+│       │                               Total:  │  70   │  100     │
+└─────────────────────────────────────────────────────────────┘
+
+IV  SCHEME OF SECTIONS :                                  NIL
+
+V   SCHEME OF OPTIONS :   Internal option may be given in Essay Type Question & SA-I.
+
+VI  DIFFICULTY LEVEL :
+       Difficult  : 30%
+       Average    : 50%
+       Easy       : 20%
+
+Abbreviation : K(Knowledge), U(Understanding), A(Application), S(Skill), E(Essay Type),
+               SA(Short Answer Type), VSA(Very Short Answer Type), O(Objective Type),
+               MCQ (Multiple Choice Question)

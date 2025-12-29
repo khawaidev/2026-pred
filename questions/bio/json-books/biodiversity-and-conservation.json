@@ -1,0 +1,39 @@
+{
+    "chapter_title": "Chapter 13: Biodiversity and Conservation",
+    "unit_overview": "If an alien from a distant galaxy were to visit our planet Earth, the first thing that would amaze and baffle him would most probably be the enormous diversity of life that he would encounter. Even for humans, the rich variety of living organisms with which they share this planet never ceases to astonish and fascinate us. The common man would find it hard to believe that there are more than 20,000 species of ants, 3,00,000 species of beetles, 28,000 species of fishes and nearly 20,000 species of orchids. Ecologists and evolutionary biologists have been trying to understand the significance of such diversity by asking important questions – Why are there so many species? Did such great diversity exist throughout earth’s history? How did this diversification come about? How and why is this diversity important to the biosphere? Would it function any differently if the diversity was much less? How do humans benefit from the diversity of life?",
+    "sections": [
+        {
+            "section_number": "13.1",
+            "section_title": "Biodiversity",
+            "content": "Biodiversity (coined by Edward Wilson) is the combined diversity at all levels of biological organisation – genetic, species and ecological.\n\nTypes:\n(i) Genetic diversity: variation within a species (e.g., >50,000 strains of rice, >1,000 mango varieties in India; varying reserpine content in Rauwolfia vomitoria).\n(ii) Species diversity: number/richness of species in a region (e.g., Western Ghats > Eastern Ghats for amphibians).\n(iii) Ecological/Ecosystem diversity: variety of ecosystems (India has deserts, rainforests, mangroves, coral reefs, wetlands, alpine meadows).\n\nGlobal species count:\n- Described species: >1.5 million (IUCN 2004)\n- Estimated total: ~7 million (Robert May)\n- Animals: >70% of recorded species; insects >70% of animals\n- Fungi > combined species of fishes + amphibians + reptiles + mammals\n- Prokaryotes: possibly millions more (difficult to culture)\n\nLatitudinal gradient: species diversity decreases from equator to poles (tropics have highest diversity)."
+        },
+        {
+            "section_number": "13.2",
+            "section_title": "Importance of Species Diversity to the Ecosystem",
+            "content": "Rivet's hypothesis (Paul Ehrlich’s rivet hypothesis: ecosystems are like aeroplanes; species are rivets. Removal of a few rivets may not affect flight, but continued loss weakens the ecosystem and may cause collapse.\n\nStable communities do not show much species turnover; richer communities are more stable and resistant to invasions.\n\nDavid Tilman’s long-term experiments: plots with higher species diversity showed less year-to-year variation in biomass and were more resistant to drought and invasions."
+        },
+        {
+            "section_number": "13.3",
+            "section_title": "Patterns of Biodiversity",
+            "content": "1. Latitudinal gradients: species richness highest in tropics, decreases towards poles.\n2. Species–Area relationship: Alexander von Humboldt – within a region, species richness increases with area explored, up to a limit. Mathematically: log S = log C + Z log A (S = species, A = area, Z = slope 0.1–0.2 for small areas, 0.6–1.2 for large areas like continents).\n3. Importance of tropics:\n   - More solar energy → higher productivity\n   - Constant, predictable environment → more niche specialisation\n   - Less seasonal, more time for speciation."
+        },
+        {
+            "section_number": "13.4",
+            "section_title": "Loss of Biodiversity",
+            "content": "IUCN Red List (2004): 784 species extinct in last 500 years (e.g., dodo, passenger pigeon, Steller’s sea cow).\n\nThe ‘Evil Quartet’ causing current rapid loss:\n1. Habitat loss and fragmentation\n2. Over-exploitation\n3. Alien species invasions\n4. Co-extinctions (e.g., host–parasite)\n\nConsequences: decline in plant production, lowered resistance to invasions, increased species extinction rates, disruption of ecosystem services."
+        },
+        {
+            "section_number": "13.5",
+            "section_title": "Biodiversity Conservation",
+            "content": "Why conserve?\n- Narrowly utilitarian: direct economic benefits (food, drugs, fibre, industrial products)\n- Broadly utilitarian: ecosystem services (oxygen, pollination, climate regulation, flood control)\n- Ethical: every species has intrinsic value; we have moral duty to preserve.\n\nTypes of conservation:\n1. In-situ (on-site): protected areas – national parks, sanctuaries, biosphere reserves, sacred groves (India has 18 biosphere reserves, 106 national parks, 573 sanctuaries).\n2. Ex-situ (off-site): zoos, botanical gardens, seed banks, cryopreservation, tissue culture.\n\nHotspots: regions with very high species richness, high endemism and under threat (36 global hotspots; 4 in India–Indo-Burma: Western Ghats–Sri Lanka, Himalaya, Indo-Burma).\nIndia: ~45,000 plant + ~91,000 animal species recorded; 18% of world flora, 7% fauna in just 2.4% land area."
+        },
+        {
+            "section_title": "Summary",
+            "content": "Biodiversity is the variety of life at genetic, species and ecosystem levels. Global estimates ~7 million species; India is megadiverse. Species richness increases with area and is highest in tropics. Rich biodiversity makes ecosystems stable and productive. Current rate of extinction is 100–1,000 times higher than natural due to the ‘Evil Quartet’. Conservation is done through protected areas (in-situ) and off-site methods (ex-situ). Hotspots and sacred groves are important strategies."
+        },
+        {
+            "section_title": "Exercises",
+            "content": "1. Name the three important components of biodiversity.\n2. How is biodiversity important for ecosystem functioning?\n3. What is the significance of the slope of regression (Z) in species–area relationship?\n4. Why are tropics rich in species diversity?\n5. What do you understand by the ‘Evil Quartet’?\n6. What are sacred groves? Give examples from India.\n7. Among the ecosystem services are control of floods and soil erosion. How is this achieved by forests?\n8. What is the difference between in-situ and ex-situ conservation?\n9. What are the differences between endangered, vulnerable and rare species?\n10. Can you think of a situation where we deliberately eliminate one species? What will be its consequence?\n11. Why is India considered a mega-diversity country?\n12. List any four techniques of ex-situ conservation."
+        }
+    ]
+}

@@ -1,0 +1,123 @@
+# CBSE Class XII Physics (Theory) – 2018  
+**Full Marks**: 70 | **Pass Marks**: 21 | **Time**: 3 Hours  
+**Total number of printed pages — 7**  
+**Set: 22 Phy(T) 16/18**
+
+---
+
+## Section A – Very Short Answer (1 mark each)
+
+1. Define an electric dipole.
+
+2. There are only 2 Ω carbon resistors in stock. A circuit needs 3 Ω resistance. How will you connect the resistors to get the required resistance using minimum numbers?
+
+3. What is r.m.s. value of a.c.?
+
+4. Name the part of electromagnetic waves which is used in radiography?
+
+5. What is the effect on the magnifying power of a telescope if the aperture of its objective lens is increased?
+
+6. Light has dual nature. Which nature is supported by photoelectric effect?
+
+7. Write one drawback of Rutherford’s atomic model.
+
+8. What is potential barrier in p-n junction diode?
+
+9. Write the truth table of two inputs NAND gate.
+
+10. Calculate the wavelength of a signal of frequency 10 KHz.
+
+## Section B – Short Answer Type-II (2 marks each)
+
+11. Derive an expression of equivalent capacitance for 2 parallel plate capacitors connected in parallel.
+
+12. The figure shows graphs between potential difference (V) and current (I) of a metallic wire at three different temperatures T₁, T₂ and T₃.  
+    [Diagram: Three straight lines originating from origin with different slopes: T₃ > T₂ > T₁]  
+    Which of them will have the least value of temperature? Give reason.
+
+13. An applied e.m.f. signal consists of superposition of a d.c. source and an a.c. source of high frequency. The circuit consists of an inductor L and a capacitor C in series. Show that d.c. signal appears across C and a.c. signal appears across L.
+
+14. Draw a neat labelled diagram of an a.c. generator.
+
+15. Arrange the given four electromagnetic waves in ascending order of their wavelengths.  
+    1. Light ray  2. γ-ray  3. Ultraviolet ray  4. X-ray
+
+16. Draw a neat labelled ray diagram of a reflecting telescope of any type.
+
+17. Light of 5000 Å falls on a photo-sensitive plate with photoelectric work function of 1.9 eV. Calculate the kinetic energy of the emitted photoelectrons.  
+    [h = 6.6 × 10⁻³⁴ Js; 1 eV = 1.6 × 10⁻¹⁹ J]
+
+18. Calculate the shortest wavelength of Balmer series. [R = 1.097 × 10⁷ m⁻¹]
+
+19. What are the basic conditions of biasing the emitter-base and collector-base junctions of a transistor for its proper functioning?
+
+20. Differentiate between n-type and p-type extrinsic semiconductors by giving two points.
+
+## Section C – Short Answer Type-I (3 marks each)
+
+21. In the given figure, find the values of I₁, I₂ and I₃ using Kirchhoff’s law.  
+    [Diagram: Circuit with 6V battery → 2Ω → point A → parallel branches:  
+    Upper: B → 5Ω → C → 4V battery → D  
+    Lower: B → 3Ω → D  
+    Currents: I₁ from A to B, I₂ in upper, I₃ in lower branch]
+
+22. Two similar insulated wires are bent in the form of a circle of radius 1 cm carrying 1 A current each in the direction shown as in Fig-I and Fig-II. Which one will have stronger magnetic field at the centre O? Justify.  
+    [Diagram I: Current in full circle clockwise]  
+    [Diagram II: Current in full circle anticlockwise but both halves in same direction along diameter → forms a loop with current in same sense]
+
+23. How does the L-C circuit produce oscillation? Explain.
+
+24. Discuss the difference between a refracting telescope and reflecting telescope by giving three points.
+
+25. A man suffering from defective vision cannot see objects clearly which is kept within 50 cm from his eye. Predict, by calculation, the power of lens required to correct this defect.
+
+26. Show that, according to Bohr, the radius of an electron revolving in the nᵗʰ orbit of Hydrogen atom is  
+$$ r_n = \frac{\epsilon_0 h^2}{\pi m e^2} n^2 n^2 $$
+
+27. Derive an expression for the maximum distance up to which TV signal can be received from an antenna of height h on the earth’s surface.
+
+## Section D – Long Answer Type (5 marks each)
+
+28. What is an electric field? Derive an expression for electric field due to an electric dipole at any point along its equatorial line.  
+   **OR**  
+   What is electric potential? Derive an expression for electric potential at a point due to an electric dipole such that the line joining the point from the centre of dipole makes a certain angle from the axis of dipole.
+
+29. What is magnetic dipole moment? Derive the expression for torque on a bar magnet placed in a uniform magnetic field.  
+   **OR**  
+   What is a solenoid? Derive the expression for magnetic field due to a long current carrying solenoid by using Ampere’s circuital law.
+
+30. Prove that the superposition of two waves from two coherent sources having displacements $y_1 = a \sin \omega t$ and $y_2 = a \sin (\omega t + \phi)$ at a point produce the resultant intensity  
+$$ I = 4a^2 \cos^2 \frac{\phi}{2} $$  
+   **OR**  
+   Prove that for a prism $\mu = \frac{\sin\left(\frac{A+\delta_m}{2}\right)}{\sin\left(\frac{A}{2}\right)}$ where symbols have their usual meaning.
+
+## Section E – Multiple Choice Questions (1 mark each)
+
+31. Potentiometer is preferred to voltmeter to measure e.m.f. of a cell because  
+    A. both draws same current from the source  
+    B. potentiometer draws more current than voltmeter from the source  
+    C. potentiometer draws less current than voltmeter from the source  
+    D. potentiometer draws no current but voltmeter draws current from the source
+
+32. Light of frequency 1.5 times the threshold frequency is incident on a photosensitive material. If the frequency is halved and intensity is doubled, the photoelectric current becomes  
+    A. quadrupled  
+    B. doubled  
+    C. halved  
+    D. zero
+
+33. For a transistor the emitter current is 5.05 mA and the base current is 5.0 µA. The collector current is  
+    A. 0.25 mA  
+    B. 0.5 mA  
+    C. 0.52 mA  
+    D. 5.0 mA
+
+34. The device fitted in the satellite which receives signals from the earth station and transmits them in the different directions is called  
+    A. transmitter  
+    B. amplifier  
+    C. transponder  
+    D. transformer
+
+---
+
+**End of Paper**  
+**CBSE Class 12 Physics 2018 – Delhi Region**

@@ -1,0 +1,23 @@
+GUIDE FOR IMPROVING CHEMISTRY EXAM PREDICTION MODELS
+
+1. **Shift VSA Focus from Definition to Reasoning & Application**
+   - **Observation:** Previous predictions relied heavily on "Define X" or "Name Y". Real exams frequently ask "Why does X happen?" or "What acts as Y in this specific scenario?".
+   - **Strategy:** Instead of generating static definitions, generate scenarios. Ask for the *direction* of a process, the *consequence* of a condition change, or the *reason* behind a physical property anomaly.
+   - **Rule:** For every "Define" question predicted, include two "Reasoning" or "Application" questions.
+
+2. **Fluidity in Section Assignments (The "Essay" Trap)**
+   - **Observation:** Prediction models tend to "lock" specific units to the Essay (5-mark) section based on historical trends. However, examiners often promote a typically "Short Answer" unit to an "Essay" slot by combining multiple small questions (e.g., 2+2+1).
+   - **Strategy:** Do not assume a unit is exclusively "3-mark" or "5-mark". If a unit has high total weightage, create a "modular" 5-mark question for it (composed of smaller sub-parts) as a backup prediction.
+   - **Rule:** If a Unit has >5 marks total weightage, it *must* have a predicted candidate for the Essay section, usually structured as a multi-part question.
+
+3. **Contextualizing Physical Chemistry**
+   - **Observation:** Real questions often wrap numerical or theoretical concepts in practical, "daily life" contexts (e.g., biology, industrial processes, household reactions) rather than dry academic statements.
+   - **Strategy:** When predicting questions for solution properties, kinetics, or electrochemistry, incorporate real-world contexts (e.g., batteries, biological fluids, food preservation) to mirror the examiner's style.
+
+4. **Organic "Roadmaps" over Isolated Reactions**
+   - **Observation:** While identifying A, B, C is common, prediction models often use standard, linear textbook examples. Real papers often mix reagents from different chapters (e.g., combining an alcohol reagent with an amine reagent in one sequence).
+   - **Strategy:** Create "cross-chapter" conversion roadmaps. Do not limit a sequence to just "Aldehydes"; ensure the sequence forces the student to recall reagents from "Amines" or "Haloalkanes" within the same problem.
+
+5. **Granularity in Objective/MCQ Types**
+   - **Observation:** Prediction models often create generic MCQs. Real MCQs often target specific *exceptions* to periodic trends or specific *conditions* for a reaction to fail/succeed.
+   - **Strategy:** Target the "Exceptions" and "Boundary Conditions". If a rule says "Trends increase," ask about the one element where it decreases. If a reaction needs specific conditions (like T or pH), ask about that.

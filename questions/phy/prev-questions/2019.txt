@@ -1,0 +1,128 @@
+# CBSE Class XII Physics (Theory) – 2019  
+**Full Marks**: 70 | **Time**: 3 Hours | **Pass Marks**: 21  
+
+**General Instructions**  
+- Attempt all questions.  
+- Questions 1–10 are "Very Short Answer" type (1 mark each).  
+- Questions 11–20 are "Short Answer Type-II" (2 marks each).  
+- Questions 21–27 are "Short Answer Type-I" (3 marks each).  
+- Questions 28–30 are "Long Answer Type" (5 marks each).  
+- Questions 31–34 are Multiple Choice Questions (1 mark each).
+
+---
+
+## Section A (1 mark each)
+
+1. Use the expression $\vec{F} = q(\vec{v} \times \vec{B})$ for the force experienced by a charge q moving with a velocity $\vec{v}$ in a magnetic field $\vec{B}$ to define the SI unit of magnetic field.
+
+2. Where on the surface of the earth is the vertical component of earth’s magnetic field zero?  
+   [Diagram: Earth with points P and Q marked on equator]
+
+3. The electric current flowing in a wire from P to Q is decreasing. Find out the direction of the induced current in the metallic loop kept above the wire as shown in the figure.  
+   [Diagram: Horizontal wire PQ with current direction P → Q, circular loop above it]
+
+4. Find the reactance of a capacitor having a capacitance $(\frac{1}{\pi})\ \mu$F at 50 Hz.
+
+5. The electric field vector of a plane electromagnetic wave oscillates sinusoidally at a frequency of 300 MHz. What is its wavelength?
+
+6. Find the de-Broglie wavelength of an electron accelerated through a potential difference of 100 V.
+
+7. Write the relation between average life and decay constant of a radioactive atom.
+
+8. Identify the logic gate and write its Boolean expression.  
+   [Diagram: Two inputs A, B → Gate → Output Y (looks like NAND/NOR – standard symbol)]
+
+9. Draw a neat labelled circuit diagram showing the use of an n–p–n transistor as a common emitter amplifier.
+
+10. What is sky wave propagation? Mention the frequency range used by this type of propagation.
+
+## Section B (2 marks each)
+
+11. Obtain the expression for the energy stored in a parallel plate capacitor of capacitance C charged to a potential V.
+
+12. A point charge of 4.427 µC is at the centre of a cubic Gaussian surface 9.0 cm on the edge. Find the net electric flux through the surface.  
+    $(\epsilon_0 = 8.854 \times 10^{-12}\ C^2 N^{-1} m^{-2})$
+
+13. In the network shown, the equivalent resistance between A and B is $\frac{4}{3}\ \Omega$. Find the value of r.  
+    [Diagram: Wheatstone bridge type with resistors 2Ω, 2Ω, 6Ω, 6Ω and unknown r]
+
+14. A horizontal overhead power line carries a current of 30 A in the east to west direction. What is the magnitude and direction of the magnetic field due to the current at a point 1.5 m below the line. $(\mu_0 = 4\pi \times 10^{-7}\ T-m A^{-1})$
+
+15. What is displacement current and write the modified Ampere’s circuital law.
+
+16. The refractive index of plastic is $\sqrt{3}$. Calculate the angle of refraction for a ray of light incident at polarizing angle.
+
+17. In a transistor, $I_c = 0.98\ I_e = 20\ \mu A$. Find (i) $\alpha$ and (ii) $\beta$ of the transistor.
+
+18. A zener diode of rating 100 mW is to be used as a voltage regulator. If the zener diode has the breakdown voltage of 5 V and it has to regulate voltage which fluctuate between 3 V and 7 V, what should be the value of $R_s$ for safe operation.  
+    [Diagram: Unregulated → Rs → Zener → Regulated output]
+
+19. Using block diagrams, name the segments of general communication system.
+
+20. Write two points of advantages of FM broadcasting over AM broadcasting.
+
+## Section C (3 marks each)
+
+21. Three charges of 1 nC, 2 nC and 3 nC are placed at the corners of an equilateral triangle of side $\sqrt{3}$ cm. Calculate electrostatic potential at a point equidistant from the three corners of the triangle.
+
+22. Describe how a galvanometer can be converted into an ammeter.
+
+23. Define self inductance and write its SI unit. Derive an expression for self inductance of a long solenoid of length l, cross sectional area A having N number of turns.
+
+24. A series LCR circuit with R = 1 kΩ, L = 1.0 mH, C = 0.001 µF is connected to a sinusoidal voltage of peak value 200√2 V. When the frequency of the supply equals the natural frequency of the circuit, what is the average power transferred to the circuit in one cycle.
+
+25. Write three points of difference between interference and diffraction.
+
+26. Draw ray diagrams to show how a right angled prism can be used to deviate a ray of light through (i) 90° and (ii) 180°.
+
+27. Photo Electric Current  
+    [Diagram: Graph of Photoelectric current vs Accelerating Voltage with two curves A and B having same saturation current but different stopping potentials $V_0$]  
+    In the fig. shown, two monochromatic radiations of intensities $I_1$ and $I_2$ ($I_1 > I_2$) having the same frequency are in turn incident on a photo sensitive surface causing photo electric emission. Curves A and B show the variation of photo electric current with accelerating potential. Identify the curves representing radiation with intensity $I_1$ and $I_2$ giving reason. Also give reason why the two curves have the same stopping potential $V_0$.
+
+## Section D (5 marks each)
+
+28. State Kirchhoff’s laws for electric network. Using Kirchhoff’s laws obtain the balance condition in terms of resistances of four arms of a Wheatstone’s bridge.  
+   **OR**  
+   Describe with the help of necessary circuit diagram how to determine the specific resistance of the material of a wire by using a metre bridge.
+
+29. Deduce Lens Maker’s formula for a double convex lens  
+   $$\frac{1}{f} = (\mu-1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)$$  
+   where the symbols have their usual meanings.  
+   **OR**  
+   Deduce the mirror formula  
+   $$\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$$  
+   (where the symbols have their usual meanings) for a concave mirror forming real image.
+
+30. Write the nuclear reaction of $^{235}_{92}U$ bombarded with a slow neutron. Calculate the energy released in kWh in the fission of 50 kg of $^{235}_{92}U$.  
+   **OR**  
+   Using Bohr’s quantization condition for angular momentum of an electron revolving around the hydrogen nucleus, establish the expression of the radius of the stationary orbits of hydrogen atom.
+
+## Section E – Multiple Choice Questions (1 mark each)
+
+31. If a charge q is placed at the centre of the line joining two equal charges Q such that the system is in equilibrium, then value of q is  
+    A. $\frac{Q}{2}$  
+    B. $-\frac{Q}{2}$  
+    C. $\frac{Q}{4}$  
+    D. $-\frac{Q}{4}$
+
+32. A charged particle of mass m and charge q moves along a circular path of radius r that is perpendicular to a magnetic field B. The time taken by the particle to complete one revolution is  
+    A. $\frac{2\pi mq}{B}$  
+    B. $\frac{2\pi q^2 B}{m}$  
+    C. $\frac{2\pi qB}{m}$  
+    D. $\frac{2\pi m}{qB}$
+
+33. A laser operating at 3 × 10¹⁴ Hz passes through an aperture of 10⁻³ m. The angular spread in radians is  
+    A. 10⁻²  
+    B. 10⁻⁴  
+    C. 10⁻⁶  
+    D. 10⁻⁸
+
+34. Pure Silicon at 300 K has equal number of electrons and holes concentration of 1.5 × 10¹⁶ m⁻³. Doping by indium increases the hole concentration (nₕ) to 4.5 × 10²² m⁻³. The number of electrons concentration (nₑ) in doped Silicon is  
+    A. 9 × 10⁵  
+    B. 9 × 10⁹  
+    C. 2.25 × 10¹¹  
+    D. 3 × 10¹⁹
+
+---
+**Total number of printed pages — 7**  
+**XXII Phy (T) 16/19**

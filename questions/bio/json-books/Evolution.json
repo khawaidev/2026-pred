@@ -1,0 +1,59 @@
+{
+    "chapter_title": "Chapter 6: Evolution",
+    "unit_overview": "Evolutionary Biology is the study of history of life forms on earth. What exactly is evolution? To understand the changes in flora and fauna that have occurred over millions of years on earth, we must have an understanding of the context of origin of life, i.e., evolution of earth, of stars and indeed of the universe itself. What follows is the longest of all the construed and conjectured stories. This is the story of origin of life and evolution of life forms or biodiversity on planet earth in the context of evolution of earth and against the background of evolution of universe itself.",
+    "sections": [
+        {
+            "section_number": "6.1",
+            "section_title": "Origin of Life",
+            "content": "The universe is almost 13.8 billion years old. The Big Bang theory explains the origin of universe. Earth formed about 4.5 billion years ago. Early earth had no atmosphere; water vapour, methane, carbon dioxide and ammonia were released from molten mass. UV rays split water into hydrogen and oxygen; oxygen combined with ammonia and methane to form water, CO₂ and others. Ozone layer formed. As earth cooled, water condensed and filled depressions to form oceans. Life appeared ~4 billion years ago.\n\nIdeas of extraterrestrial origin (Panspermia) and spontaneous generation were rejected after Louis Pasteur’s experiments. Oparin-Haldane theory proposed chemical evolution: first non-living organic molecules (RNA, proteins, etc.) formed under reducing atmosphere with high temperature and lightning. Miller’s 1953 experiment (CH₄, NH₃, H₂, water vapour + electric discharge) produced amino acids, sugars, nitrogen bases, etc. First non-cellular life (giant molecules) ~3 billion years ago; first cellular life ~2 billion years ago. Abiogenesis (life from non-living molecules) accepted by majority."
+        },
+        {
+            "section_number": "6.2",
+            "section_title": "Evolution of Life Forms – A Theory",
+            "content": "Theory of Special Creation rejected. Charles Darwin (voyage of H.M.S. Beagle) and Alfred Wallace concluded existing life forms share similarities with extinct forms; there have been extinctions and gradual evolution. Populations have built-in variation. Individuals better adapted to environment have higher reproductive fitness → natural selection → more progeny → change in population characteristics → evolution of new forms. All life forms share common ancestors at different times in earth’s history."
+        },
+        {
+            "section_number": "6.3",
+            "section_title": "What are the Evidences for Evolution?",
+            "content": "Palaeontological evidence: Fossils in rock sediments show life forms varied over time; new forms appeared while others became extinct.\n\nEmbryological evidence: Ernst Haeckel’s idea modified by von Baer – embryos of vertebrates show common early features.\n\nComparative anatomy & morphology:\n• Homologous organs (divergent evolution, common ancestry) – e.g., forelimbs of whale, bat, cheetah, human; thorns of Bougainvillea & tendrils of Cucurbita.\n• Analogous organs (convergent evolution) – e.g., wings of butterfly & bird, eye of octopus & mammals, Australian marsupials & placental mammals.\n\nBiochemical similarities (proteins, genes) indicate common ancestry.\n\nArtificial selection (dog breeds, crops) shows man can create variation in short time → nature can do the same over millions of years.\n\nIndustrial melanism in moths: white-winged moths dominant before industrialisation; dark-winged (melanic) dominant after pollution → natural selection observed within decades.\n\nAntibiotic/herbicide resistance in bacteria/pests – evolution by anthropogenic action."
+        },
+        {
+            "section_number": "6.4",
+            "section_title": "What is Adaptive Radiation?",
+            "content": "Evolution of different species from a common ancestral stock in a given geographical area, radiating into variety of habitats. Examples:\n• Darwin’s Finches (Galápagos Islands) – from seed-eating ancestor evolved insectivorous & vegetarian finches with different beaks.\n• Australian marsupials – many forms from one ancestral stock.\n• Convergent evolution when different adaptive radiations occur in same region (placental mammals in Australia resembling marsupials)."
+        },
+        {
+            "section_number": "6.5",
+            "section_title": "Biological Evolution",
+            "content": "True evolution by natural selection began when cells with variable metabolic capabilities appeared. Rate of evolution linked to generation time (fast in microbes). Fitness = reproductive fitness based on heritable adaptive traits. Key concepts: Branching descent and natural selection. Lamarckism (use & disuse, inheritance of acquired characters) rejected. Darwin influenced by Malthus – limited resources → competition → heritable variations providing better resource utilisation are selected → change in population → new forms."
+        },
+        {
+            "section_number": "6.6",
+            "section_title": "Mechanism of Evolution",
+            "content": "Hugo de Vries – mutations cause sudden large changes (saltation). Darwinian variations are small, directional; mutations are random & directionless. Population genetics clarified: heritable variation (mutation + recombination) + natural selection → evolution."
+        },
+        {
+            "section_number": "6.7",
+            "section_title": "Hardy-Weinberg Principle",
+            "content": "Allele frequencies in a population remain constant generation after generation if no evolutionary influences act (genetic equilibrium). p² + 2pq + q² = 1.\nFactors disturbing equilibrium (causing evolution):\n1. Gene flow/migration\n2. Genetic drift (founder effect, bottleneck)\n3. Mutation\n4. Genetic recombination\n5. Natural selection\nNatural selection types: stabilising, directional, disruptive."
+        },
+        {
+            "section_number": "6.8",
+            "section_title": "A Brief Account of Evolution",
+            "content": "~2000 mya – first cellular forms\n~1500–1200 mya – oxygen-releasing photosynthesis → aerobic respiration\n~500 mya – invertebrates, jawless fish (~350 mya)\nPlants invaded land ~320 mya, widespread when animals invaded.\nLobe-finned fish → amphibians → reptiles → dinosaurs (dominant) → extinct ~65 mya.\nMammals arose, became dominant after reptiles declined. Continental drift influenced distribution (e.g., Australian marsupials survived).\nEvolution of horse, elephant, etc., are classic examples."
+        },
+        {
+            "section_number": "6.9",
+            "section_title": "Origin and Evolution of Man",
+            "content": "15 mya – Dryopithecus & Ramapithecus\n3–4 mya – man-like primates in Africa, upright walk\n2 mya – Australopithecines → Homo habilis (first human-like, brain 650–800 cc)\n1.5 mya – Homo erectus (900 cc, meat eater)\nNeanderthal man (1400 cc)\nModern Homo sapiens arose in Africa, spread globally; prehistoric cave art ~18,000 ya; agriculture ~10,000 ya."
+        },
+        {
+            "section_title": "Summary",
+            "content": "The origin of life on earth can be understood only against the background of origin of universe especially earth. Most scientists believe chemical evolution, i.e., formation of biomolecules preceded the appearance of the first cellular forms of life. The subsequent events as to what happened to the first form of life is a conjectured story based on Darwinian ideas of organic evolution by natural selection. Diversity of life forms on earth has been changing over millions of years. It is generally believed that variations in a population result in variable fitness. Other phenomena like habitat fragmentation and genetic drift may accentuate these variations leading to appearance of new species and hence evolution. Homology is accounted for by the idea of branching descent. Study of comparative anatomy, fossils and comparative biochemistry provides evidence for evolution. Among the stories of evolution of individual species, the story of evolution of modern man is most interesting and appears to parallel evolution of human brain and language."
+        },
+        {
+            "section_title": "Exercises",
+            "content": "1. Explain antibiotic resistance observed in bacteria in light of Darwinian selection theory.\n2. Find out from newspapers and popular science articles any new fossil discoveries or controversies about evolution.\n3. Attempt giving a clear definition of the term species.\n4. Try to trace the various components of human evolution (hint: brain size and function, skeletal structure, dietary preference, etc.)\n5. Find out through internet and popular science articles whether animals other than man has self-consciousness.\n6. List 10 modern-day animals and using the internet resources link it to a corresponding ancient fossil. Name both.\n7. Practise drawing various animals and plants.\n8. Describe one example of adaptive radiation.\n9. Can we call human evolution as adaptive radiation?\n10. Using various resources such as your school Library or the internet and discussions with your teacher, trace the evolutionary stages of any one animal, say horse."
+        }
+    ]
+}

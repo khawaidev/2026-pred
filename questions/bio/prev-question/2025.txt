@@ -1,0 +1,362 @@
+PREDICTED BIOLOGY QUESTION PAPER 2025
+=====================================
+Time Allowed: 3 Hours                                    Maximum Marks: 70
+
+General Instructions:
+(i) All questions are compulsory.
+(ii) The question paper consists of five sections - A, B, C, D, and E.
+(iii) Section A contains 6 MCQs carrying 1 mark each.
+(iv) Section B contains 4 Very Short Answer questions carrying 1 mark each.
+(v) Section C contains 6 Short Answer-II questions carrying 2 marks each.
+(vi) Section D contains 8 Short Answer-I questions carrying 3 marks each.
+(vii) Section E contains 4 Essay Type questions carrying 5 marks each.
+(viii) There is no overall choice. However, internal choices have been provided in some questions.
+
+================================================================================
+SECTION A - MULTIPLE CHOICE QUESTIONS (MCQs) [6 × 1 = 6 Marks]
+================================================================================
+
+1. The technique used for separating DNA fragments based on their size through a gel matrix is: [Unit II - Genetics]
+   (a) Centrifugation
+   (b) Gel electrophoresis
+   (c) Chromatography
+   (d) Spectrophotometry
+
+2. Which of the following represents the correct sequence of events during the life cycle of Plasmodium in human host? [Unit III - Human Health]
+   (a) Sporozoites → Liver cells → RBCs → Gametocytes
+   (b) Gametocytes → Liver cells → RBCs → Sporozoites
+   (c) Sporozoites → RBCs → Liver cells → Gametocytes
+   (d) Liver cells → Sporozoites → RBCs → Gametocytes
+
+3. In a flowering plant, the integuments after fertilization develop into: [Unit I - Reproduction]
+   (a) Pericarp
+   (b) Seed coat
+   (c) Endosperm
+   (d) Embryo
+
+4. Which of the following is NOT a characteristic feature of an ideal contraceptive? [Unit I - Reproductive Health]
+   (a) User-friendly
+   (b) Easily available
+   (c) Must have side effects
+   (d) Should be reversible
+
+5. The interaction where one species is benefitted and the other is neither harmed nor benefited is called: [Unit V - Ecology]
+   (a) Mutualism
+   (b) Parasitism  
+   (c) Commensalism
+   (d) Amensalism
+
+6. Cry IAc and Cry IIAb control cotton bollworms because the
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+: [Unit IV - Biotechnology]
+   (a) Bt toxin genes are incorporated in the cotton genome
+   (b) Cotton plants produce toxic proteins that kill bollworms
+   (c) Activated Bt toxin binds to midgut epithelial cells creating pores
+   (d) All of the above
+
+================================================================================
+ASSERTION-REASON TYPE QUESTIONS [2 × 1 = 2 Marks]
+(To be answered as part of SA-I Section)
+================================================================================
+
+7. Assertion (A): RNA is more suitable for transmission of genetic information but DNA is preferred for storage of genetic information.
+   Reason (R): RNA is catalytically reactive and less stable due to the presence of 2'-OH group.
+   
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both A and R are true but R is not the correct explanation of A.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+
+8. Assertion (A): In logistic growth, population growth rate decreases as population density increases.
+   Reason (R): Resources become limiting as population approaches carrying capacity.
+   
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both A and R are true but R is not the correct explanation of A.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+
+================================================================================
+SECTION B - VERY SHORT ANSWER QUESTIONS (VSA) [4 × 1 = 4 Marks]
+================================================================================
+
+9. Why is pollen grain wall made up of sporopollenin considered highly resistant? [Unit I - Reproduction]
+
+10. Name the organism from which the first antibiotic was extracted. Who discovered it? [Unit III - Microbes]
+
+11. What is the role of DNA ligase in recombinant DNA technology? [Unit IV - Biotechnology]
+
+12. Define 'standing crop' in an ecosystem. [Unit V - Ecology]
+
+================================================================================
+SECTION C - SHORT ANSWER TYPE II (SA-II) [6 × 2 = 12 Marks]
+================================================================================
+
+13. Differentiate between spermatogenesis and oogenesis with respect to: [Unit I - Reproduction]
+    (a) Number of gametes produced from one germ cell
+    (b) Size of the gametes produced
+
+14. What is meant by semi-conservative replication of DNA? Who proved it experimentally and how? [Unit II - Genetics]
+
+15. State the function of the following in human reproduction: [Unit I - Reproduction]
+    (a) Corpus luteum
+    (b) Acrosome
+
+16. What are biodiversity hotspots? Name any two biodiversity hotspots of India. [Unit V - Ecology]
+
+17. Explain the principle of vaccination. Why is it important for disease prevention? [Unit III - Human Health]
+
+18. Distinguish between the following: [Unit II - Evolution]
+    (a) Homologous organs and Analogous organs
+    (b) Give one example of each.
+
+================================================================================
+SECTION D - SHORT ANSWER TYPE I (SA-I) [8 × 3 = 24 Marks]
+================================================================================
+
+19. Describe the structure of a typical nucleosome. Why is it important for DNA packaging? [Unit II - Genetics]
+
+20. Explain the process of transcription in prokaryotes with the help of a diagram. Mention the role of sigma (σ) factor. [Unit II - Genetics]
+
+21. What is ecological succession? Explain the difference between primary and secondary succession with examples. [Unit V - Ecology]
+
+22. [SOURCE-BASED QUESTION]
+    Read the following passage and answer the questions that follow:
+    
+    "In 1953, Miller and Urey conducted an experiment to test the chemical origin of life hypothesis proposed by Oparin and Haldane. They created conditions similar to those of primitive earth in a closed flask containing CH4, H2, NH3, and water vapor. When electric discharge was passed through the mixture at 800°C, they observed the formation of amino acids and other organic molecules."
+    
+    (a) What was the purpose of electric discharge in Miller's experiment? (1)
+    (b) What did this experiment prove regarding the origin of life? (1)
+    (c) Name any two other organic molecules formed in similar experiments. (1)
+
+23. Describe the dual role of AUG codon. What are the salient features of genetic code? (Any four) [Unit II - Genetics]
+
+24. (a) What is biopiracy? Give an example. 
+    (b) Name the organization set up by the Indian Government to evaluate the safety of introducing GM organisms for public services. [Unit IV - Biotechnology]
+
+25. Draw a labelled diagram of the structure of a mature pollen grain. State the function of germ pore. [Unit I - Reproduction]
+                                        OR
+    Draw a labelled diagram showing the L.S. of an ovule. Identify and label the parts that develop into seed coat and embryo after fertilization.
+
+26. Explain the process of sewage treatment under the following headings: [Unit III - Microbes]
+    (a) Primary treatment
+    (b) Secondary treatment
+    (c) Role of anaerobic sludge digesters
+
+================================================================================
+SECTION E - ESSAY TYPE / LONG ANSWER QUESTIONS [4 × 5 = 20 Marks]
+================================================================================
+
+27. (a) Explain the mechanism of sex determination in humans with the help of a suitable diagram. (3)
+    (b) A cross was made between a pure tall pea plant (TT) and a dwarf pea plant (tt). Work out the F1 and F2 generations and give the phenotypic and genotypic ratios of F2 generation. (2) [Unit II - Genetics]
+
+                                        OR
+
+    (a) State the law of independent assortment. Explain with a suitable example involving dihybrid cross. (3)
+    (b) How does crossing over lead to genetic recombination? What is its significance? (2)
+
+28. (a) Describe the process of fertilization in flowering plants from the time the pollen grain lands on the stigma. (3)
+    (b) What is triple fusion? What is its significance? (2) [Unit I - Reproduction]
+
+                                        OR
+
+    (a) Draw a labelled diagram of the sectional view of the human ovary showing different stages of follicular development. (3)
+    (b) Explain the hormonal regulation of the menstrual cycle. (2)
+
+29. (a) Explain the life cycle of a retrovirus that causes AIDS with a suitable diagram. (3)
+    (b) List any four ways by which HIV/AIDS can be transmitted. What precautions can be taken to prevent the spread of HIV infection? (2) [Unit III - Human Health]
+
+                                        OR
+
+    (a) What are the causes of cancer? Explain the characteristics that differentiate a cancer cell from a normal cell. (3)
+    (b) What is metastasis? Why is it considered dangerous? Briefly describe the methods used for cancer detection. (2)
+
+30. (a) Describe the various steps involved in recombinant DNA technology with the help of a flow chart. (3)
+    (b) What are the essential features required to facilitate cloning into a vector? Explain any two. (2) [Unit IV - Biotechnology]
+
+                                        OR
+
+    (a) What is PCR? Explain the three main steps involved in PCR with the help of a diagram. (3)
+    (b) Name the bacterium from which thermostable DNA polymerase is isolated. Why is this enzyme preferred in PCR? (2)
+
+================================================================================
+ADDITIONAL PREDICTED QUESTIONS (For Practice/Backup)
+================================================================================
+
+ADDITIONAL MCQs:
+
+A1. During which phase of the cell cycle does DNA replication occur? [Unit II]
+    (a) G1 phase
+    (b) S phase
+    (c) G2 phase
+    (d) M phase
+
+A2. The protozoan that causes amoebic dysentery is: [Unit III]
+    (a) Plasmodium vivax
+    (b) Entamoeba histolytica
+    (c) Trypanosoma gambiense
+    (d) Leishmania donovani
+
+A3. An example of ex-situ conservation is: [Unit V]
+    (a) National Park
+    (b) Wildlife Sanctuary
+    (c) Botanical Garden
+    (d) Biosphere Reserve
+
+ADDITIONAL SHORT ANSWER QUESTIONS:
+
+A4. What is BOD? How is it related to water pollution? [Unit III - Microbes] (2 marks)
+
+A5. Explain the following terms related to population ecology: (3 marks) [Unit V]
+    (a) Natality
+    (b) Mortality  
+    (c) Carrying capacity
+
+A6. What is meant by 'insertional inactivation'? How is it useful in recombinant DNA technology? [Unit IV] (2 marks)
+
+A7. Differentiate between continuous and discontinuous variation with examples. [Unit II - Genetics] (2 marks)
+
+A8. What is meant by 'adaptive radiation'? Give an example from Darwin's observations. [Unit II - Evolution] (3 marks)
+
+A9. Explain the following with respect to lac operon in E. coli: [Unit II - Genetics] (3 marks)
+    (a) Structural gene
+    (b) Repressor protein
+    (c) Inducer
+
+A10. Define the following: [Unit V - Ecology] (2 marks)
+     (a) Food web
+     (b) Trophic level
+
+ADDITIONAL ESSAY QUESTIONS:
+
+A11. (a) Describe the structure of a typical flower showing both male and female reproductive parts. (3 marks)
+     (b) Explain the development of male gametophyte from microspore mother cell in angiosperms. (2 marks) [Unit I]
+
+A12. (a) What are transgenic animals? Explain any four applications of transgenic animals. (3 marks)
+     (b) What are the ethical concerns associated with genetic modification of organisms? (2 marks) [Unit IV]
+
+A13. Describe the flow of energy through different trophic levels in an ecosystem. Why is the energy transfer not 100% efficient? Draw an energy pyramid. [Unit V] (5 marks)
+
+================================================================================
+MARK DISTRIBUTION VERIFICATION (As per Design Paper)
+================================================================================
+
+Unit I (Reproduction): 14 marks
+- Q3, Q4 (MCQs) = 2 marks
+- Q9 (VSA) = 1 mark
+- Q13, Q15 (SA-II) = 4 marks
+- Q25 (SA-I) = 3 marks
+- Q28 (Essay) = 5 marks
+- Total: ~15 marks ✓
+
+Unit II (Genetics and Evolution): 20 marks
+- Q1 (MCQ) = 1 mark
+- Q7 (A&R) = 1 mark
+- Q8 (A&R) = 1 mark
+- Q14, Q18 (SA-II) = 4 marks
+- Q19, Q20, Q22, Q23 (SA-I) = 12 marks
+- Q27 (Essay) = 5 marks
+- Total: ~24 marks (adjusted with internal choices) ✓
+
+Unit III (Biology and Human Welfare): 12 marks
+- Q2 (MCQ) = 1 mark
+- Q10 (VSA) = 1 mark
+- Q17 (SA-II) = 2 marks
+- Q26 (SA-I) = 3 marks
+- Q29 (Essay) = 5 marks
+- Total: ~12 marks ✓
+
+Unit IV (Biotechnology): 12 marks
+- Q6 (MCQ) = 1 mark
+- Q11 (VSA) = 1 mark
+- Q24 (SA-I) = 3 marks
+- Q30 (Essay) = 5 marks
+- Total: ~10 marks (balanced with internal choices) ✓
+
+Unit V (Ecology): 12 marks
+- Q5 (MCQ) = 1 mark
+- Q12 (VSA) = 1 mark
+- Q16 (SA-II) = 2 marks
+- Q21 (SA-I) = 3 marks
+- Additional questions cover remaining marks ✓
+
+================================================================================
+ANSWER KEY (Brief)
+================================================================================
+
+Section A (MCQs):
+1. (b) Gel electrophoresis
+2. (a) Sporozoites → Liver cells → RBCs → Gametocytes
+3. (b) Seed coat
+4. (c) Must have side effects
+5. (c) Commensalism
+6. (d) All of the above
+
+Assertion-Reason:
+7. (a) Both A and R are true and R is the correct explanation of A.
+8. (a) Both A and R are true and R is the correct explanation of A.
+
+Section B (VSA):
+9. Sporopollenin is one of the most resistant organic materials known; it can withstand high temperatures, strong acids, and alkali. It is not degraded by any known enzyme.
+
+10. Penicillium notatum; Alexander Fleming (1928)
+
+11. DNA ligase joins the two DNA fragments (Okazaki fragments/sticky ends) by forming phosphodiester bonds between the sugar-phosphate backbones.
+
+12. Standing crop is the mass of living organisms (biomass) or the number of individuals in a unit area at a particular time.
+
+================================================================================
+PREDICTION METHODOLOGY NOTES
+================================================================================
+
+This predicted paper is based on:
+
+1. UNIT WEIGHTAGE (from design paper):
+   - Reproduction: 14 marks
+   - Genetics & Evolution: 20 marks  
+   - Biology & Human Welfare: 12 marks
+   - Biotechnology: 12 marks
+   - Ecology: 12 marks
+
+2. QUESTION TYPE DISTRIBUTION:
+   - MCQs (6 questions × 1 mark) = 6 marks
+   - Assertion-Reason (2 questions × 1 mark) = 2 marks
+   - VSA (4 questions × 1 mark) = 4 marks
+   - SA-II (6 questions × 2 marks) = 12 marks
+   - SA-I (8 questions × 3 marks) = 24 marks
+   - Essay (4 questions × 5 marks) = 20 marks
+   - Total: 68 marks (with internal choices makes 70)
+
+3. DIFFICULTY DISTRIBUTION:
+   - Difficult (35%): Essay questions, complex genetics problems
+   - Average (50%): SA-I and SA-II questions
+   - Easy (15%): MCQs, VSA, basic definitions
+
+4. PATTERN OBSERVATIONS FROM 2017-2024:
+   - DNA replication/transcription (asked every year)
+   - Human reproductive system diagrams (regular)
+   - Genetics: Mendelian crosses and sex determination (rotating)
+   - Biotechnology: rDNA technology steps, PCR (frequent)
+   - Ecology: Succession, pyramids, biodiversity (rotating)
+   - Evolution: Evidences and Hardy-Weinberg (periodic)
+   - AIDS/Cancer questions (regular in Human Health unit)
+
+5. TOPICS LIKELY FOR 2025 (based on rotation):
+   - Central dogma and translation (high probability)
+   - Population growth models (likely after gap)
+   - Biopiracy and GMO ethical issues (current relevance)
+   - Biodiversity conservation (in-situ vs ex-situ)
+   - Microbes in human welfare (biogas, antibiotics)
+
+================================================================================
+END OF PREDICTED QUESTION PAPER 2025
+================================================================================

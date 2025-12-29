@@ -1,0 +1,191 @@
+
+# 2 Chm (T) 17/25
+**CHEMISTRY (Theory)**
+**2025**
+
+**Full Marks : 70**
+**Pass Marks : 21**
+**Time : Three hours**
+
+*All the questions are compulsory.*
+*The figures in the right margin indicate full marks for the questions.*
+
+---
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1.  Predict the product formed at the anode during the electrolysis of dilute sulphuric acid using platinum electrodes.
+2.  Why is the absorption maximum ($\lambda_{max}$) for $[Ti(H_2O)_6]^{3+}$ in the visible region?
+3.  For a zero order reaction, how does the half-life ($t_{1/2}$) change if the initial concentration of the reactant is doubled?
+4.  Write the IUPAC name of the amine produced by the Hoffmann bromamide degradation of benzamide.
+5.  What happens to the vapor pressure of a solvent when a non-volatile solute is added to it?
+6.  Ortho-nitrophenol is more volatile than para-nitrophenol. Assign reason.
+7.  Define 'limiting molar conductivity'.
+8.  Identify the chiral molecule in the following pair: 2-chlorobutane and 1-chlorobutane.
+9.  Name the vitamin whose deficiency causes pernicious anaemia.
+10. In a reaction, if the activation energy is zero, what is the value of the rate constant at two different temperatures?
+
+### Question Nos. 11–17 are Objective types carrying of 1 mark each. Choose and rewrite the best answer out of the given alternatives.
+
+11. Which of the following ions has the highest magnetic moment?
+    (A) $V^{3+}$
+    (B) $Cr^{3+}$
+    (C) $Fe^{3+}$
+    (D) $Co^{2+}$
+
+12. The Van't Hoff factor ($i$) for a dilute aqueous solution of the strong electrolyte barium hydroxide is
+    (A) 0
+    (B) 1
+    (C) 2
+    (D) 3
+
+13. Which of the following bases is not present in DNA?
+    (A) Adenine
+    (B) Guanine
+    (C) Uracil
+    (D) Cytosine
+
+14. The slope of the plot of $\ln k$ versus $1/T$ for a first order reaction is equal to:
+    (A) $-E_a/R$
+    (B) $E_a/R$
+    (C) $E_a/2.303R$
+    (D) $-E_a/2.303R$
+
+15. Which of the following compounds will react fastest in $S_N1$ reaction?
+    (A) 1-Bromobutane
+    (B) 2-Bromobutane
+    (C) 2-Bromo-2-methylpropane
+    (D) 1-Bromo-2-methylpropane
+
+16. Linkage isomerism arises in coordination compounds containing which type of ligand?
+    (A) Monodentate ligand
+    (B) Ambidentate ligand
+    (C) Bidentate ligand
+    (D) Cheatling ligand
+
+17. Which reagent is used to distinguish between acetaldehyde and acetone?
+    (A) 2,4-DNP
+    (B) Schiff's reagent
+    (C) $NaHSO_3$
+    (D) $PCl_5$
+
+### Question Nos. 18–27 are Short Answer (SA–II) types and each carries 2 marks.
+
+18. Differentiate between globular and fibrous proteins with one example each.
+19. State Kohlrausch law of independent migration of ions. How can it be used to calculate $\Lambda^0_m$ for a weak electrolyte?
+20. Preparation of ethers by acid dehydration of secondary or tertiary alcohols is not a suitable method. Justify this statement.
+21. Using Valence Bond Theory, explain why $[Fe(CN)_6]^{3-}$ is weakly paramagnetic while $[Fe(CN)_6]^{4-}$ is diamagnetic.
+22. Account for the following:
+    (i) Aniline does not undergo Friedel-Crafts reaction.
+    (ii) Methylamine in water reacts with ferric chloride to precipitate hydrated ferric oxide.
+23. For a reaction $A \rightarrow B$, the rate becomes 27 times when the concentration of A is increased 3 times. What is the order of the reaction?
+24. What are reducing sugars? Give an example of a reducing disaccharide.
+25. Explain why transition metals and their compounds act as good catalysts.
+26. State Henry’s law. Mention one important application of Henry’s law in biological systems (e.g., respiration).
+27. Write the structure of the major product in each of the following reactions:
+    (i) $CH_3-CH_2-CH_2-Cl + NaI \xrightarrow{dry acetone}$
+    (ii) $CH_3-CH=C(CH_3)_2 + HBr \rightarrow$
+
+### Question Nos. 28 – 33 are Short Answer (SA–I) types and each carries 3 marks.
+
+28. (a) Draw the crystal field splitting diagram for a $d^4$ ion in an octahedral field when:
+    (i) $\Delta_o < P$ (Weak field)
+    (ii) $\Delta_o > P$ (Strong field)
+    (b) Give the chemical formula of Potassium trioxalatoaluminate(III).
+    $2+1=3$
+
+**Or**
+
+    (c) Explain Linkage isomerism with a suitable example.
+    (d) What is the coordination number of Co in $[Co(en)_2Cl_2]^+$?
+    $2+1=3$
+
+29. Account for the following:
+    (i) $pK_b$ of aniline is more than that of methylamine.
+    (ii) Ethylamine is soluble in water whereas aniline is not.
+    (iii) Primary amines have higher boiling point than tertiary amines.
+
+**Or**
+
+    Write the chemical reaction involved in the following:
+    (i) Carbylamine reaction
+    (ii) Gabriel phthalimide synthesis
+    (iii) Diazotisation reaction
+
+30. An organic compound 'A' (molecular formula $C_3H_6O$) is resistant to oxidation but forms a compound 'B' ($C_3H_8O$) on reduction. 'B' reacts with HBr to form a bromide which on reaction with alcoholic KOH forms an alkene 'C'. Deduce the structures of A, B and C.
+
+**Or**
+
+    Describe the mechanism of the addition of HCN to a carbonyl group (e.g., ethanal) in the presence of a base.
+
+31.
+**Either**
+    The rate constant of a reaction at 500 K and 700 K are $0.02 s^{-1}$ and $0.07 s^{-1}$ respectively. Calculate the values of $E_a$ and $A$. ($R = 8.314 J K^{-1} mol^{-1}$).
+
+**Or**
+    (a) Distinguish between Order and Molecularity of a reaction.
+    (b) Show that for a first order reaction, the time required for 99% completion is twice the time required for 90% completion.
+
+32.
+**Either**
+    (a) Explain why alkyl halides form cyanides with KCN but isocyanides with AgCN.
+    (b) Which compound in the following pair reacts faster in $S_N2$ reaction and why?
+        $CH_3Cl$ or $CH_3I$
+
+**Or**
+
+    (c) What happens when:
+        (i) Chlorobenzene is treated with $Cl_2$ in presence of $FeCl_3$.
+        (ii) Ethyl chloride is treated with aqueous KOH.
+        (iii) 2-Bromobutane is treated with alcoholic KOH.
+
+33.
+**Either**
+    Calculated the freezing point of a solution containing 60 g of glucose (Molar mass = 180 g/mol) in 250 g of water. ($K_f$ for water = $1.86 K kg mol^{-1}$).
+
+**Or**
+
+    What is osmotic pressure? Calculate the osmotic pressure of a solution obtained by mixing $100 mL$ of 1.5% urea solution and $100 mL$ of 3.42% cane sugar solution at 20°C. ($R = 0.083 L bar K^{-1} mol^{-1}$).
+
+### Question Nos. 34 – 36 are Essay (E) types and each carries 5 marks.
+
+34.
+**Either**
+    (a) Describe the preparation of Potassium Dichromate ($K_2Cr_2O_7$) from chromite ore. Write the ionic equation for the reaction of dichromate ion with (i) Iodide ion ($I^-$) and (ii) Iron(II) ion ($Fe^{2+}$) in acidic medium.
+    $3+1+1=5$
+
+**Or**
+
+    (b) Explain the following trends in the transition metals:
+        (i) Enthalpy of atomisation.
+        (ii) Variation of ionic radii (Lanthanoid Contraction).
+        (iii) Trends in stability of higher oxidation states in halides.
+    $5$
+
+35.
+**Either**
+    (a) Derive the integrated rate equation for a First Order reaction.
+    (b) The half-life for radioactive decay of $^{14}C$ is 5730 years. An archaeological artifact containing wood had only 80% of the $^{14}C$ found in a living tree. Estimate the age of the sample.
+    $3+2=5$
+
+**Or**
+
+    (c) Define the terms 'Molarity' and 'Molality'.
+    (d) Cyclohexane ($C_6H_{12}$) freezes at $6.5^\circ C$. A solution of 1.5 g of an unknown solute in 35 g of cyclohexane freezes at $3.2^\circ C$. If $K_f$ for cyclohexane is $20.0 K kg mol^{-1}$, calculate the molar mass of the solute.
+    $2+3=5$
+
+36.
+**Either**
+    (a) An organic compound (A) with molecular formula $C_8H_8O$ forms an orange-red precipitate with 2,4-DNP reagent and gives yellow precipitate on heating with iodine in the presence of sodium hydroxide. It neither reduces Tollen’s or Fehling’s reagent, nor does it decolourise bromine water or Baeyer’s reagent. On drastic oxidation with chromic acid, it gives a carboxylic acid (B) having molecular formula $C_7H_6O_2$. Identify the compounds (A) and (B) and write the reactions involved.
+    $5$
+
+**Or**
+
+    (b) Account for the following:
+        (i) Carboxylic acids do not give characteristic reactions of carbonyl group.
+        (ii) Chloroacetic acid is stronger acid than acetic acid.
+        (iii) Aldehydes are more reactive than ketones towards nucleophilic addition reactions.
+    (c) Write the products of the following reactions:
+        (i) Benzene + Acetyl chloride $\xrightarrow{Anhyd. AlCl_3}$
+        (ii) $R-COOH + PCl_5 \rightarrow$
+    $3+2=5$

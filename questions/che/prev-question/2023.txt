@@ -1,0 +1,125 @@
+
+
+# 12 Chm (T) 17/23  
+**CHEMISTRY (Theory)**  
+**2023**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+---
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. Suggest a liquid that could be added to water so that the mixture boils below 100°C at the same pressure.  
+2. A solution of MgSO₄ is electrolysed to carry out a deposition of 24.3 g of magnesium at cathode. How many electrons pass through the solution during the process?  
+3. Cyclopropane undergoes isomerization at 1000°C to propylene following first order kinetics with a rate constant 9.9 s⁻¹. How long would it take for the concentration of cyclopropane to decrease to 50% of its initial value?  
+4. What is pyrometallurgy?  
+5. Why do actinoids show larger number of oxidation states as compared to the lanthanoids?  
+6. How many isomeric monochloro derivatives will be formed when 2-methylpropane is subjected to photochlorination?  
+7. Direct iodination of benzene requires the presence of an oxidizing agent. What is the role of the oxidizing agent?  
+8. Why is o-chlorophenol more acidic than phenol?  
+9. An amine with molecular formula C₃H₉N reacts with NaNO₂/HCl to form a carcinogenic nitrosamine derivative. Write the structure of the amine.  
+10. A copolymer is prepared using isoprene and propene as monomers. Predict the magnitude of the intermolecular forces present in the polymer.
+
+### Question Nos. 11 – 14 are Objective types carrying 1 mark each. Choose and rewrite the best answer.
+
+11. The reaction taking place at cathode of fuel cells is —  
+    (A) O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)  
+    (B) 2H₂(g) + 4OH⁻(aq) → 4H₂O(l) + 4e⁻  
+    (C) H₂(g) → 2H⁺(aq) + 2e⁻  
+    (D) 2H₂(g) + O₂(g) → 2H₂O(l)
+
+12. Which of the following lanthanoid ions in solution is a good oxidizing agent?  
+    (A) Eu²⁺  
+    (B) Yb²⁺  
+    (C) Sm²⁺  
+    (D) Tb⁴⁺
+
+13. Which of the following is a Heteroleptic complex?  
+    (A) K₄[Fe(CN)₆]  
+    (B) Na₃[Co(NO₂)₆]  
+    (C) [Pt(NH₃)₄Cl₂]Br₂  
+    (D) [Cr(H₂O)₄Cl₂]
+
+14. Williamson’s method is a very useful method for the preparation of ethers. However it will not work in the preparation of —  
+    (A) (CH₃)₂O  
+    (B) CH₃OC₂H₅  
+    (C) C₆H₅CH₂CH₃  
+    (D) C₆H₅OC₆H₅
+
+### Question Nos. 15 – 24 are Short Answer (SA-II) types and each carries 2 marks.
+
+15. Give two properties that should be possessed by a solution to be an ideal solution.  
+16. Ozone in the stratosphere is decomposed by nitrogen monoxide in an elementary reaction given as —  
+   O₃ + NO → O₂ + NO₂  
+   Write the rate law and predict its overall order.  
+17. Concentrated aqueous ammonia contains 1.00 mol NH₃ dissolved in 2.44 mol H₂O. Calculate the molal concentration of the ammonia solution.  
+18. Mention a factor  
+    (i) which affects the rate of reaction as well as magnitude of the rate constant.  
+    (ii) which affects the rate of reaction but not the magnitude of the rate constant.  
+19. Explain with a suitable example the process of vapour phase refining.  
+20. Why are interhalogen compounds more reactive than the halogens (except fluorine)? Write the products formed when ClF undergoes hydrolysis.  
+21. Show how would you convert benzenediazonium chloride to benzylamine.  
+22. What is peptide bond? How many peptide bonds are present in a tripeptide?  
+23. Give the differences between cellulose and glycogen in terms of monosaccharide unit and linkage between the units.  
+24. Represent the polymers formed by the monomers —  
+    (i) Lactic acid, CH₃–CH(OH)–COOH  
+    (ii) Propylene, CH₃=CH–CH₃
+
+### Question Nos. 25 – 31 are Short Answer (SA-I) types and each carries 3 marks.
+
+25. Two sols of hydrated ferric oxide are prepared by adding ferric chloride solution to hot water and sodium hydroxide solutions respectively. 10 ml each of the two sols are taken and mixed together. Explain what would happen.  
+26. Zinc metal and chlorine gas are utilized in a voltaic cell represented as  
+   Zn(s) | Zn²⁺(aq) || Cl⁻(aq) | Cl₂(g) | Pt(s)  
+   Write the half-cell reactions and calculate the standard potential of this cell at 25°C (given that ΔG° = –410 kJ).  
+27. Give accounts for the following :  
+    (i) Ce³⁺ is strongly reducing in aqueous solution.  
+    (ii) Zn²⁺ salts are colourless.  
+    (iii) MnO₄²⁻ is paramagnetic.  
+28. Chromium(III) forms an octahedral complex with water molecules and chloride ions as ligands. Conductance measurement shows the complex to be non-ionic in nature. Write the IUPAC name of the complex and draw the possible geometrical isomers.  
+29. In the given reaction, identify the product A, write its IUPAC name and comment on its molecular chirality.  
+   (C₆H₅)CH=CH–CH₃ →[G]HCl (ii) Aq.KOH A  
+30. What are analgesics? Classify them.  
+31. Give the major product and write plausible mechanism of the following reaction:  
+   CH₃–C(OH)(CH₃)–CH₃ →[conc. H₂SO₄][180°C]
+
+### Question Nos. 32 – 34 are Essay (E) types and each carries 5 marks.
+
+**Either**
+
+32. (a) An element having atomic mass 80 g mol⁻¹ adopts face centre cubic structure. Calculate the number of unit cells present in 8 g of the element.  
+   (b) NaCl crystal becomes yellowish when heated with sodium vapour. Explain what effect would be observed on the density of the crystal?  
+
+**Or  
+
+   (c) An alloy of three metals A, B and C has the A atoms forming ccp lattice while B atoms occupy the edge centres and C atoms occupy the body centres. Establish the formula of the alloy.  
+   (d) Germanium is an intrinsic semiconductor. How can you increase its conductivity?
+
+**Either**
+
+33. (a) Describe the manufacture of ammonia by Haber’s process.  
+   (b) How is XeO₃ prepared? What shape does it adopt?  
+
+Or  
+
+   (c) Describe the manufacture of sulphuric acid by Contact process.  
+   (d) How is PCl₃ prepared? What shape does it adopt?
+
+**Either**
+
+34. (a) Compound A (C₇H₈O) is produced by the partial oxidation of ethanol with PCC. It reacts with HCN to produce compound B which on hydrolysis forms an optically active compound C. Identify A, B, C and write the reactions.  
+   (b) Illustrate Hell–Volhard–Zelinsky reaction of 2-methylpropanoic acid.  
+
+Or  
+
+   (c) An organic compound with molecular formula C₅H₁₀O exists in different isomeric structures. Identify the isomer which —  
+      (i) undergoes Cannizzaro reaction.  
+      (ii) undergoes haloform reaction and gives butanoic acid.  
+      (iii) is obtained by ozonolysis of 3,4-dimethylhex-3-ene.
+
+---

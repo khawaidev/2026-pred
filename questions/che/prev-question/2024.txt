@@ -1,0 +1,368 @@
+
+
+# 2 Chm (T) 17/24  
+**CHEMISTRY (Theory)**  
+**2024**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+---
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. Write down the electrochemical reactions that take place in the corrosion of iron.  
+2. State the hybridisation involved in the complex [CoF₆]³⁻.  
+3. In general, what happens to the rate of reaction as the reaction progresses?  
+4. Write the product formed when benzene diazonium chloride is treated with aniline in the presence of dilute hydrochloric acid.  
+5. What type of deviation from Raoult’s law is observed when chloroform and acetone are mixed?  
+6. Identify the product obtained when phenol is heated with chromic acid.  
+7. The molar conductivity of 2.5 × 10⁻³ M of methanoic acid is 46.1 S cm² mol⁻¹. Calculate the degree of dissociation. (Molar conductivity of H⁺ and HCOO⁻ at infinite dilution are Λ°ₘH⁺ = 349.6 S cm² mol⁻¹ and Λ°ₘHCOO⁻ = 54.6 S cm² mol⁻¹).  
+8. Alkyl halides react with sodium in dry ether to form symmetrical alkanes containing double the number of carbon atoms present in the halides. Name the reaction.  
+9. Blood cells are isotonic with 0.9% of NaCl solution. What happens if we placed blood cells in 1.2% of NaCl solution?  
+10. The rate of hypothetical reaction A + B → C is rate = k [C]⁰² [B]⁻¹. What is the order of the reaction?
+
+### Question Nos. 11–17 are Objective types carrying of 1 mark each. Choose and rewrite the best answer out of the given alternatives.
+
+11. The magnetic moment of Mn²⁺ in aqueous solution is –  
+    (A) 2.84 B.M  
+    (B) 3.87 B.M  
+    (C) 4.90 B.M  
+    (D) 5.92 B.M  
+
+12. According to Raoult’s law, the relative lowering of vapour pressure is equal to –  
+    (A) Molarity of the solution  
+    (B) Molality of the solution  
+    (C) Mole fraction of the solute  
+    (D) Mole fraction of the solvent  
+
+13. Which of the following hormone is responsible in keeping the blood glucose level within a narrow limit?  
+    (A) Thyroxine  
+    (B) Epinephrine  
+    (C) Insulin  
+    (D) Bile-acids  
+
+14. The activation energies of the forward and backward reactions are 15 kcal/mol and 20 kcal/mol. Then the change in ΔH is –  
+    (A) 5 kcal/mol  
+    (B) –35 kcal/mol  
+    (C) 15 kcal/mol  
+    (D) 25 kcal/mol  
+
+15. Ethanol and dimethyl ether form a pair of functional isomers. The boiling point of ethanol is higher than that of dimethyl ether, due to the presence of –  
+    (A) H-bonding in dimethyl ether  
+    (B) H-bonding in ethanol  
+    (C) CH₃CH₂ group of ethanol  
+    (D) CH₃ group of dimethyl ether  
+
+16. A coordination compound is colourless due to –  
+    (A) the absence of ligand  
+    (B) loss of water molecules  
+    (C) d–d transition of the electron  
+    (D) energy of crystal field splitting energy  
+
+17. Formalin is an aqueous solution of –  
+    (A) formic acid  
+    (B) formaldehyde  
+    (C) ethanol  
+    (D) acetic acid  
+
+### Question Nos. 18–27 are Short Answer (SA–II) types and each carries 2 marks.
+
+18. Man should take water soluble vitamins regularly. Give reason.  
+19. State Faraday’s laws of electrolysis.  
+20. The preparation of ether by acid catalysed dehydration of secondary or tertiary alcohol is not a suitable method. Give reasons.  
+21. Why [NiCl₄]²⁻ is paramagnetic while [Ni(CO)₄] is diamagnetic though both are tetrahedral? (Atomic number of Ni = 27)  
+22. Explain the following observations :  
+    (i) The basic character of aniline or other aromatic amines are less than that of ammonia.  
+    (ii) The molecular weights of C₆H₅NH₂ and (C₂H₅)₂NH are same whereas the boiling points of C₆H₅NH₂ and (C₂H₅)₂NH are different.  
+23. Define collision frequency and effective collisions.  
+24. What are nucleic acids? Name the bond holding –CO and –NH– groups to give α–helix and β–pleated sheet structure of proteins.  
+25. Compare the chemistry of actinoids with that of lanthanoids with reference to their (i) electronic configuration and (ii) oxidation state.  
+26. What are colligative properties? Give an example.
+
+### Question Nos. 28 – 33 are Short Answer (SA–I) types and each carries 3 marks.
+
+27. Chlorobenzene reacts with methyl chloride in presence of anhydrous aluminium chloride to form two products. Identify the major product and give its IUPAC name.
+
+**Either**
+
+28. (a) On the basis of crystal field theory, write the electronic configuration of d⁴ in terms of t₂g and e_g in an octahedral field when  
+    (i) Δo < P and  
+    (ii) Δo > P  
+   (b) What is the value of crystal field splitting energy for high spin d⁵ octahedral complex?  
+   2+1=3  
+
+**Or**
+
+   (c) Write the formula of dichloridobis (ethane – 1, 2-diamine) cobalt(III)chloride.  
+   (d) Draw the geometrical isomer of this coordination compound which is optically active.  
+   (e) Give the coordination number of the metal ion.  
+   1+1+1=3  
+
+29. Give two general methods for preparation of amine.  
+**Or**  
+   Convert aniline to benzoic acid.  
+   3  
+
+30. In the following sequence of reactions  
+   Phenol   \xrightarrow{\ce{CHCl3 + aq. NaOH}}   A   \xrightarrow{aq. NaOH}   B   \xrightarrow{I^+}   C  
+   Identify A, B and C.  
+   1+1+1=3  
+
+**Or**
+Convert phenol to salicylaldehyde.  
+
+
+
+31. 
+**Either**
+The half-life period of a first order reaction is independent of initial concentration of the reactant. Justify the statement.  
+**Or**  
+   A catalyst increases the rate reaction without itself undergoing any permanent chemical change. Explain this phenomenon.  
+   3  
+
+
+32. 
+**Either**
+(a) Give reasons for the following observations.  
+    (i) Propan-2-ol is an achiral molecule.  
+    (ii) The treatment of alkyl chloride with aq. KOH gives alcohol but in presence of alc. KOH forms alkene as major product.  
+    (iii) 2-chloropropane undergoes faster reaction towards SN₁ than 1-chloropropane.  
+    1+1+1=3  
+
+**Or**
+
+   (b) Haloarenes are much less reactive than haloalkanes towards nucleophilic reactions. Give reasons.  
+   3  
+
+33. 
+
+**either**
+
+Phenol in water partially associates to give dimer molecule. 0.94 g C₆H₅OH dissolved in 50 g water freezes at –0.21°C. Calculate van’t Hoff factor (molal freezing point of water is 1.86°C) of the solution.  3
+
+**or**
+
+# 2 Chm (T) 17/24  
+**CHEMISTRY (Theory)**  
+**2024**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+---
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. Write down the electrochemical reactions that take place in the corrosion of iron.  
+2. State the hybridisation involved in the complex [CoF₆]³⁻.  
+3. In general, what happens to the rate of reaction as the reaction progresses?  
+4. Write the product formed when benzene diazonium chloride is treated with aniline in the presence of dilute hydrochloric acid.  
+5. What type of deviation from Raoult’s law is observed when chloroform and acetone are mixed?  
+6. Identify the product obtained when phenol is heated with chromic acid.  
+7. The molar conductivity of 2.5 × 10⁻³ M of methanoic acid is 46.1 S cm² mol⁻¹. Calculate the degree of dissociation. (Molar conductivity of H⁺ and HCOO⁻ at infinite dilution are Λ°ₘH⁺ = 349.6 S cm² mol⁻¹ and Λ°ₘHCOO⁻ = 54.6 S cm² mol⁻¹).  
+8. Alkyl halides react with sodium in dry ether to form symmetrical alkanes containing double the number of carbon atoms present in the halides. Name the reaction.  
+9. Blood cells are isotonic with 0.9% of NaCl solution. What happens if we placed blood cells in 1.2% of NaCl solution?  
+10. The rate of hypothetical reaction A + B → C is rate = k [C]⁰² [B]⁻¹. What is the order of the reaction?
+
+### Question Nos. 11–17 are Objective types carrying of 1 mark each. Choose and rewrite the best answer out of the given alternatives.
+
+11. The magnetic moment of Mn²⁺ in aqueous solution is –  
+    (A) 2.84 B.M  
+    (B) 3.87 B.M  
+    (C) 4.90 B.M  
+    (D) 5.92 B.M  
+
+12. According to Raoult’s law, the relative lowering of vapour pressure is equal to –  
+    (A) Molarity of the solution  
+    (B) Molality of the solution  
+    (C) Mole fraction of the solute  
+    (D) Mole fraction of the solvent  
+
+13. Which of the following hormone is responsible in keeping the blood glucose level within a narrow limit?  
+    (A) Thyroxine  
+    (B) Epinephrine  
+    (C) Insulin  
+    (D) Bile-acids  
+
+14. The activation energies of the forward and backward reactions are 15 kcal/mol and 20 kcal/mol. Then the change in ΔH is –  
+    (A) 5 kcal/mol  
+    (B) –35 kcal/mol  
+    (C) 15 kcal/mol  
+    (D) 25 kcal/mol  
+
+15. Ethanol and dimethyl ether form a pair of functional isomers. The boiling point of ethanol is higher than that of dimethyl ether, due to the presence of –  
+    (A) H-bonding in dimethyl ether  
+    (B) H-bonding in ethanol  
+    (C) CH₃CH₂ group of ethanol  
+    (D) CH₃ group of dimethyl ether  
+
+16. A coordination compound is colourless due to –  
+    (A) the absence of ligand  
+    (B) loss of water molecules  
+    (C) d–d transition of the electron  
+    (D) energy of crystal field splitting energy  
+
+17. Formalin is an aqueous solution of –  
+    (A) formic acid  
+    (B) formaldehyde  
+    (C) ethanol  
+    (D) acetic acid  
+
+### Question Nos. 18–27 are Short Answer (SA–II) types and each carries 2 marks.
+
+18. Man should take water soluble vitamins regularly. Give reason.  
+19. State Faraday’s laws of electrolysis.  
+20. The preparation of ether by acid catalysed dehydration of secondary or tertiary alcohol is not a suitable method. Give reasons.  
+21. Why [NiCl₄]²⁻ is paramagnetic while [Ni(CO)₄] is diamagnetic though both are tetrahedral? (Atomic number of Ni = 27)  
+22. Explain the following observations :  
+    (i) The basic character of aniline or other aromatic amines are less than that of ammonia.  
+    (ii) The molecular weights of C₆H₅NH₂ and (C₂H₅)₂NH are same whereas the boiling points of C₆H₅NH₂ and (C₂H₅)₂NH are different.  
+23. Define collision frequency and effective collisions.  
+24. What are nucleic acids? Name the bond holding –CO and –NH– groups to give α–helix and β–pleated sheet structure of proteins.  
+25. Compare the chemistry of actinoids with that of lanthanoids with reference to their (i) electronic configuration and (ii) oxidation state.  
+26. What are colligative properties? Give an example.
+
+### Question Nos. 28 – 33 are Short Answer (SA–I) types and each carries 3 marks.
+
+27. Chlorobenzene reacts with methyl chloride in presence of anhydrous aluminium chloride to form two products. Identify the major product and give its IUPAC name.
+
+**Either**
+
+28. (a) On the basis of crystal field theory, write the electronic configuration of d⁴ in terms of t₂g and e_g in an octahedral field when  
+    (i) Δo < P and  
+    (ii) Δo > P  
+   (b) What is the value of crystal field splitting energy for high spin d⁵ octahedral complex?  
+   2+1=3  
+
+**Or**
+
+   (c) Write the formula of dichloridobis (ethane – 1, 2-diamine) cobalt(III)chloride.  
+   (d) Draw the geometrical isomer of this coordination compound which is optically active.  
+   (e) Give the coordination number of the metal ion.  
+   1+1+1=3  
+
+29. Give two general methods for preparation of amine.  
+**Or**  
+   Convert aniline to benzoic acid.  
+   3  
+
+30. In the following sequence of reactions  
+   Phenol   \xrightarrow{\ce{CHCl3 + aq. NaOH}}   A   \xrightarrow{aq. NaOH}   B   \xrightarrow{I^+}   C  
+   Identify A, B and C.  
+   1+1+1=3  
+
+**Or**
+
+31. Convert phenol to salicylaldehyde.  
+   3  
+
+**Either**
+
+32. The half-life period of a first order reaction is independent of initial concentration of the reactant. Justify the statement.  
+**Or**  
+   A catalyst increases the rate reaction without itself undergoing any permanent chemical change. Explain this phenomenon.  
+   3  
+
+**Either**
+
+33. (a) Give reasons for the following observations.  
+    (i) Propan-2-ol is an achiral molecule.  
+    (ii) The treatment of alkyl chloride with aq. KOH gives alcohol but in presence of alc. KOH forms alkene as major product.  
+    (iii) 2-chloropropane undergoes faster reaction towards SN₁ than 1-chloropropane.  
+    1+1+1=3  
+
+**Or**
+
+   (b) Haloarenes are much less reactive than haloalkanes towards nucleophilic reactions. Give reasons.  
+   3  
+
+33. Phenol in water partially associates to give dimer molecule. 0.94 g C₆H₅OH dissolved in 50 g water freezes at –0.21°C. Calculate van’t Hoff factor (molal freezing point of water is 1.86°C) of the solution.  
+   3  
+
+### Question Nos. 34 – 36 are Essay (E) types and each carries 5 marks.
+
+**Either**
+
+34. (a) Describe the preparation of potassium permanganate from pyrolusite ore. Write the chemical equation for one reaction to show the oxidising nature of potassium permanganate.  
+   4+1=5  
+
+**Or**
+
+   (b) Explain the following:  
+    (i) the effect of increasing pH on a solution of potassium dichromate.  
+    (ii) Manganese shows maximum number of oxidation states in 3d series of transition metals.  
+   5  
+
+35. Establish a relation between concentrations of the electrolytes and cell potential of a cell.  
+**Or**  
+   Discuss the variations of molar and equivalent conductances with dilution.  
+   5  
+
+36. (a) An organic compound [A] with molecular formula C₉H₁₀O forms an orange precipitate [B] with 2,4-DNP reagent. Compound [A] gives yellow precipitate [C] on heating with iodine in presence of sodium hydroxide along with a colourless compound [D]. The compound [A] does not reduce Tollen’s reagent or Fehling’s reagent nor it decolorise bromine water. On drastic oxidation with chromic acid, compound [A] gives a carboxylic acid [D] having molecular formula C₇H₆O₂. Deduce the structures of the compounds [A] to [D].  
+   5  
+
+**Or**
+
+   (b) Predict the product when carboxylic acid reacts with the following reagents :  
+    (i) Alcohols in presence of mineral acids  
+    (ii) Ammonia at high temperatures  
+    (iii) P₂O₅ at high temperatures  
+    (iv) Na metal  
+    (v) Thionyl chloride  
+   5  
+
+**Or**
+
+H₂SO₄ used in lead storage cell is 38% by weight and its density is 1.30 gcm⁻³. Calculate the molality of the H₂SO₄ solution.  3  
+
+
+
+### Question Nos. 34 – 36 are Essay (E) types and each carries 5 marks.
+
+
+
+34. 
+**Either**
+(a) Describe the preparation of potassium permanganate from pyrolusite ore. Write the chemical equation for one reaction to show the oxidising nature of potassium permanganate.  
+   4+1=5  
+
+**Or**
+
+   (b) Explain the following:  
+    (i) the effect of increasing pH on a solution of potassium dichromate.  
+    (ii) Manganese shows maximum number of oxidation states in 3d series of transition metals.  
+   5  
+
+35. 
+**either**
+Establish a relation between concentrations of the electrolytes and cell potential of a cell.  
+**Or**  
+   Discuss the variations of molar and equivalent conductances with dilution.  
+   5  
+
+
+36.
+**Either**
+
+ (a) An organic compound [A] with molecular formula C₉H₁₀O forms an orange precipitate [B] with 2,4-DNP reagent. Compound [A] gives yellow precipitate [C] on heating with iodine in presence of sodium hydroxide along with a colourless compound [D]. The compound [A] does not reduce Tollen’s reagent or Fehling’s reagent nor it decolorise bromine water. On drastic oxidation with chromic acid, compound [A] gives a carboxylic acid [D] having molecular formula C₇H₆O₂. Deduce the structures of the compounds [A] to [D].  
+   5  
+
+**Or**
+
+   (b) Predict the product when carboxylic acid reacts with the following reagents :  
+    (i) Alcohols in presence of mineral acids  
+    (ii) Ammonia at high temperatures  
+    (iii) P₂O₅ at high temperatures  
+    (iv) Na metal  
+    (v) Thionyl chloride  
+   5  
+

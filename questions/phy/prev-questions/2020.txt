@@ -1,0 +1,91 @@
+# XXII Phy (T) 16/20  
+**PHYSICS (Theory)**  
+**2020**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three hours**  
+
+*Attempt all Questions.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 to 10 are “Very Short Answer” type questions carrying 1 mark each.
+
+1. Define dipole moment vector of an electric dipole. Give the direction of the vector.  
+2. A resistor is connected across a cell of emf 1.5 V having an internal resistance of 1 Ω. If a current of 200 mA flows through the resistor, find the potential difference between the electrodes of the cell.  
+3. A current of 1/π ampere flows in a circular loop of radius 10 cm. Find the magnetic dipole moment of the loop.  
+4. Define magnetic flux and give its SI unit.  
+5. Give the frequency range of FM (frequency modulated) radio band.  
+6. Assume that light of wavelength 6.5 μm is coming from a star. What is the limit of angular resolution in radians of a telescope whose objective has a radius 122 cm?  
+7. What is the de-Broglie wavelength of an electron with kinetic energy of 100 eV?  
+8. Define atomic mass unit (u).  
+9. Find the shortest wavelength in the Balmer series of hydrogen atomic spectrum.  
+   (Rydberg constant, R = 1.097 × 10⁷ m⁻¹).  
+10. Define small signal current gain of a transistor in common emitter configuration.
+
+### Question Nos. 11 to 20 are “Short Answer Type-II” questions” carrying 2 marks each.
+
+11. Find the area in sq km of the plates of a parallel plate capacitor of capacitance 2F, given that the separation between the plates is 0.5 cm.  
+    (ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻²)  
+12. The number density of free electrons in a copper conductor is 8.5 × 10²⁸ m⁻³. How long does an electron take to drift from one end of a wire 3.0 m long to its other end? The area of cross section of the wire is 2.0 × 10⁻⁶ m² and it is carrying a current of 3.0 A. (e = 1.6 × 10⁻¹⁹ C)  
+13. Distinguish between paramagnetic and diamagnetic materials in terms of  
+    (i) susceptibility and  
+    (ii) their behaviour in an external non-uniform magnetic field.  
+14. In a chamber, a uniform magnetic field of 6.5 × 10⁻⁴ T is maintained. An electron is shot into the field with a speed of 4.8 × 10⁶ m s⁻¹ normal to the field. Determine the radius of the circular orbit of the electron.  
+    (e = 1.6 × 10⁻¹⁹ C, mₑ = 9.1 × 10⁻³¹ kg)  
+15. Give any two reasons for small energy losses in transformer and write how these can be minimised.  
+16. The magnetic field in a plane electromagnetic wave is given by  
+   Bᵧ = (2 × 10⁻⁷) T sin(0.5 × 10³ x – 1.5 × 10¹¹ t)  
+   Write the expression for the electric field. (c = 3 × 10⁸ m s⁻¹)  
+17. Explain why thin clouds look white while clear sky looks blue.  
+18. Define threshold frequency in photoelectric effect and describe the failure of wave theory to explain the existence of a threshold frequency for a photosensitive material.  
+19. Explain how a depletion region is formed in a junction diode.  
+20. A message signal of frequency 5 kHz and peak voltage of 10 V is used to modulate a carrier wave of frequency 1 MHz and peak voltage of 20 V. Determine modulation index, the side bands produced.
+
+### Question Nos. 21 to 27 are “Short Answer Type-I” questions carrying 3 marks each.
+
+21. In the meter bridge shown in the figure, the balance point is found to be at 40 cm from the end A, when the resistor Y is of 15 Ω. Determine the  
+    (i) resistance of X  
+    (ii) the balance point of the bridge if X and Y are interchanged.  
+
+    **Diagram description (Wheatstone bridge / Meter bridge):**  
+    A horizontal wire AB of 100 cm with jockey point D. From A → X (unknown) → G (galvanometer) → Y (15 Ω) → B. Battery E connected across A and B, key K in series.
+
+22. A circular loop of radius 5 cm carrying a current of 10/π A is held in a vertical plane containing north to south direction. The sense of current is clockwise for an observer looking at the coil facing east. Give the magnitude and direction of the magnetic field due to the coil at the centre. (μ₀ = 4π × 10⁻⁷ T m A⁻¹)  
+23. A small bulb is placed at the bottom of a tank containing water to a depth of 98 cm. What is the area of the surface of water through which light from the bulb can emerge out. Refractive index of water is 4/3. (Consider the bulb to be a point source.)  
+24. Draw a neat ray diagram showing the formation of final image by a compound microscope.  
+25. A heavy nucleus X of mass number 240 and binding energy per nucleon 7.6 MeV is split into two nuclei each of mass numbers 120 of binding energies per nucleon 8.5 MeV. Estimate the energy Q released per fission of nucleus X into two nuclei each of mass numbers 120.  
+26. In the figure, the VBB supply can be varied from 0 V to 5.0 V. The transistor has  
+   βdc = 250 and R_B = 100 Ω, R_C = 1 kΩ, V_CC = 5.0 V. Assume that when the transistor is saturated, VCE = 0 V and VBE = 0.8 V. Calculate the minimum base current and input voltage for which the transistor will reach saturation.  
+
+    **Circuit description:**  
+    NPN transistor with emitter grounded, collector to V_CC = 5 V via R_C = 1 kΩ, base connected to V_BB via R_B = 100 Ω, V_BE junction shown.
+
+27. A transmitting antenna at the top of a tower has a height 32 m and the height of the receiving antenna is 50 m. What is the maximum distance between two such antennas for satisfactory communication in line-of-sight (LOS) mode? Given the radius of earth is 6.4 × 10⁶ m.
+
+### Question Nos. 28 to 30 are “Long Answer Type” questions carrying 5 marks each.
+
+28. Using Gauss’s law of electrostatics obtain the expression for the electric field at a point near an infinitely long thin straight wire with uniform linear charge density λ.  
+   **OR**  
+   Obtain the expression for the electric potential due to an electric dipole (consisting of two charges +q and –q separated by a small distance 2a) at a point far away from the dipole.
+
+29. A rectangular wire of sides 10 cm and 5 cm with a small cut is moving out of a region of uniform magnetic field of magnitude 0.5 T directed normal to the loop. What is the emf developed across the cut if the velocity of the loop is 1 cm s⁻¹ in a direction normal to the (a) longer side, (b) shorter side of the loop? For how long does the induced voltage last in each case?  
+   **OR**  
+   A sinusoidal voltage of peak value 230√2 V with variable frequency is applied to a series LCR circuit in which R = 50 Ω, L = 250/π mH, and C = 400 μF.  
+   (a) Find the frequency of the source at which resonance occurs.  
+   (b) Calculate the impedance, the r.m.s. current and the power dissipated at resonance condition.
+
+30. The radii of curvature of the faces of a double convex lens made of glass, are 10 cm and 15 cm. Its focal length is 12 cm. (a) Find the refractive index of glass. (b) Calculate its new focal length if the lens is completely immersed in water (Refractive index of water = 4/3).
+
+### Question Nos. 31 to 34 are “Multiple Choice Type” questions carrying 1 mark each.
+
+31. Two cells of emf 6V and 3V of internal resistances 1 Ω and 2 Ω respectively are connected in parallel with their positive terminals together and similarly the negative terminals together. The equivalent emf of the combination would be  
+    (A) 8 V (B) 4 V (C) 5 V (D) 10 V
+
+32. A laser produces monochromatic light of wavelength 530.4 nm. The power emitted is 3.0 mW. The number of photons emitted per second on an average is  
+    (h = 6.63 × 10⁻³⁴ Js, c = 3 × 10⁸ m s⁻¹)  
+    (A) 8.0 × 10¹⁵ (B) 5.0 × 10¹⁵ (C) 8.0 × 10¹⁶ (D) 5.0 × 10¹⁶
+
+---
+
+**Total number of printed pages – 7**

@@ -1,0 +1,80 @@
+
+Subject    : BIOLOGY  
+Paper      : Theory  
+Class      : XII  
+Full Marks : 70  
+Time       : 3 Hours  
+I. WEIGHTAGE TO OBJECTIVES
+matlab
+Copy code
++------------------------+-------+------------+
+| Objectives             | Marks | Percentage |
++------------------------+-------+------------+
+| Knowledge (K)          | 10    | 15%        |
+| Understanding (U)      | 35    | 50%        |
+| Application (A)        | 21    | 30%        |
+| Skill (S)              | 4     | 5%         |
++------------------------+-------+------------+
+| TOTAL                  | 70    | 100%       |
++------------------------+-------+------------+
+II. WEIGHTAGE TO FORMS OF QUESTIONS
+matlab
+Copy code
++-----------------------------+----------------+------------------+-------+------------+
+| Form of Questions           | No. of Qns     | Time (Minutes)   | Marks | Percentage |
++-----------------------------+----------------+------------------+-------+------------+
+| Essay / Long Answer (ELA)   | 3              | 60               | 15    | 21%        |
+| Short Answer (SA-I)         | 6              | 37               | 18    | 26%        |
+| Short Answer (SA-II)        | 10             | 40               | 20    | 29%        |
+| Very Short Answer (VSA)     | 7              | 21               | 7     | 10%        |
+| MCQ                         | 10             | 22               | 10    | 14%        |
++-----------------------------+----------------+------------------+-------+------------+
+| TOTAL                       | 36             | 180              | 70    | 100%       |
++-----------------------------+----------------+------------------+-------+------------+
+III. WEIGHTAGE TO CONTENT
+matlab
+Copy code
++------+-------------------------------+-------+------------+
+| Unit | Contents                      | Marks | Percentage |
++------+-------------------------------+-------+------------+
+| I    | Reproduction in Organisms     | 14    | 20%        |
+| II   | Genetics and Evolution        | 18    | 26%        |
+| III  | Biology and Human Welfare     | 14    | 20%        |
+| IV   | Biotechnology                 | 10    | 14%        |
+| V    | Ecology                       | 14    | 20%        |
++------+-------------------------------+-------+------------+
+| TOTAL                                | 70    | 100%       |
++-------------------------------------+-------+------------+
+IV. SCHEME OF SECTIONS
+nginx
+Copy code
+NIL
+V. SCHEME OF OPTIONS
+pgsql
+Copy code
+i)  Internal option will be given in Essay Type Question.  
+ii) Internal option will be given in three questions of SA-I  
+    including one case study based question.
+VI. DIFFICULTY LEVEL
+matlab
+Copy code
+Difficult : 35% of the total marks  
+Average   : 50% of the total marks  
+Easy      : 15% of the total marks  
+Abbreviations
+makefile
+Copy code
+K   = Knowledge  
+U   = Understanding  
+A   = Application  
+S   = Skill  
+E/LA = Essay Type / Long Answer Type  
+SA  = Short Answer Type  
+VSA = Very Short Answer Type  
+O   = Objective Type  
+MCQ = Multiple Choice Question  
+N.B. (Important Notes)
+yaml
+Copy code
+• Assertion and Reason: 2 (two) questions in MCQ.  
+• Source Based Question: 1 (one) question in SA-I.

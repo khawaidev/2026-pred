@@ -1,0 +1,29 @@
+{
+    "chapter_title": "Chapter 9: Biotechnology: Principles and Processes",
+    "unit_overview": "Ever since the days of Rene Descartes, the French philosopher, mathematician and biologist of seventeenth century, all human knowledge especially natural sciences were directed to develop technologies which add to the creature comforts of human lives, as also value to human life. Biotechnology, the twentieth century off-shoot of modern biology, changed our daily life as its products brought qualitative improvement in health and food production. The basic principles underlying biotechnological processes and some applications are highlighted and discussed in this unit.",
+    "sections": [
+        {
+            "section_number": "9.1",
+            "section_title": "Principles of Biotechnology",
+            "content": "Biotechnology deals with techniques of using live organisms or their enzymes to produce products and processes useful to humans. Modern biotechnology uses genetically modified organisms. European Federation of Biotechnology (EFB) definition: 'The integration of natural science and organisms, cells, parts thereof, and molecular analogues for products and services'.\n\nTwo core techniques:\n(i) Genetic engineering: alteration of DNA/RNA to change phenotype of host.\n(ii) Bioprocess engineering: maintaining sterile conditions for large-scale growth of desired microbes/cells.\n\nGenetic engineering overcomes limitations of traditional hybridisation by introducing only desirable genes. Alien DNA needs an origin of replication to multiply in host. First recombinant DNA (1972) by Stanley Cohen and Herbert Boyer: antibiotic-resistance gene from Salmonella plasmid linked to plasmid and transferred into E. coli using restriction enzymes (molecular scissors) and DNA ligase (molecular glue). This led to cloning of the gene.\n\nThree basic steps in genetically modifying an organism:\n1. Identification of desirable DNA\n2. Introduction into host\n3. Maintenance and transfer to progeny"
+        },
+        {
+            "section_number": "9.2",
+            "section_title": "Tools of Recombinant DNA Technology",
+            "content": "Key tools: restriction enzymes, polymerase enzymes, ligases, vectors, competent host organisms.\n\n9.2.1 Restriction Enzymes ('molecular scissors')\n- Discovered while studying phage restriction in E. coli (1963).\n- First characterised: HindII (cuts at specific 6-bp recognition sequence).\n- Over 900 enzymes isolated from >230 bacterial strains.\n- Naming: e.g., EcoRI from Escherichia coli RY13.\n- Most produce 'sticky ends'; some produce blunt ends.\n- Palindromic sequences recognised (e.g., 5′-GAATTC-3′ for EcoRI).\n\n9.2.2 Cloning Vectors\nFeatures required:\n- Origin of replication (ori)\n- Selectable marker (antibiotic resistance genes, e.g., ampʳ, tetʳ)\n- Cloning site (preferably one recognition site)\n- Small size\nCommon vectors:\n- Plasmids (e.g., pBR322 – has rop, ampʳ, tetʳ, multiple cloning sites)\n- Bacteriophages (higher transformation efficiency)\n- YAC, BAC (for large inserts)\n\n9.2.3 Competent Host\n- E. coli most widely used.\n- Made competent by CaCl₂ treatment, heat shock, or electroporation.\n- Alternative hosts: Agrobacterium, yeast, etc."
+        },
+        {
+            "section_number": "9.3",
+            "section_title": "Processes of Recombinant DNA Technology",
+            "content": "Major steps:\n1. Isolation of DNA (cell lysis, remove proteins/RNA, precipitation)\n2. Fragmentation using restriction enzymes\n3. Ligation of desired fragment into vector using DNA ligase\n4. Transformation/transfer of recombinant DNA into host\n5. Selection of recombinants (insertional inactivation – e.g., blue-white screening using lacZ, antibiotic selection)\n6. Amplification in bioreactor (stirred-tank preferred)\n7. Downstream processing (separation, purification, preservation)\n\nOther useful enzymes:\n- DNA polymerase (PCR)\n- Reverse transcriptase (cDNA synthesis)\n- Alkaline phosphatase (prevents self-ligation)\n- Taq polymerase (thermostable, used in PCR)"
+        },
+        {
+            "section_title": "Summary",
+            "content": "Biotechnology utilises microbes, plants, animals and their components for human welfare. Modern biotechnology is based on recombinant DNA technology and bioprocess engineering. Construction of recombinant DNA involves restriction enzymes, cloning vectors, competent hosts, DNA ligase, etc. The recombinant DNA is introduced into host cells, multiplied and expressed to obtain desired product. Large-scale production is done in bioreactors followed by downstream processing."
+        },
+        {
+            "section_title": "Exercises",
+            "content": "1. Can you list 10 recombinant proteins which are used in medical practice?\n2. Make a chart showing difference between plasmid and bacteriophage as cloning vectors.\n3. What is the role of ori, selectable marker and cloning site in a vector?\n4. Why is Agrobacterium-mediated gene transfer preferred in plants?\n5. Describe insertional inactivation with reference to pBR322.\n6. Explain the principle of gel electrophoresis.\n7. What would happen if DNA ligase is not used in cloning?\n8. What is the significance of palindromic nucleotide sequences in restriction enzyme action?\n9. Collect 5 examples of palindromic sequences recognised by different restriction enzymes.\n10. In the human genome project, why was E. coli and yeast were used as hosts?\n11. What is downstream processing?\n12. Explain in brief any three techniques used to insert recombinant DNA into host cells."
+        }
+    ]
+}

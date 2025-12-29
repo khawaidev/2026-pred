@@ -1,0 +1,105 @@
+# 22 Chm (T) 17/17  
+**CHEMISTRY (Theory)**  
+**2017**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three Hours and Fifteen Minutes**  
+**(15 minutes are given as extra time for reading questions)**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. What is Schottky defect?  
+2. What are the characteristics of ideal solution?  
+3. Why does vapour pressure of a liquid decrease when a non-volatile solute is added into it?  
+4. Zinc protects iron from corrosion better than tin. Give reason.  
+5. What is haloform reaction?  
+6. How is acetophenone converted to benzoic acid?  
+7. What are diazonium salts?  
+8. How is nitrobenzene converted to benzenediazonium chloride?  
+9. Fresh tomatoes are a better source of vitamin C than those which have been stored for some time. Why?  
+10. How does aspirin act as an analgesic?
+
+### Question Nos. 11 – 14 are Objective types carrying 1 mark each.
+
+11. A ferromagnetic substance becomes a permanent magnet when it is placed in a magnetic field because  
+    (A) all the domains get oriented in the direction of magnetic field.  
+    (B) all the domains get oriented in the direction opposite to the direction of magnetic field.  
+    (C) domains get oriented randomly.  
+    (D) domains are not affected by magnetic field.
+
+12. In the metallurgy of iron from haematite, limestone is added to act as  
+    (A) flux  
+    (B) slag  
+    (C) a reducing agent  
+    (D) an oxidising agent.
+
+13. Which of the following reactions is most suitable for the preparation of n-propylbenzene?  
+    (A) Friedel–Crafts alkylation  
+    (B) Wurtz reaction  
+    (C) Wurtz–Fittig reaction  
+    (D) Grignard reaction.
+
+14. A carbonyl compound with molecular weight 86, does not reduce Fehling’s solution but forms crystalline bisulphite derivative and gives iodoform test. The possible compounds are  
+    (A) 2-pentanone and 3-pentanone  
+    (B) 2-pentanone and 3-methyl-2-butanone  
+    (C) 2-pentanone and pentanal  
+    (D) 3-pentanone and 3-methyl-2-butanone.
+
+### Question Nos. 15 – 24 are Short Answer (SA-II) types of 2 marks each.
+
+15. Write two differences between crystalline solids and amorphous solids.  
+16. What are primary cells and secondary cells?  
+17. What is meant by Faraday constant? How much charge is required for reduction of 1 mole of Al³⁺ ion to Al?  
+18. Define the following giving an example of each:  
+    (a) Coagulation  
+    (b) Tyndall effect.  
+19. How do the size of the particles of adsorbent and pressure of the gas influence the extent of adsorption?  
+20. Define metallurgy. Name the important metallurgical operations.  
+21. Write mechanism of acid dehydration of ethanol to yield ethene.  
+22. Give two reactions that show the acidic nature of phenol.  
+23. Give the chemical equations for each of the following reactions:  
+    (i) Hofmann bromamide reaction  
+    (ii) Carbylamine reaction.  
+24. Define the following with one example each:  
+    (i) Antipyretics  
+    (ii) Antibiotics
+
+### Question Nos. 25 – 31 are Short Answer (SA-I) types of 3 marks each.
+
+25. What is Raoult’s law? The vapour pressure of a 5% aqueous solution of a non-volatile organic substance at 373 K is 745 mm. Calculate the molar mass of the solute.  
+26. Ozone is an oxidising as well as a reducing agent. Support the statement by giving one example of each.  
+27. Write the postulates of Werner’s theory of coordination compounds.  
+28. Identify the compounds X, Y and Z in the following sequence of reactions:  
+   C₆H₅NH₂ →[NaNO₂/HCl][273–278 K] X →[CuBr/HBr] Y →[(CH₃CO)₂O + pyridine][anhy. AlCl₃] Z (Major product).  
+29. How are aldehydes distinguished from ketones using Tollen’s and Fehling’s reagents? Give complete chemical reactions.  
+30. Represent sucrose and α-D maltose in the form of Haworth structures.  
+31. How is bakelite made and what is its major use? Why is bakelite a thermosetting polymer?
+
+### Question Nos. 32 – 34 are Essay (E) types of 5 marks each.
+
+32. (a) What is activation energy of a reaction?  
+    (b) The rate of reaction increases in presence of catalyst. Explain the statement by plotting a curve between reaction coordinate and energy.  
+    (c) For a reaction, the initial concentration of reactant is 0.4M and rate constant is 2·5 × 10⁻⁴ mol L⁻¹ s⁻¹. Calculate the half-life period of the reaction.  
+    1+3+1=5
+
+33. Describe in brief the following:  
+    (a) Haber’s process  
+    (b) Contact process  
+    (c) Ostwald’s process  
+    (d) Interhalogen process  
+    (e) Anomalous behaviour of fluorine.  
+    1×5=5
+
+34. (a) Describe the preparation of potassium dichromate from chromite ore.  
+    (b) How does the acidified solution of potassium permanganate react with  
+       (i) oxalic acid  
+       (ii) Iron (II) ions.  
+    3+2=5
+
+---
+
+**Total number of printed pages – 7**

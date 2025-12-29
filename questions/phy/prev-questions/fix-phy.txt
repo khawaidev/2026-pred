@@ -1,0 +1,258 @@
+# PHYSICS PREDICTION MODEL IMPROVEMENT GUIDE
+# File: fix-phy.txt
+# Purpose: Methodology corrections for future prediction models
+# Note: This guide focuses on PROCESS improvements, not content hints
+
+================================================================================
+                         STRUCTURAL FIXES
+================================================================================
+
+FIX-1: PAPER STRUCTURE VERIFICATION
+----------------------------------
+- Do NOT assume VSA (Very Short Answer) section exists separately
+- Verify actual section distribution from the most recent 2-3 years
+- The paper structure may have MCQ + SA-II + SA-I + Essay format only
+- Count total questions and marks distribution from previous year FIRST
+- Structure changes happen periodically - always verify against latest pattern
+
+FIX-2: SECTION MARK DISTRIBUTION
+--------------------------------
+- Cross-verify total marks add up correctly (sum of all sections = 70)
+- Check if SA-I is 3 marks or 2 marks in the actual pattern
+- Check if Essay type is 5 marks or different
+- Real papers may have: 7 MCQ + 10 SA-II(2m) + 8 SA-I(3m) + 5 Essay(5m)
+- Do NOT copy structure from design paper blindly - verify against actual papers
+
+FIX-3: INTERNAL CHOICE PLACEMENT
+--------------------------------
+- Identify which sections have internal choices (OR questions)
+- Usually only Long Answer/Essay type has internal choices
+- SA-I and SA-II may NOT have internal choices in all patterns
+- Verify choice pattern from last 2 years
+
+================================================================================
+                         CONTENT PREDICTION FIXES
+================================================================================
+
+FIX-4: NUMERICAL PROBLEM DIVERSITY
+----------------------------------
+- Include AT LEAST one numerical from EVERY unit that supports calculations
+- Common missed numerical types:
+  * Decay/half-life based calculations
+  * Resultant/vector-based calculations  
+  * Component combinations (perpendicular, series, parallel)
+- Review previous 5 years for numerical problem patterns by unit
+- Some units ALWAYS have numericals - identify these patterns
+
+FIX-5: DIAGRAM-BASED QUESTIONS
+------------------------------
+- Predict more diagram-related questions including:
+  * Circuit diagrams with waveform outputs
+  * Phase/phasor diagrams
+  * Block diagrams with signal flow
+- Real papers often ask to "draw output waveform" or "draw phase diagram"
+- These are frequently tested but often missed in predictions
+
+FIX-6: COMPARISON/CONTRAST QUESTIONS
+------------------------------------
+- Include questions asking to compare two related items
+- Pattern: "How does X of material-A compare with material-B? Give reason"
+- These appear in 2-mark section frequently
+- Focus on properties that have opposite behaviors in different materials
+
+FIX-7: DEFINITION + UNIT COMBINATIONS
+-------------------------------------
+- Many 2-mark questions follow format: "Define X. Give its SI unit"
+- Ensure predictions include such paired questions
+- Simple recall questions are common in SA-II section
+
+================================================================================
+                         UNIT COVERAGE FIXES
+================================================================================
+
+FIX-8: DIGITAL/LOGIC SECTION
+----------------------------
+- Do NOT skip any sub-topic within a unit
+- If a unit has theoretical + practical components, cover both
+- Logic/digital circuits are often overlooked but appear regularly
+- Waveform drawing and truth table questions are common
+
+FIX-9: MAGNETIC MATERIALS SUBSECTION
+------------------------------------
+- Within magnetism unit, properties of different material types appear
+- Focus on comparative questions about material properties
+- Coercivity, retentivity comparisons are frequently asked
+
+FIX-10: PRACTICAL APPLICATION QUESTIONS
+---------------------------------------
+- Include questions about commonly used values (frequencies, constants)
+- Standard values used in everyday applications appear as MCQs
+- These seem simple but are often missed in predictions
+
+================================================================================
+                         MCQ PREDICTION FIXES
+================================================================================
+
+FIX-11: MCQ DIFFICULTY RANGE
+----------------------------
+- Include both:
+  * Simple recall MCQs (values, units, definitions)
+  * Numerical MCQs requiring one-step calculation
+- Real MCQs are often easier than predicted
+- Basic factual questions appear more than conceptual ones in MCQ section
+
+FIX-12: MCQ TOPIC DISTRIBUTION
+------------------------------
+- Ensure MCQs cover units that are NOT heavily tested in other sections
+- If a unit already has a 5-mark question, its MCQ may be simpler
+- Balance MCQ topics across all units, not just major ones
+
+FIX-13: NEGATIVE PROPERTY MCQs
+------------------------------
+- Questions about "negative" behaviors (negative coefficient, etc.) are common
+- Temperature dependencies across materials
+- Sign conventions and direction-based questions
+
+================================================================================
+                         DERIVATION PREDICTION FIXES
+================================================================================
+
+FIX-14: ALTERNATIVE DERIVATION APPROACHES
+-----------------------------------------
+- Same result can be asked via different methods
+- Example: A law can be asked as:
+  * "Derive expression for..."
+  * "Starting from X, obtain..."
+  * "Using principle Y, prove..."
+- Predict WHAT to derive, and also WHICH approach might be asked
+
+FIX-15: DERIVATION LENGTH MATCHING
+----------------------------------
+- 3-mark derivations should be simpler than 5-mark ones
+- A complex derivation in 5-mark may appear as simplified version in 3-mark
+- Match derivation complexity to mark allocation
+
+FIX-16: INTERNAL CHOICE PAIRING
+-------------------------------
+- Internal choice questions often test SAME concept via DIFFERENT methods
+- OR questions may ask same physical quantity using theoretical vs practical approach
+- Pairs often cover: macroscopic vs microscopic, experimental vs mathematical
+
+================================================================================
+                         CROSS-YEAR PATTERN FIXES
+================================================================================
+
+FIX-17: ROTATION TRACKING
+-------------------------
+- Track which derivations appeared in last 3 years
+- Questions that appeared recently may not repeat immediately
+- BUT some fundamental derivations appear every year in some form
+- Identify "must-appear" vs "rotating" question types
+
+FIX-18: NUMERICAL VALUE VARIATIONS
+----------------------------------
+- Same concept numerical may have different values each year
+- Focus on TYPE of numerical, not exact numbers
+- Identify numerical patterns: ratio problems, percentage problems, etc.
+
+FIX-19: COMBINED CONCEPT QUESTIONS
+----------------------------------
+- Real papers often combine 2-3 concepts in one question
+- Example: A single question may ask about principle + application + numerical
+- Predict such hybrid questions, not just single-concept ones
+
+================================================================================
+                         PROCESS IMPROVEMENTS
+================================================================================
+
+FIX-20: VALIDATION STEP
+-----------------------
+- After creating predictions, verify:
+  * Every unit has at least one question
+  * Every unit's sub-topics are represented
+  * Numerical + theoretical balance exists
+  * Diagram questions are included
+  * Comparison questions are included
+
+FIX-21: MARK DISTRIBUTION CHECK
+-------------------------------
+- Calculate predicted marks per unit
+- Compare with blueprint weightage
+- Adjust if any unit is over/under represented
+- Ensure ±1 mark accuracy per unit
+
+FIX-22: QUESTION TYPE CHECKLIST
+-------------------------------
+Before finalizing, ensure predictions include:
+[ ] Simple definitions (2-3 questions)
+[ ] SI units questions (1-2 questions)  
+[ ] Diagram drawing (2-3 questions)
+[ ] Waveform/output questions (1-2 questions)
+[ ] Comparison questions (1-2 questions)
+[ ] Derivations with OR choices (all long answer)
+[ ] Numericals per unit (at least 1 per major unit)
+[ ] Property-based MCQs (3-4 questions)
+[ ] Calculation-based MCQs (2-3 questions)
+
+FIX-23: EDGE CASE COVERAGE
+--------------------------
+- Include questions from "less popular" sub-topics of each unit
+- These often appear in 2-mark section
+- They are frequently missed because they seem minor
+
+================================================================================
+                         SCORING OPTIMIZATION
+================================================================================
+
+FIX-24: CONFIDENCE WEIGHTING
+----------------------------
+- High confidence predictions: Derivations (usually stable year-to-year)
+- Medium confidence: Numericals (type stable, values change)
+- Lower confidence: MCQs and 2-mark questions (more variable)
+- Allocate more effort to high-impact sections (5-mark) with stable patterns
+
+FIX-25: FALLBACK PREDICTIONS
+----------------------------
+- For each prediction, have a fallback alternative
+- If primary prediction is "Derive X", fallback could be "Explain working of X"
+- Same concept may be asked differently - prepare for variations
+
+================================================================================
+                         FINAL CHECKLIST
+================================================================================
+
+Before submitting predictions:
+
+1. [ ] Paper structure matches actual pattern (not design paper)
+2. [ ] Every unit represented proportionally
+3. [ ] Every sub-topic within units considered
+4. [ ] Derivations paired with appropriate internal choices
+5. [ ] Numerical types cover: ratios, decay, combinations, vectors
+6. [ ] Diagram-based questions included
+7. [ ] Waveform/output drawing questions included
+8. [ ] Comparison questions included
+9. [ ] Simple recall questions included
+10. [ ] Property-based questions included
+11. [ ] Total marks sum correctly
+12. [ ] Question count per section is accurate
+13. [ ] MCQs include both factual and numerical types
+14. [ ] Edge-case sub-topics covered in 2-mark section
+
+================================================================================
+                         SUCCESS METRICS TARGET
+================================================================================
+
+Current Performance: 72.5% overall similarity
+
+Target for Next Prediction:
+- Derivations: Maintain 100%
+- Concepts: Improve from 80% to 90%
+- Numericals: Improve from 53% to 75%
+- Structure: Improve from 70% to 95%
+- MCQ Coverage: Maintain 100%
+
+Overall Target: 85%+ similarity
+
+================================================================================
+                         END OF FIX GUIDE
+================================================================================

@@ -1,0 +1,16 @@
+You have now seen:
+- The full COHSEM Class 12 Biology design paper
+- The complete Biology textbook
+- Previous year question papers from 2017-2024
+
+Your task:
+1. Extract unit-wise and chapter-wise question frequency patterns.
+2. Identify the most repeatedly tested textbook concepts.
+3. Map question types (MCQ, VSA, SA, LA) to chapters.
+4. Extract difficulty distributions per unit.
+5. Detect evolving trends (chapters gaining or losing weight over years).
+
+Output a structured analytical report ONLY. Do not generate predicted questions yet.
+
+
+[you can use extra robust methods for more acuracy]

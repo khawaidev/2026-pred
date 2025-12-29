@@ -1,0 +1,366 @@
+PREDICTED PHYSICS EXAMINATION 2025
+Class XII
+Full Marks: 70                                                    Time: 3 Hours
+================================================================================
+
+INSTRUCTIONS:
+- All questions are compulsory.
+- Internal choices are provided in Essay Type Questions and SA-I.
+- Use of calculator is not permitted.
+- Marks for each question are indicated against it.
+
+================================================================================
+SECTION A: VERY SHORT ANSWER (VSA) - 1 Mark Each (10 Questions = 10 Marks)
+================================================================================
+
+1. Define the term 'electric dipole moment'. Write its SI unit. [1]
+   (Unit I: Electrostatics)
+
+2. What is the significance of the negative sign in the expression for 
+   electrostatic potential energy of a system of two charges? [1]
+   (Unit I: Electrostatics)
+
+3. Define 'mobility' of a charge carrier. How does it depend on the 
+   temperature in case of metals? [1]
+   (Unit II: Current Electricity)
+
+4. State the condition under which an electric current produces a 
+   magnetic field which exerts no force on a parallel current-carrying 
+   conductor. [1]
+   (Unit III: Magnetic Effects)
+
+5. What is the function of a cylindrical soft iron core in a moving coil 
+   galvanometer? [1]
+   (Unit III: Magnetism)
+
+6. In an electromagnetic wave, the amplitude of electric field is 
+   48 V/m. Find the amplitude of magnetic field. [1]
+   (Unit V: EM Waves)
+
+7. Name the phenomenon responsible for the reddish appearance of 
+   sun at sunrise and sunset. [1]
+   (Unit VI: Optics)
+
+8. How does the stopping potential in photoelectric effect vary with 
+   the intensity of incident radiation? [1]
+   (Unit VII: Dual Nature)
+
+9. What is the order of magnitude of the radius of a nucleus? 
+   Express nuclear radius in terms of mass number A. [1]
+   (Unit VIII: Nuclei)
+
+10. What is the difference between an intrinsic and an extrinsic 
+    semiconductor? [1]
+    (Unit IX: Electronic Devices)
+
+================================================================================
+SECTION B: SHORT ANSWER TYPE II (SA-II) - 2 Marks Each (10 Questions = 20 Marks)
+================================================================================
+
+11. Two capacitors of capacitances 2 µF and 3 µF are charged to 
+    150 V and 120 V respectively. The capacitors are then connected 
+    in parallel. Find the common potential after connection. [2]
+    (Unit I: Electrostatics)
+
+12. Using Kirchhoff's laws, calculate the current through the 40 Ω 
+    resistor in the following circuit: [2]
+    
+    [Circuit diagram: A 80V battery connected to a network with 
+    10Ω, 20Ω, and 40Ω resistors]
+    (Unit II: Current Electricity)
+
+13. Derive the expression for the force per unit length between two 
+    infinitely long straight parallel conductors carrying currents 
+    I₁ and I₂ and separated by distance 'd'. [2]
+    (Unit III: Magnetic Effects)
+
+14. A coil of inductance 0.5 H and resistance 10 Ω is connected to 
+    a 220 V, 50 Hz AC supply. Calculate the impedance of the coil 
+    and the current flowing through it. [2]
+    (Unit IV: EM Induction & AC)
+
+15. (a) Name the electromagnetic radiation used for:
+        (i) Treatment of cancer
+        (ii) Detecting fractures in bones [1]
+    (b) Write the frequency range of visible light. [1]
+    (Unit V: EM Waves)
+
+16. A beam of light converges to a point P. A lens is placed in the 
+    path of the convergent beam 12 cm from P. At what point does 
+    the beam converge if the lens is:
+    (a) a convex lens of focal length 20 cm
+    (b) a concave lens of focal length 16 cm [2]
+    (Unit VI: Optics)
+
+17. State two conditions which must be satisfied for two light sources 
+    to be coherent. Also explain why two independent light sources 
+    cannot be coherent. [2]
+    (Unit VI: Optics - Wave Optics)
+
+18. The de Broglie wavelength associated with an electron, accelerated 
+    through a potential difference of 81 V, is 'λ'. What will be the 
+    de Broglie wavelength when the accelerating potential is increased 
+    to 324 V? [2]
+    (Unit VII: Dual Nature)
+
+19. Draw a labelled diagram showing energy level transitions for 
+    Balmer series of hydrogen spectrum. Calculate the wavelength 
+    of the first line in this series (R = 1.097 × 10⁷ m⁻¹). [2]
+    (Unit VIII: Atoms)
+
+20. Distinguish between n-type and p-type semiconductors on the basis 
+    of: (i) Type of majority carriers (ii) Type of dopant used. [2]
+    (Unit IX: Electronic Devices)
+
+================================================================================
+SECTION C: SHORT ANSWER TYPE I (SA-I) - 3 Marks Each (6 Questions = 18 Marks)
+================================================================================
+
+21. Using Gauss's theorem, derive an expression for the electric field 
+    at any point outside a uniformly charged thin spherical shell of 
+    radius R and surface charge density σ. What is the value of 
+    electric field inside the shell? [3]
+    
+    OR
+    
+    Derive the expression for the electric potential at a point P 
+    situated at a distance r from the centre of an electric dipole 
+    of dipole moment p, along the axial line. [3]
+    (Unit I: Electrostatics)
+
+22. State Kirchhoff's rules for electrical networks. Using these rules, 
+    derive the condition for balance in a Wheatstone bridge. [3]
+    
+    OR
+    
+    Derive an expression for the internal resistance of a cell in 
+    terms of its EMF, terminal potential difference and external 
+    resistance. [3]
+    (Unit II: Current Electricity)
+
+23. (a) State Biot-Savart law and express it in vector form. [1½]
+    (b) Using this law, obtain the expression for the magnetic field 
+        at the centre of a circular coil of radius R and carrying 
+        current I. [1½]
+    (Unit III: Magnetic Effects)
+
+24. (a) What is the principle of a transformer? [1]
+    (b) Derive the expression for the ratio of secondary to primary 
+        voltage in terms of the number of turns in them. [1½]
+    (c) Why is the core of a transformer made of laminated sheets 
+        rather than a solid block? [½]
+    
+    OR
+    
+    Derive an expression for the average power consumed in a 
+    series LCR circuit connected to AC source. Define power 
+    factor and mention the condition under which it becomes 
+    maximum. [3]
+    (Unit IV: EM Induction & AC)
+
+25. (a) Draw a ray diagram to show the image formation in an 
+        astronomical telescope for a distant object. [1½]
+    (b) Derive the expression for its magnifying power when the 
+        final image is formed at infinity. [1½]
+    
+    OR
+    
+    (a) Draw a ray diagram showing the image formation by a 
+        compound microscope. [1½]
+    (b) Derive the expression for its magnifying power. [1½]
+    (Unit VI: Optics)
+
+26. (a) Name the series of hydrogen spectrum which lies in the 
+        visible region. [½]
+    (b) Derive an expression for the nth radius of electron orbit 
+        in a hydrogen atom according to Bohr's model. [2½]
+    (Unit VIII: Atoms)
+
+================================================================================
+SECTION D: LONG ANSWER / ESSAY TYPE (ELA) - 5 Marks Each (3 Questions = 15 Marks)
+================================================================================
+
+27. (a) Define capacitance of a capacitor. [1]
+    (b) Derive an expression for the capacitance of a parallel plate 
+        capacitor with a dielectric medium of dielectric constant K 
+        between its plates. [2]
+    (c) A parallel plate capacitor with air between the plates has 
+        a capacitance of 8 pF. What will be the capacitance if the 
+        distance between the plates is reduced by half, and the 
+        space between them is filled with a substance of dielectric 
+        constant 6? [2]
+    
+    OR
+    
+    (a) Derive an expression for the energy stored in a parallel 
+        plate capacitor. [2]
+    (b) Three capacitors of capacitances C₁, C₂ and C₃ are connected:
+        (i) in series
+        (ii) in parallel
+        Obtain the expression for the equivalent capacitance in 
+        each case. [2]
+    (c) In case of series combination of capacitors, prove that 
+        total energy stored in the individual capacitors is equal 
+        to the energy stored in the equivalent capacitor. [1]
+    (Unit I: Electrostatics - 9 Marks allocation)
+
+28. (a) State and explain Faraday's laws of electromagnetic 
+        induction. [2]
+    (b) Derive an expression for the self-inductance of a long 
+        solenoid of cross-sectional area A and length l, having 
+        n turns per unit length. [2]
+    (c) A solenoid has 500 turns per metre and carries a current 
+        of 2 A. If the core is made of iron with relative permeability 
+        of 6000, calculate the magnetic field inside the solenoid 
+        and the magnetisation. [1]
+    
+    OR
+    
+    (a) Derive an expression for the mutual inductance of two 
+        long coaxial solenoids of same length, wound one over 
+        the other. [3]
+    (b) Define coefficient of coupling between two coils and obtain 
+        the relation M = K√(L₁L₂), where symbols have their usual 
+        meanings. [2]
+    (Unit IV: EM Induction - 8 Marks allocation)
+
+29. (a) What is meant by refraction of light? Using Huygens' wave 
+        theory, derive Snell's law of refraction. [3]
+    (b) Draw a labelled ray diagram to show the formation of 
+        image by a convex lens. Derive the lens maker's formula 
+        for a thin convex lens. [2]
+    
+    OR
+    
+    (a) What is interference of light? Derive the conditions for 
+        constructive and destructive interference.  [2½]
+    (b) In Young's double slit experiment, derive an expression 
+        for the fringe width. What happens to the fringe pattern 
+        if the whole apparatus is immersed in a medium of 
+        refractive index n? [2½]
+    (Unit VI: Optics - 15 Marks allocation)
+
+================================================================================
+SECTION E: MULTIPLE CHOICE QUESTIONS (MCQ) - 1 Mark Each (7 Questions = 7 Marks)
+================================================================================
+
+30. The angle between the electric field and the equipotential 
+    surface is always: [1]
+    (a) 0°
+    (b) 45°
+    (c) 90°
+    (d) varies from point to point
+    (Unit I: Electrostatics)
+
+31. The resistance of a conductor is doubled when its length is 
+    doubled and area of cross-section is halved. This happens 
+    because: [1]
+    (a) resistance is proportional to length
+    (b) resistance is inversely proportional to area
+    (c) both (a) and (b)
+    (d) resistance is independent of dimensions
+    (Unit II: Current Electricity)
+
+32. The magnetic moment of a current carrying loop is independent of: [1]
+    (a) number of turns
+    (b) area of the loop
+    (c) current in the loop
+    (d) magnetic field in which it is placed
+    (Unit III: Magnetism)
+
+33. In an AC circuit, the RMS value of current is 2 A. The peak 
+    value of current is: [1]
+    (a) 2.0 A
+    (b) 2.828 A
+    (c) 1.414 A
+    (d) 4.0 A
+    (Unit IV: AC)
+
+34. A ray of light passes from glass (n = 1.5) to a medium of 
+    refractive index 1.0. The critical angle for total internal 
+    reflection is: [1]
+    (a) sin⁻¹(2/3)
+    (b) sin⁻¹(3/2)
+    (c) 45°
+    (d) 60°
+    (Unit VI: Optics)
+
+35. If the frequency of incident radiation in a photoelectric 
+    experiment is doubled, the stopping potential will: [1]
+    (a) be halved
+    (b) be doubled
+    (c) become more than double
+    (d) remain unchanged
+    (Unit VII: Dual Nature)
+
+36. In a p-n junction diode under reverse bias, the width of 
+    depletion region: [1]
+    (a) decreases
+    (b) increases
+    (c) remains same
+    (d) first increases then decreases
+    (Unit IX: Electronic Devices)
+
+================================================================================
+                           ANSWER KEY HINTS
+================================================================================
+
+Section A (VSA):
+1. p = q × 2a; SI unit: C·m
+2. Negative sign indicates bound system
+3. μ = vd/E; decreases with temperature in metals
+4. When currents are antiparallel
+5. Makes field radial, produces uniform torque
+6. B₀ = E₀/c = 48/(3×10⁸) = 1.6×10⁻⁷ T
+7. Scattering of light (Rayleigh scattering)
+8. Stopping potential is independent of intensity
+9. ~10⁻¹⁵ m; R = R₀A^(1/3)
+10. Intrinsic: pure semiconductor; Extrinsic: doped semiconductor
+
+Section E (MCQ) Answers:
+30. (c) 90°
+31. (c) both (a) and (b)
+32. (d) magnetic field in which it is placed
+33. (b) 2.828 A (I₀ = √2 × Irms)
+34. (a) sin⁻¹(2/3)
+35. (c) become more than double
+36. (b) increases
+
+================================================================================
+                        PREDICTED IMPORTANT TOPICS 2025
+================================================================================
+
+Based on pattern analysis from 2016-2024:
+
+HIGH PROBABILITY (70-90%):
+★ Derivation: Electric field using Gauss's theorem (sphere, infinite plane, 
+  or cylindrical shell)
+★ Derivation: Lens maker's formula OR refraction at spherical surface
+★ Derivation: Self-inductance of a solenoid OR mutual inductance
+★ Derivation: Magnetic field at centre of current loop using Biot-Savart law
+★ Numerical: Capacitor combinations with dielectric
+★ Numerical: LCR series circuit (impedance, resonance, power factor)
+★ Numerical: de Broglie wavelength calculations
+★ Working principle: Transformer, cyclotron, or potentiometer
+★ Ray diagrams: Compound microscope OR Astronomical telescope
+
+MEDIUM PROBABILITY (50-70%):
+★ Derivation: Energy stored in capacitor
+★ Derivation: Bohr's radius formula
+★ Derivation: Snell's law using Huygens' principle
+★ Numerical: Young's double slit experiment (fringe width calculations)
+★ Application of Kirchhoff's laws
+★ Binding energy per nucleon concepts
+★ p-n junction forward/reverse bias characteristics
+★ Displacement current concept
+
+CONCEPT-BASED QUESTIONS (Always expect):
+★ Difference between diamagnetic, paramagnetic, ferromagnetic materials
+★ Distinction between n-type and p-type semiconductors
+★ Properties of electromagnetic waves
+★ Photoelectric effect dependencies
+★ Coherent sources and interference conditions
+
+================================================================================
+                         END OF PREDICTED QUESTION PAPER
+================================================================================

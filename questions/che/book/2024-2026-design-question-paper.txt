@@ -1,0 +1,77 @@
+
+
+Subject    : CHEMISTRY  
+Paper      : Theory  
+Class      : XII  
+Time       : 3 hours  
+Full Marks : 70  
+I. WEIGHTAGE TO OBJECTIVES
+
++-----------------------------+-------+------------+
+| Objectives                  | Marks | Percentage |
++-----------------------------+-------+------------+
+| Knowledge (K)               | 10    | 15%        |
+| Understanding (U)           | 35    | 50%        |
+| Application (A)             | 21    | 30%        |
+| Including Analysis,         |       |            |
+| Synthesis and Evaluation    |       |            |
+| Skill (S)                   | 4     | 5%         |
++-----------------------------+-------+------------+
+| TOTAL                       | 70    | 100%       |
++-----------------------------+-------+------------+
+II. WEIGHTAGE TO FORMS OF QUESTIONS
+
++----------------------------+----------------+-----------------+-------+------------+
+| Form of Question           | No. of Qns     | Time (Minutes)  | Marks | Percentage |
++----------------------------+----------------+-----------------+-------+------------+
+| Essay / Long Answer (ELA)  | 3              | 60              | 15    | 21%        |
+| Short Answer (SA-I)        | 6              | 36              | 18    | 26%        |
+| Short Answer (SA-II)       | 10             | 40              | 20    | 29%        |
+| Very Short Answer (VSA)    | 7              | 21              | 7     | 10%        |
+| MCQ                        | 10             | 23              | 10    | 14%        |
++----------------------------+----------------+-----------------+-------+------------+
+| TOTAL                      | 36             | 180             | 70    | 100%       |
++----------------------------+----------------+-----------------+-------+------------+
+III. WEIGHTAGE TO CONTENT
+
++------+---------------------------------------------+-------+
+| SlNo | Units / Contents                            | Marks |
++------+---------------------------------------------+-------+
+| I    | Solutions                                   |       |
+| II   | Electrochemistry                            | 25    |
+| III  | Chemical Kinetics                           |       |
+| IV   | d- and f- Block Elements                    |       |
+| V    | Coordination Compounds                      | 15    |
+| VI   | Haloalkanes and Haloarenes                  |       |
+| VII  | Alcohols, Phenols and Ethers                |       |
+| VIII | Aldehydes, Ketones and Carboxylic Acids     |       |
+| IX   | Amines                                      |       |
+| X    | Biomolecules                                | 30    |
++------+---------------------------------------------+-------+
+| TOTAL                                             | 70    |
++---------------------------------------------------+-------+
+Note: A minimum of 4 marks must be allotted to each unit.
+
+IV. SCHEME OF SECTIONS
+
+V. SCHEME OF OPTIONS
+
+1. Internal option will be given in Essay Type Question.  
+2. Internal option will be given in three questions of SA-I  
+   including one case-study based question.
+VI. DIFFICULTY LEVEL
+
+Difficult : 35% of the total marks  
+Average   : 50% of the total marks  
+Easy      : 15% of the total marks  
+Abbreviations
+
+K  = Knowledge  
+U  = Understanding  
+A  = Application  
+C  = Comprehension  
+Exp = Expression  
+S  = Skill  
+E  = Essay Type  
+SA = Short Answer  
+VSA = Very Short Answer  

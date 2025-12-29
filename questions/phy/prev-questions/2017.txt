@@ -1,0 +1,119 @@
+# CBSE Class XII Physics (Theory) – 2017  
+**Full Marks**: 70 | **Pass Marks**: 21 | **Time**: 3 Hours + 15 min reading time  
+
+**General Instructions**  
+- Attempt all questions.  
+- Q.No. 1 to 10 → 1 mark each  
+- Q.No. 11 to 20 → 2 marks each  
+- Q.No. 21 to 27 → 3 marks each  
+- Q.No. 28 to 30 → 5 marks each  
+- Q.No. 31 to 34 → Multiple Choice (1 mark each)
+
+---
+
+## Section A – Very Short Answer (1 mark each)
+
+1. State the principle of superposition of charges.
+
+2. Why is manganin used for making standard resistors?
+
+3. State Ampere’s circuital law.
+
+4. Define induced current.
+
+5. What is an electromagnetic spectrum?
+
+6. Eye is more sensitive to yellow colour but danger signals are made with red colour. Why?
+
+7. Write Einstein’s photoelectric equation.
+
+8. Give one example of isobars.
+
+9. Define a semiconductor in terms of energy bands in a solid.
+
+10. Why is it necessary to use satellite for long distance TV transmission?
+
+## Section B – Short Answer Type-II (2 marks each)
+
+11. State Gauss’s law in the integral form and write its equation.
+
+12. Two wires P and Q of same diameter and same length are joined in parallel and the combination is connected across a battery. The resistance of P i.e. Rₚ is greater than resistance of Q i.e. R_Q. Which wire will become hotter?
+
+13. What are primary functions of the electric field and magnetic field in a cyclotron?
+
+14. Why does not the energy of a charged particle moving in a uniform magnetic field change?
+
+15. Differentiate between a.c. and d.c. by giving two points.
+
+16. Draw a common resonance curve for two resistances R₁ and R₂ (R₁ > R₂) in L–C–R series circuit at resonant frequency fᵣ for the same values of L and C.
+
+17. The frequency of an electromagnetic wave is 1.5 × 10¹⁸ Hz. Calculate wavelength in angstrom.
+
+18. Draw a neat labelled ray diagram of a compound microscope in which the image of an object is formed at infinity.
+
+19. Distinguish between a photon and an electron by giving two points.
+
+20. Why is a nucleus more stable if it has large value of mass defect? Explain.
+
+## Section C – Short Answer Type-I (3 marks each)
+
+21. Show that the electric current in a wire is directly proportional to the drift velocity of electrons in that wire.
+
+22. How will you convert a galvanometer having 100 Ω resistance which requires 1 mA current for its full scale deflection into an ammeter to read upto 1 A?
+
+23. Prove that the average power absorbed by an inductor in an a.c. circuit is zero.
+
+24. Differentiate between interference and diffraction of light by giving three points.
+
+25. A convex lens made of a glass of refractive index 3/2 has a focal length 'f' in air. If it is immersed into water of refractive index 4/3, then with calculation, predict the new focal length of the lens inside water.
+
+26. How do the mass number and atomic number change in α-decay? A nucleus X becomes nucleus Y as a result of α-decay. Represent it by an equation.
+
+27. Name any three communication channels.
+
+## Section D – Long Answer Type (5 marks each)
+
+28. What is a capacitor? Derive an expression for capacitance of a parallel plate capacitor partly filled with a dielectric slab.  
+   **OR**  
+   In what form of field, is the energy of a capacitor stored? Derive an expression for energy of a parallel plate capacitor.
+
+29. Prove the laws of reflection using Huygens’ principle.  
+   **OR**  
+   Prove the laws of refraction using Huygens’ principle.
+
+30. What is a rectifier? Discuss the working of PN junction diode as a full wave rectifier.  
+   **OR**  
+   What is an amplifier? Discuss the working of a common emitter transistor (npn) as an amplifier.
+
+## Section E – Multiple Choice Questions (1 mark each)
+
+31. A charge of 10 mC flows through a wire of cross section 2.5 mm² normally in 2 seconds. The current is  
+    A. 4 mA  
+    B. 5 mA  
+    C. 20 mA  
+    D. 25 mA
+
+32. The de Broglie wavelength λ is related to kinetic energy (E) of a particle as  
+    A. λ ∝ √E  
+    B. λ ∝ 1/√E  
+    C. λ ∝ E  
+    D. λ ∝ 1/E
+
+33. The combination of NAND gates shown in the figure gives  
+    [Diagram: Two NAND gates in series – first NAND has inputs A and B, output fed to both inputs of second NAND → output Y]  
+    A. AND gate  
+    B. OR gate  
+    C. NOT gate  
+    D. None of the above
+
+34. The radio waves can be sent from one place to another through  
+    A. Ground wave propagation  
+    B. Sky wave propagation  
+    C. Space wave propagation  
+    D. All the above
+
+---
+
+**End of Paper**  
+**CBSE Class 12 Physics (Theory) – 2017**  
+**Set Code: 22 Phy(T) 16/17**

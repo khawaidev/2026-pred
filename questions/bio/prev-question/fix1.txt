@@ -1,0 +1,21 @@
+GUIDE FOR IMPROVING EXAM QUESTION PREDICTION MODELS
+
+1. **Diverse Cognitive Demand (Bloom's Taxonomy Shift)**
+   - **Mistake to Avoid:** Over-generating generic "Recall" questions (e.g., "Define," "Describe," "List") simply because they are statistically frequent in training data.
+   - **Strategy:** Actively shift the distribution. Ensure at least 40-50% of the predicted questions target "Application" and "Analysis" levels. Instead of asking "What is X?", phrase questions as "Justify why X occurs," "Predict the outcome of...", or "Analyze the relationship between...". Real exams prioritize valid assessment of understanding over rote memory.
+
+2. **Dynamic Section Rotation**
+   - **Mistake to Avoid:** "Locking" specific concepts to specific question types (e.g., assuming a concept will always be a 5-mark Essay because it was in the past).
+   - **Strategy:** Examiners often rotate high-yield concepts across different sections to maintain freshness. If a concept heavily appeared as a Long Answer in previous years, specifically target it for Short Answer or MCQ sections in the prediction. Do not strictly adhere to historical section-placement; adhere to the *blueprint weightage*.
+
+3. **Strategic Handling of Internal Choices ("OR" Options)**
+   - **Mistake to Avoid:** Predicting the same sub-topic for both options in an "OR" question, or ignoring a major secondary theme within a unit.
+   - **Strategy:** For Essay/Long questions with internal choices, ensure the two options test *distinctly different* major themes within the same unit. If Theme A is predicted as the main question, Theme B MUST be the alternative. This mimics the examiner's goal of covering the unit's breadth. Never ignore a "Competitor Topic" just because another topic is slightly more popular.
+
+4. **Granularity and Specificity Over Generalization**
+   - **Mistake to Avoid:** Creating "safe," generic questions (e.g., "Give an example of...") that are practically guaranteed to be correct but lack the rigor of a real exam.
+   - **Strategy:** Increase the "specificity risk." Real exams often target specific case studies, named entities, or particular data points explicitly mentioned in the source text. The model should prioritize asking about these specific textbook examples rather than asking for general categories.
+
+5. **Distribution of Difficulty (The "Niche" Factor)**
+   - **Mistake to Avoid:** generating a "middle-of-the-road" paper that only covers the most obvious topics.
+   - **Strategy:** Real exams contain a mix of easy, average, and difficult questions (often a 20-50-30 split). The model must intentionally include "niche" or low-frequency concepts from the reference material to simulate the "difficult" portion of the exam. Do not filter out low-frequency topics if they are part of the core syllabus.

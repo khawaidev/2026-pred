@@ -1,0 +1,115 @@
+
+
+# CBSE Class XII Physics (Theory) – 2016  
+**Full Marks**: 70 | **Pass Marks**: 21 | **Time**: 3 Hours + 15 min reading time  
+**Set Code: 22 Phy(T) 16/16**
+
+---
+
+## Section A – Very Short Answer (1 mark each)
+
+1. Define electric potential at a point.
+
+2. What is meant by drift velocity of the free electron?
+
+3. A carbon resistor of 42 MΩ ± 20% is to be marked with rings of different colours for its identification. Write the sequence of colours.
+
+4. What is the value of μ₀ in SI unit?
+
+5. Why alkali metals are most suitable for photoelectric emission?
+
+6. Why do α-particles have high ionizing power?
+
+7. What is meant by doping?
+
+8. What is the full form of LED?
+
+9. Draw the symbol for the NOR gate.
+
+10. What is broadcast communication?
+
+## Section B – Short Answer Type-II (2 marks each)
+
+11. A uniformly charged conducting sphere of 0.7 m diameter has a surface charge density of 100 μC/m². Calculate the charge on the sphere and total electric flux passing through the sphere.
+
+12. Show that the electric field is always directed perpendicular to an equipotential surface.
+
+13. The length of a conducting wire is 60 m and its radius is 0.5 cm. A potential difference of 5 V produces a current of 2.5 A in the wire. Calculate the resistivity of the material of the wire.
+
+14. Give two points of difference between the magnetic properties of steel and soft iron.
+
+15. No induced e.m.f. is produced in a conductor moving parallel to a magnetic field. Explain why?
+
+16. The Sun looks reddish at Sunrise and Sunset. Give reasons.
+
+17. What are isotopes and isotones?
+
+18. Give any two points of difference between nuclear fission and nuclear fusion.
+
+19. What is space wave propagation? Give two uses of it in communication system.
+
+20. Write two important needs for Modulation.
+
+## Section C – Short Answer Type-I (3 marks each)
+
+21. Deduce an expression for electrical potential energy of a system of two point charges.
+
+22. Give any two points of difference between EMF of a cell and potential difference between two points of an electric circuit.
+
+23. Write three properties of electromagnetic waves.
+
+24. Give three advantages of reflecting type telescope over refracting type telescope.
+
+25. Draw the ray diagrams to show a right-angled prism to turn the rays through  
+    (i) 90°  
+    (ii) 180°
+
+26. State the laws of photoelectric emission.
+
+27. Explain the working of a transistor as a switch.
+
+## Section D – Long Answer Type (5 marks each)
+
+28. Derive an expression for the torque experienced on a current carrying rectangular loop kept in a uniform magnetic field. Under what condition is this torque maximum?  
+   **OR**  
+   Derive an expression for the torque experienced on a magnetic dipole placed in a uniform magnetic field. Under what condition is this torque maximum?
+
+29. An alternating e.m.f. $E = E_0 \sin \omega t$ is applied across a pure inductor of inductance L. Show mathematically that the current flowing through it lags behind the applied e.m.f. by a phase angle of $\frac{\pi}{2}$. What is its inductive reactance?  
+   **OR**  
+   An alternating e.m.f. $E = E_0 \sin \omega t$ is applied across a pure capacitor of capacitance C. Show mathematically that the current flowing through it leads behind the applied e.m.f. by a phase angle of $\frac{\pi}{2}$. What is its capacitive reactance?
+
+30. Derive the lens maker’s formula in case of a double convex lens.  
+   **OR**  
+   Derive an expression for fringe width using Young’s double slit method for interference of light.
+
+## Section E – Multiple Choice Questions (1 mark each)
+
+31. The peak value of a.c. is 2 A, the effective value of a.c. is  
+    (A) 1  
+    (B) √2  
+    (C) 2  
+    (D) 0
+
+32. If θ is the polarizing angle, then the refractive index of the material is  
+    (A) $\sin \theta$  
+    (B) $\cos \theta$  
+    (C) $\tan \theta$  
+    (D) $\cot \theta$
+
+33. Mass is converted into energy according to the relation  
+    (A) $E = mc^2$  
+    (B) $E = mgh$  
+    (C) $E = \frac{1}{2}mc^2$  
+    (D) $E = m/c^2$
+
+34. For determining the light intensity we use  
+    (A) a photodiode in reverse bias  
+    (B) a photodiode in forward bias  
+    (C) LED in reverse bias  
+    (D) LED in forward bias
+
+---
+
+**End of Paper**  
+**CBSE Class 12 Physics (Theory) – 2016**  
+**Delhi Region – Set 22 Phy(T) 16/16**

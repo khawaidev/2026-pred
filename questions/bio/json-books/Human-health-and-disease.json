@@ -1,0 +1,35 @@
+{
+    "chapter_title": "Chapter 7: Human Health and Disease",
+    "unit_overview": "Health is defined as a state of complete physical, mental and social well-being. Diseases arise due to genetic disorders, infections and lifestyle. This chapter explains common human diseases, immunity, AIDS, cancer and drug and alcohol abuse. It also highlights prevention methods through hygiene, immunisation, public health measures and responsible lifestyle choices.",
+    "sections": [
+        {
+            "section_number": "7.1",
+            "section_title": "Common Diseases in Humans",
+            "content": "Diseases are classified as infectious and non-infectious. Infectious diseases are caused by pathogens such as bacteria, viruses, protozoans, helminths and fungi. Typhoid is caused by Salmonella typhi and diagnosed by Widal test. Pneumonia is caused by Streptococcus pneumoniae and Haemophilus influenzae. Common cold is caused by rhinoviruses. Malaria is caused by Plasmodium and transmitted by female Anopheles mosquito. Amoebiasis is caused by Entamoeba histolytica. Ascariasis is caused by Ascaris, and filariasis by Wuchereria causing elephantiasis. Ringworm is a fungal disease. Prevention includes personal and public hygiene, clean water, waste disposal, vector control, vaccination and use of antibiotics."
+        },
+        {
+            "section_number": "7.2",
+            "section_title": "Immunity",
+            "content": "Immunity is the body's ability to fight disease-causing organisms. It is of two types: innate and acquired immunity. Innate immunity includes physical barriers (skin), physiological barriers (acid, tears), cellular barriers (WBCs) and cytokine barriers (interferons). Acquired immunity is pathogen specific and shows memory. It involves B-lymphocytes producing antibodies and T-lymphocytes mediating cell-mediated immunity (CMI). Immunity can be active (developed after infection or vaccination) or passive (transfer of ready-made antibodies). Vaccination introduces weakened or inactivated pathogens to induce immunity. Recombinant vaccines like hepatitis B are produced using biotechnology. Allergies are exaggerated immune responses caused due to IgE antibodies. Auto-immunity occurs when the body attacks self-cells. The immune system consists of bone marrow, thymus, spleen, lymph nodes and MALT."
+        },
+        {
+            "section_number": "7.3",
+            "section_title": "AIDS",
+            "content": "AIDS stands for Acquired Immuno Deficiency Syndrome and is caused by HIV, a retrovirus. It spreads through sexual contact, contaminated blood transfusion, sharing infected needles and from infected mother to child. HIV enters macrophages and helper T-cells and destroys immunity. Symptoms include fever, weight loss and recurrent infections. Diagnostic test is ELISA. There is no complete cure, only control through antiretroviral drugs. Prevention includes safe sex, use of disposable syringes, screening blood, condom use and awareness programmes by NACO and WHO."
+        },
+        {
+            "section_number": "7.4",
+            "section_title": "Cancer",
+            "content": "Cancer is caused due to uncontrolled cell division forming tumors. Tumors may be benign or malignant. Malignant tumors spread through metastasis. Causes include physical carcinogens (radiations), chemical carcinogens (tobacco smoke) and biological carcinogens (oncogenic viruses). Detection includes biopsy, CT scan, MRI and molecular diagnostics. Treatment includes surgery, radiotherapy, chemotherapy and immunotherapy using biological response modifiers like interferons."
+        },
+        {
+            "section_number": "7.5",
+            "section_title": "Drugs and Alcohol Abuse",
+            "content": "Drugs of abuse include opioids (heroin), cannabinoids (marijuana) and coca alkaloids (cocaine). Heroin is obtained from opium poppy (Papaver somniferum). Cannabinoids are obtained from Cannabis sativa. Cocaine is obtained from Erythroxylum coca. Tobacco smoking causes cancer, bronchitis and heart diseases. Adolescence is a vulnerable phase for addiction due to curiosity, peer pressure, stress and media influence. Addiction is psychological dependence, while dependence causes withdrawal symptoms. Effects include reckless behaviour, academic decline, organ damage, HIV infection from shared needles and foetal abnormalities during pregnancy. Prevention includes education, counselling, parental guidance, peer support and medical rehabilitation."
+        },
+        {
+            "section_title": "Exercises",
+            "content": "Questions based on public health measures, immunity types, HIV transmission, cancer detection, harmful effects of drugs and alcohol, adolescence behaviour, addiction and prevention strategies."
+        }
+    ]
+}

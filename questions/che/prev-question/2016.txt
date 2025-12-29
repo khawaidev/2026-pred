@@ -1,0 +1,123 @@
+# 22 Chm (T) 17/16  
+**CHEMISTRY (Theory)**  
+**2016**  
+
+**Full Marks : 70**  
+**Pass Marks : 21**  
+**Time : Three Hours and Fifteen Minutes**  
+**(15 minutes are given as extra time for reading questions)**  
+
+*All the questions are compulsory.*  
+*The figures in the right margin indicate full marks for the questions.*
+
+### Question Nos. 1 – 10 are Very Short Answer (VSA) types of 1 mark each.
+
+1. Write an equation for the relation between standard free energy change and standard cell potential.  
+2. Give the IUPAC name of the complex compound, K₂[Co(CN)₄(NO)].  
+3. Define the term plasticizers.  
+4. Arrange the following in increasing order of acidic strength: phenol, benzyl alcohol, p-nitrophenol, o-nitrophenol.  
+5. Which type of linkage is responsible for secondary structure of protein?  
+6. Bithional is added to soap. Give reason.  
+7. Depict the galvanic cell in which the reaction Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s) takes place.  
+8. Identify X from the following reactions:  
+   Br₂ + X →[acid] Br⁻ + X₂  
+   and X₂ cannot oxidise other halide ions but it can oxidise KClO₃ as  
+   X₂ + 2KClO₃ →[conc. HNO₃] 2KXO₃ + Cl₂  
+9. Predict the major product that would be formed by dehydrohalogenation of 2-Chloro-2-methyl butane with potassium hydroxide in presence of ethanol.  
+10. Show how benzaldehyde can be converted into benzophenone?
+
+### Question Nos. 11 – 14 are Objective types carrying 1 mark each.
+
+11. A plot of log(x/m) versus log p for the adsorption of a gas on a solid gives a straight line with slope equal to  
+    (A) log K  
+    (B) – log K  
+    (C) n  
+    (D) 1/n
+
+12. Which of the following pairs of ions are isoelectric and isostructural?  
+    (A) CO₃²⁻, NO₃⁻  
+    (B) SO₃²⁻, NO₃⁻  
+    (C) ClO₃⁻, SO₃²⁻  
+    (D) ClO₃⁻, CO₃²⁻
+
+13. Which of the following statements is not true about glucose?  
+    (A) It is an aldohexose.  
+    (B) On heating with HI it forms n-hexane.  
+    (C) It is present in furanose form.  
+    (D) It does not give 2, 4 – DNP test.
+
+14. Which of the following solutions will have the highest boiling point?  
+    (A) 1% NaCl  
+    (B) 1% BaCl₂  
+    (C) 1% glucose  
+    (D) 1% sucrose
+
+### Question Nos. 15 – 24 are Short Answer (SA-II) types of 2 marks each.
+
+15. What is a semiconductor? Mention the type of semiconductor obtained when silicon is doped with arsenic.  
+16. State (a) Raoult’s law for volatile solid  
+    (b) Van’t Hoff factor.  
+17. Write the IUPAC names of the following compounds:  
+    (a) ON–C₆H₄–N(CH₃)₂  
+    (b) p-Toluidine  
+18. What are analgesics? Give one example.  
+19. The density of a face centered cubic element (atomic mass = 60.2 amu) is 6.25 g cm⁻³. Calculate the edge of the unit cell.  
+20. Calculate the osmotic pressure of 5% solution of cane sugar (sucrose) at 15°C  
+    [R = 0.082 litre atm K⁻¹ mol⁻¹]  
+21. State the following reactions giving an equation for each:  
+    (i) Sandmeyer’s reaction.  
+    (ii) Coupling reaction.  
+22. Differentiate between DNA and RNA with respect to (a) Sugar and (b) base residue.  
+23. How is nylon-66 synthesized? What type of polymer it is?  
+24. Predict the number of unpaired electrons in the square planar [Pt(CN)₄]²⁻ ion.
+
+### Question Nos. 25 – 31 are Short Answer (SA-I) types of 3 marks each.
+
+25. Write the principle of manufacture of sulphuric acid by contact process.  
+26. Calculate Λ°ₘ for acetic acid,  
+    given, Λ°ₘ (HCl) = 426 Ω⁻¹ cm² mol⁻¹  
+          Λ°ₘ (NaCl) = 126 Ω⁻¹ cm² mol⁻¹  
+          Λ°ₘ (CH₃COONa) = 91 Ω⁻¹ cm² mol⁻¹  
+27. Account for the following observations:  
+    1×3=3  
+    (i) A delta is formed at a point where the river enters the sea.  
+    (ii) Powder substances are more effective as adsorbent than their crystalline forms.  
+    (iii) Smoke from fire often has blue tinge.  
+28. (i) How is leaching carried out in case of low grade Cu Ore?  
+    (ii) How is cast iron different from pig iron?  
+29. (a) Why neon is used in illuminating warning signal?  
+    (b) Give the product of the following reactions:  
+       (i) Xe(g) + F₂(g) →[Nickel tube][873 K, 7 bar]  
+       (ii) Xe + PtF₆ →[278 K]  
+30. (a) Complete the following reactions:  
+       (i) CH₃Cl + KOH (aq) →[heat]  
+       (ii) (image: benzene with Cl) + CH₃Cl →[anhy. AlCl₃]  
+    (b) Provide the relevant mechanism of the reaction (i).  
+31. A compound A(C₇H₈O) is found to be soluble in concentrated sulphuric acid. (A) does not react with sodium metal or potassium permanganate. When (A) is heated with excess of HI, it gives a single alkyl halide. Deduce the structure of compound (A) and explain all the reactions involved.
+
+### Question Nos. 32 – 34 are Essay (E) types of 5 marks each.
+
+32. (i) Define Molecularity of a reaction.  
+    (ii) Derive an integrated rate equation for rate constant for the first order reaction.  
+    (iii) What are the units of rate constant for zero order reaction?  
+    1+3+1=5
+
+33. (a) Describe the preparation of ethanal from  
+       (i) ethanol  
+       (ii) ethanoylchloride  
+       (iii) ethanoic acid  
+    (b) Write one test each to differentiate  
+       (i) acetaldehyde from acetone and  
+       (ii) ethanal from methanol.  
+    3+2=5
+
+34. (a) Explain the following statements giving reasons:  
+       (i) Transition metals are known to form many interstitial compounds.  
+       (ii) Transition metals exhibit variable oxidation states.  
+       (iii) The enthalpies of atomisation of transition metals are high.  
+    (b) Why transition metals generally form coloured compounds?  
+    1×3+2=5
+
+---
+
+**Total number of printed pages – 7**

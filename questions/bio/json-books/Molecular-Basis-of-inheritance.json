@@ -1,0 +1,56 @@
+{
+    "chapter_title": "Chapter 5: Molecular Basis of Inheritance",
+    "unit_overview": "This chapter explains that DNA is the genetic material in most organisms and RNA plays additional messenger, catalytic and structural roles. It introduces DNA structure, replication, transcription, genetic code, translation, regulation of gene expression, Human Genome Project, and DNA fingerprinting. The chapter also explains how genetic information flows from DNA to RNA to Protein.",
+    "sections": [
+        {
+            "section_number": "5.1",
+            "section_title": "The DNA",
+            "content": "DNA is a long polymer of deoxyribonucleotides. Its length varies across organisms. Each nucleotide consists of a nitrogenous base, a pentose sugar, and a phosphate group. Purines are adenine and guanine; pyrimidines are cytosine and thymine. DNA has a sugar-phosphate backbone with bases projecting inward. Watson and Crick proposed the double helix structure with antiparallel strands, complementary base pairing, right-handed coiling, hydrogen bonds, and uniform diameter. DNA packaging occurs via histones forming nucleosomes and chromatin. Euchromatin is transcriptionally active, while heterochromatin is inactive."
+        },
+        {
+            "section_number": "5.2",
+            "section_title": "The Search for Genetic Material",
+            "content": "Griffith discovered the transforming principle using Streptococcus pneumoniae. Avery, MacLeod, and McCarty proved DNA is the transforming material. Hershey and Chase confirmed DNA as genetic material using bacteriophage experiments. DNA is more stable than RNA due to absence of 2’-OH group and presence of thymine. DNA is preferred for long-term genetic storage, while RNA is better for transmission."
+        },
+        {
+            "section_number": "5.3",
+            "section_title": "RNA World",
+            "content": "RNA was the first genetic material. It acted as both genetic material and catalyst. Due to instability, DNA evolved from RNA for better storage. The presence of complementary strands in DNA also aided repair mechanisms."
+        },
+        {
+            "section_number": "5.4",
+            "section_title": "Replication",
+            "content": "DNA replication is semiconservative. Meselson and Stahl demonstrated this in E. coli using nitrogen isotopes. DNA polymerase synthesises DNA in 5’ to 3’ direction. Continuous synthesis occurs on the leading strand and discontinuous synthesis forms Okazaki fragments on the lagging strand. DNA ligase joins fragments. Replication origin is essential for DNA duplication."
+        },
+        {
+            "section_number": "5.5",
+            "section_title": "Transcription",
+            "content": "Transcription copies genetic information from DNA to RNA. Only one DNA strand serves as template. A transcription unit consists of promoter, structural gene, and terminator. In prokaryotes, one RNA polymerase transcribes all RNAs. In eukaryotes, RNA polymerase I synthesises rRNA, II synthesises hnRNA, and III synthesises tRNA. hnRNA undergoes splicing, capping, and tailing to form mature mRNA."
+        },
+        {
+            "section_number": "5.6",
+            "section_title": "Genetic Code",
+            "content": "The genetic code is triplet, degenerate, universal, non-overlapping, and nearly universal. AUG is the start codon, while UAA, UAG, and UGA are stop codons. Genetic mutations such as point mutations and frameshift mutations affect protein synthesis."
+        },
+        {
+            "section_number": "5.7",
+            "section_title": "Translation",
+            "content": "Translation is the synthesis of proteins from mRNA. tRNA acts as an adaptor molecule. Ribosomes serve as sites of protein synthesis. Initiation occurs at AUG codon, elongation adds amino acids via peptide bonds, and termination occurs at stop codons."
+        },
+        {
+            "section_number": "5.8",
+            "section_title": "Regulation of Gene Expression",
+            "content": "Gene expression is regulated at transcriptional, processing, transport, and translational levels. In prokaryotes, regulation occurs mainly at transcription initiation. The lac operon is a classic example of inducible gene regulation involving repressor, operator, promoter, and structural genes."
+        },
+        {
+            "section_number": "5.9",
+            "section_title": "Human Genome Project",
+            "content": "The Human Genome Project launched in 1990 aimed to sequence all 3 billion base pairs of human DNA. It identified approximately 20,000–25,000 genes. It enabled discoveries in medicine, agriculture, and bioinformatics. Less than 2% of the genome codes for proteins."
+        },
+        {
+            "section_number": "5.10",
+            "section_title": "DNA Fingerprinting",
+            "content": "DNA fingerprinting identifies individuals based on polymorphisms in repetitive DNA sequences like VNTRs. It is used in forensic science, paternity testing, and population studies. The technique involves DNA isolation, restriction digestion, gel electrophoresis, blotting, probe hybridisation, and autoradiography."
+        }
+    ]
+}

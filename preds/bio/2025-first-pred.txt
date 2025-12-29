@@ -1,0 +1,104 @@
+2025
+BIOLOGY
+(Theory)
+Full Marks : 70
+Pass Marks : 21
+Time : Three hours
+All the questions are compulsory.
+The figures in the right margin indicate full marks for the questions.
+
+For Question Nos. 1 to 7, select most appropriate one from the given alternatives A, B, C and D and rewrite the same.
+
+1. The ploidy of endosperm in angiosperms is
+   A. Haploid (n)
+   B. Diploid (2n)
+   C. Triploid (3n)
+   D. Tetraploid (4n)
+
+2. Which of the following is an example of a water-pollinated plant?
+   A. Water hyacinth
+   B. Water lily
+   C. Vallisneria
+   D. Lotus
+
+3. The site of fertilization in human female is
+   A. Isthmus
+   B. Ampulla
+   C. Infundibulum
+   D. Uterus
+
+4. The unequivocal proof that DNA is the genetic material came from the experiments of
+   A. Friedrich Miescher
+   B. Griffith
+   C. Hershey and Chase
+   D. Watson and Crick
+
+5. Which of the following restriction enzymes produces blunt ends?
+   A. EcoRI
+   B. HindIII
+   C. BamHI
+   D. EcoRV
+
+6. An interaction where one species benefits and the other is neither harmed nor benefited is called
+   A. Mutualism
+   B. Commensalism
+   C. Amensalism
+   D. Parasitism
+
+7. The pyramid of biomass in a sea (aquatic ecosystem) is generally
+   A. Upright
+   B. Inverted
+   C. Spindle shaped
+   D. Linear
+
+Question Nos. 8 to 17 are very short answer type questions carrying 1 mark each.
+
+8. What is the function of Scutellum in a monocot seed?
+9. Name the hormone primarily responsible for the milk ejection reflex.
+10. Define Point Mutation.
+11. Write the chromosomal constitution of an individual with Klinefelter's syndrome.
+12. Name the cell that mediates Cell-Mediated Immunity (CMI).
+13. Name the microbe from which the immunosuppressive drug Cyclosporin A is obtained.
+14. Define 'Plasmid'.
+15. What are 'Cry' proteins?
+16. Define 'Standing Crop'.
+17. Give one example of Ex-situ conservation.
+
+Question Nos. 18 to 27 are short answer type-II questions carrying 2 marks each.
+
+18. Mention the conditions under which Medical Termination of Pregnancy (MTP) is considered legal in India as per the MTP Amendment Act, 2017.
+19. Draw a neat labelled diagram of a Human Sperm.
+20. Differentiate between Homologous and Analogous organs with one example each.
+21. Define Test Cross. Draw a diagrammatic representation of a test cross.
+22. Name the causative organism of Malaria. Mention the vector responsible for its transmission.
+23. Draw a neat diagram of an antibody molecule and label the Antigen binding site.
+24. How do Biofertilizers enrich the fertility of the soil? Give an example of a symbiotic biofertilizer.
+25. Explain the principle of Gel Electrophoresis.
+26. How is the first clinical Gene Therapy used to treat Adenosine Deaminase (ADA) deficiency?
+27. Discuss briefly the 'Greenhouse Effect' and its impact on global warning.
+
+Question Nos. 28 to 33 are short answer type-I questions carrying 3 marks each.
+
+28. Explain the phenomenon of Incomplete Dominance with reference to flower colour in Snapdragon (Antirrhinum sp.).
+29. Describe the key features of the DNA double helix structure proposed by Watson and Crick.
+30. Explain the process of 'Secondary Treatment' or 'Biological Treatment' of sewage.
+31. Draw a schematic diagram of the plasmid vector pBR322 and label the following:
+    (i) Ori
+    (ii) rop gene
+    (iii) Ampicillin resistance gene
+32. Explain the Species-Area Relationship with the help of a graph. Give the mathematical equation for the relationship.
+33. "Predation is an important interaction in nature." Justify the statement with three suitable reasons (roles of predators).
+
+Question Nos. 34 to 36 are Essay type questions carrying 5 marks each.
+
+34. Describe the menstrual cycle in human females. Explain the role of pituitary and ovarian hormones during the different phases.
+                                   OR
+    Explain the process of double fertilization in angiosperms. Describe the post-fertilization events leading to the formation of endosperm and embryo.
+
+35. Describe the regulation of gene expression in prokaryotes with the help of the Lac Operon model.
+                                   OR
+    Explain the Law of Independent Assortment with the help of a dihybrid cross in Pea plants (Seed shape and Seed colour). Work out the phenotypic ratio of the F2 generation.
+
+36. What are the major causes of biodiversity loss? Explain the 'Evil Quartet' in detail.
+                                   OR
+    What is a Population Growth Curve? Explain the Logistic Growth model with a suitable graph and equation. Why is this model considered more realistic?
